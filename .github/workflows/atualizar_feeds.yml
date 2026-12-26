@@ -5,32 +5,46 @@ on:
     branches:
       - main
   schedule:
-    # ATUALIZAÇÃO AGRESSIVA: De 10 em 10 minutos
-    - cron: '*/10 * * * *'
-  workflow_dispatch: 
+    # Corre de 30 em 30 minutos (aos minutos 07 e 37 para evitar congestionamento)
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
   pages: write
   id-token: write
 
+# Impede que duas atualizações corram ao mesmo tempo
+concurrency:
+  group: pressfeeds-pages
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
-    env:
-      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
 
     steps:
     - name: Copiar o código do repositório
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
 
     - name: Configurar o Node.js
-      uses: actions/setup-node@v4
+      uses: actions/setup-node@v7
       with:
         node-version: '24'
 
     - name: Executar o script de notícias
       run: node processar_feeds.js
+
+    - name: Guardar noticias_final.json no repositório
+      run: |
+        git config user.name "github-actions[bot]"
+        git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+        git add noticias_final.json
+        if ! git diff --cached --quiet; then
+          git commit -m "Atualização automática de notícias [skip ci]"
+          git pull --rebase origin main
+          git push
+        fi
 
     - name: Criar estrutura para o Pages
       run: |
@@ -38,7 +52,7 @@ jobs:
         cp noticias_final.json _site/
 
     - name: Enviar para o GitHub Pages
-      uses: actions/upload-pages-artifact@v3
+      uses: actions/upload-pages-artifact@v5
       with:
         path: '_site'
 
@@ -51,4 +65,4 @@ jobs:
     steps:
     - name: Deploy to GitHub Pages
       id: deployment
-      uses: actions/deploy-pages@v4
+      uses: actions/deploy-pages@v5
