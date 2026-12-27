@@ -1,5 +1,5 @@
 {
-  "ultimasAtualizacao": "2026-12-26T22:42:31.872Z",
+  "ultimasAtualizacao": "2026-12-27T02:26:08.265Z",
   "fontesAtivas": [
     {
       "n": "SIC Notícias",
@@ -256,6 +256,438 @@
   ],
   "todosArtigosPlanos": [
     {
+      "t": "02h Trabalhadores da Ryanair que prestam serviços de assistência em terra em greve total",
+      "l": "https://www.rtp.pt/noticias/noticiario-antena1/02h-trabalhadores-da-ryanair-que-prestam-servicos-de-assistencia-em-terra-em-greve-total_a1_1787875",
+      "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
+      "p": "2026-12-27T02:21:02.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+      "n": "RTP",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Hairstylist de famosas revela como fazer 2 penteados perfeitos para a Passagem de Ano",
+      "l": "https://www.nit.pt/compras/beleza/hairstylist-de-famosas-revela-como-fazer-2-penteados-perfeitos-para-a-passagem-de-ano",
+      "i": "",
+      "p": "2026-12-27T02:19:29.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
+      "n": "NiT",
+      "c": "Cultura"
+    },
+    {
+      "t": "As notícias das 2h",
+      "l": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2510/",
+      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "p": "2026-12-27T02:14:04.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "&lt;![CDATA[ Livolant reencontra caminho do golo um ano depois ]]&gt;",
+      "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/casa-pia/detalhe/livolant-reencontra-caminho-do-golo-um-ano-depois",
+      "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-21-20-12-47-2483336.jpg",
+      "p": "2026-12-27T02:11:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+      "n": "Record",
+      "c": "Desporto"
+    },
+    {
+      "t": "&lt;![CDATA[ Mais e melhor ]]&gt;",
+      "l": "https://www.record.pt/opiniao/detalhe/mais-e-melhor",
+      "i": "",
+      "p": "2026-12-27T02:10:33.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+      "n": "Record",
+      "c": "Desporto"
+    },
+    {
+      "t": "&lt;![CDATA[ Gabriel Silva a ganhar peso no Sp. Braga ]]&gt;",
+      "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sp--braga/detalhe/gabriel-silva-a-ganhar-peso-no-sp-braga",
+      "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-27-00-15-45-2484161.jpg",
+      "p": "2026-12-27T02:09:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+      "n": "Record",
+      "c": "Desporto"
+    },
+    {
+      "t": "&lt;![CDATA[ Gil Vicente procura quebrar malapata contra o Arouca ]]&gt;",
+      "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/gil-vicente/detalhe/gil-vicente-procura-quebrar-malapata-contra-o-arouca",
+      "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-27-00-14-14-2484160.jpg",
+      "p": "2026-12-27T01:47:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+      "n": "Record",
+      "c": "Desporto"
+    },
+    {
+      "t": "1h Nuno Pereira e Solange Jesus venceram a São Silvestre de Lisboa",
+      "l": "https://www.rtp.pt/noticias/noticiario-antena1/1h-nuno-pereira-e-solange-jesus-venceram-a-sao-silvestre-de-lisboa_a1_1787872",
+      "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
+      "p": "2026-12-27T01:22:01.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+      "n": "RTP",
+      "c": "Atualidade"
+    },
+    {
+      "t": "&lt;![CDATA[ Vasco Seabra de volta onde já foi feliz ]]&gt;",
+      "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/rio-ave/detalhe/vasco-seabra-de-volta-onde-ja-foi-feliz",
+      "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-20-14-17-00-2483046.jpg",
+      "p": "2026-12-27T01:18:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+      "n": "Record",
+      "c": "Desporto"
+    },
+    {
+      "t": "1h. Buscas por jovem na Póvoa de Varzim retomadas esta manhã",
+      "l": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2486/",
+      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "p": "2026-12-27T01:11:15.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "&lt;![CDATA[ Nuno Pereira e Solange Jesus vencem na São Silvestre de Lisboa ]]&gt;",
+      "l": "https://www.record.pt/modalidades/atletismo/detalhe/nuno-pereira-e-solange-jesus-vencem-na-sao-silvestre-de-lisboa",
+      "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-27-01-09-32-2484171.jpg",
+      "p": "2026-12-27T01:10:27.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+      "n": "Record",
+      "c": "Desporto"
+    },
+    {
+      "t": "Sônia Braga revela humildade de Clint Eastwood em homenagem",
+      "l": "https://www.tenhomaisdiscosqueamigos.com/2026/12/26/sonia-braga-humildade-clint-eastwood/",
+      "i": "https://www.tenhomaisdiscosqueamigos.com/www.tenhomaisdiscosqueamigos.com/wp-content/uploads/2020/08/jason-momoa-baixo-feliz-rhcp.jpg",
+      "p": "2026-12-27T01:04:09.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.tenhomaisdiscosqueamigos.com",
+      "n": "TMDQA",
+      "c": "Música"
+    },
+    {
+      "t": "O bom método do diálogo e do compromisso",
+      "l": "https://www.publico.pt/2026/12/27/opiniao/opiniao/bom-metodo-dialogo-compromisso-2199155",
+      "i": "",
+      "p": "2026-12-27T00:30:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+      "n": "Público",
+      "c": "Atualidade"
+    },
+    {
+      "t": "&lt;![CDATA[ Guzzo é a grande dúvida ]]&gt;",
+      "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/maritimo/detalhe/guzzo-e-a-grande-duvida",
+      "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-18-16-45-00-2482664.jpg",
+      "p": "2026-12-27T00:30:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+      "n": "Record",
+      "c": "Desporto"
+    },
+    {
+      "t": "Mãos à obra, senhor ministro: por uma reforma do ensino que devolva dignidade ao saber prático na era da IA",
+      "l": "https://www.publico.pt/2026/12/27/opiniao/opiniao/maos-obra-senhor-ministro-reforma-ensino-devolva-dignidade-saber-pratico-ia-2198537",
+      "i": "",
+      "p": "2026-12-27T00:25:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+      "n": "Público",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Renascer das cinzas",
+      "l": "https://observador.pt/opiniao/renascer-das-cinzas-2/",
+      "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A2224%3A2224%3Anowe%3A226%3A374%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F05%2F04170541%2Fandre-amaral.jpg",
+      "p": "2026-12-27T00:22:41.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "0h Telavive, mais de 30 polícias feridos em manifestação de apoio a Netanyahu",
+      "l": "https://www.rtp.pt/noticias/noticiario-antena1/0h-telavive-mais-de-30-policias-feridos-em-manifestacao-de-apoio-a-netanyahu_a1_1787871",
+      "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
+      "p": "2026-12-27T00:22:02.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+      "n": "RTP",
+      "c": "Atualidade"
+    },
+    {
+      "t": "2026 foi o ano do Bambi print. Este vestido prova que ainda não estamos fartas",
+      "l": "https://www.nit.pt/compras/lojas-e-marcas/2026-foi-o-ano-do-bambi-print-este-vestido-prova-que-ainda-nao-estamos-fartas",
+      "i": "https://www.nit.pt/wp-content/uploads/2026/12/9036235c43e29ffb90040cf979c23bec.jpg",
+      "p": "2026-12-27T00:21:07.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
+      "n": "NiT",
+      "c": "Cultura"
+    },
+    {
+      "t": "ABC de 2026",
+      "l": "https://observador.pt/opiniao/abc-de-2026/",
+      "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A1941%3A1940%3Anowe%3A488%3A542%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F05%2F04170600%2Ftiago-cavaco.jpg",
+      "p": "2026-12-27T00:20:03.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "O regresso de Sísifo, talvez?",
+      "l": "https://www.publico.pt/2026/12/27/opiniao/opiniao/regresso-sisifo-2198666",
+      "i": "",
+      "p": "2026-12-27T00:20:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+      "n": "Público",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Deus fez-se homem para que o homem se tornasse Deus",
+      "l": "https://observador.pt/opiniao/deus-fez-se-homem-para-que-o-homem-se-tornasse-deus/",
+      "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A466%3A466%3Anowe%3A38%3A20%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2023%2F07%2F06224048%2Fbernardo-ribeiro-da-cunha.jpg",
+      "p": "2026-12-27T00:19:24.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Lana Del Rey provoca nova balada e diz que há mais por vir na véspera de Ano Novo",
+      "l": "https://www.billboard.com/music/music-news/lana-del-rey-new-song-teaser-christmas-new-years-eve-2026-1236413568/",
+      "i": "https://www.billboard.com/wp-content/uploads/2026/12/lana-del-rey-oct-2026-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
+      "p": "2026-12-27T00:18:23.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
+      "n": "Billboard",
+      "c": "Música"
+    },
+    {
+      "t": "Dom Duarte de Bragança: cinquenta anos de serviço",
+      "l": "https://observador.pt/opiniao/dom-duarte-de-braganca-cinquenta-anos-de-servico/",
+      "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A467%3A467%3Anowe%3A0%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2019%2F12%2F04133124%2Fhome-3_467x467_acf_cropped.jpg",
+      "p": "2026-12-27T00:15:01.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "O futuro económico do Douro em risco – carta aberta",
+      "l": "https://www.publico.pt/2026/12/27/opiniao/opiniao/futuro-economico-douro-risco-carta-aberta-2199420",
+      "i": "",
+      "p": "2026-12-27T00:15:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+      "n": "Público",
+      "c": "Atualidade"
+    },
+    {
+      "t": "O animalismo do CHEGA",
+      "l": "https://observador.pt/opiniao/o-animalismo-do-chega/",
+      "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A467%3A467%3Anowe%3A0%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2020%2F07%2F29070030%2Ftmr-1_467x467_acf_cropped.jpg",
+      "p": "2026-12-27T00:13:03.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "A UE e o Ensino e a Formação profissional",
+      "l": "https://observador.pt/opiniao/a-estrategia-europeia-para-o-ensino-e-a-formacao-profissionais-2026-2030/",
+      "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A763%3A763%3Anowe%3A209%3A248%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2021%2F02%2F15172400%2Fhelder-sousa-silva-presidente-da-cm-mafra.jpg",
+      "p": "2026-12-27T00:11:50.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "00h. Drone \"provavelmente russo\" viola espaço aéreo polaco",
+      "l": "https://observador.pt/programas/noticiario/00h-drone-provavelmente-russo-viola-espaco-aereo-polaco/",
+      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "p": "2026-12-27T00:10:21.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "A violência a que nos autorizamos",
+      "l": "https://www.publico.pt/2026/12/27/opiniao/opiniao/violencia-autorizamos-2199215",
+      "i": "",
+      "p": "2026-12-27T00:10:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+      "n": "Público",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Greves Natalícias ou privatização da CP?",
+      "l": "https://observador.pt/opiniao/greves-natalicias-ou-privatizacao-da-cp/",
+      "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A500%3A500%3Anowe%3A0%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2020%2F05%2F09210104%2Ffoto_prof_luis_valadares_tavares.jpg",
+      "p": "2026-12-27T00:08:35.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Ver crescer os outros",
+      "l": "https://www.publico.pt/2026/12/27/opiniao/cronica/crescer-2199486",
+      "i": "",
+      "p": "2026-12-27T00:05:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+      "n": "Público",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Resposta e dicas do Wordle de hoje para #2017 em 27 de dezembro",
+      "l": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
+      "i": "https://www.nme.com/wp-content/uploads/2023/10/Wordle-credit-Jakub-PorzyckiNurPhoto-via-Getty@2000x1270.jpg",
+      "p": "2026-12-27T00:01:34.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
+      "n": "NME",
+      "c": "Música"
+    },
+    {
+      "t": "Respostas e dicas de ‘Conexões’ para hoje, 27 de dezembro",
+      "l": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
+      "i": "https://www.nme.com/wp-content/uploads/2023/12/NYT-Connections-answers-and-hints.jpg",
+      "p": "2026-12-27T00:00:27.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
+      "n": "NME",
+      "c": "Música"
+    },
+    {
+      "t": "Resposta Globle hoje – aqui está a resposta e dicas para 27 de dezembro",
+      "l": "https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991",
+      "i": "https://www.nme.com/wp-content/uploads/2024/01/globle@2000x1270.jpg",
+      "p": "2026-12-27T00:00:17.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
+      "n": "NME",
+      "c": "Música"
+    },
+    {
+      "t": "Resposta estruturada hoje – aqui está a solução para 27 de dezembro",
+      "l": "https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186",
+      "i": "https://www.nme.com/wp-content/uploads/2022/03/Framed-header-1.jpg",
+      "p": "2026-12-27T00:00:09.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
+      "n": "NME",
+      "c": "Música"
+    },
+    {
+      "t": "23h Tempo de espera na urgência do Hospital Amadora-Sintra chega às 10 horas",
+      "l": "https://www.rtp.pt/noticias/noticiario-antena1/23h-tempo-de-espera-na-urgencia-do-hospital-amadora-sintra-chega-as-10-horas_a1_1787870",
+      "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
+      "p": "2026-12-27T00:00:04.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+      "n": "RTP",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Deixem-nos estar orgulhosos da criação, caramba!",
+      "l": "https://www.publico.pt/2026/12/27/opiniao/opiniao/deixemnos-estar-orgulhosos-criacao-caramba-2199488",
+      "i": "",
+      "p": "2026-12-27T00:00:01.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+      "n": "Público",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Pelo terceiro sábado seguido, Telavive protesta contra Eisenkot. Confrontos provocam dezenas de feridos, entre eles 13 polícias",
+      "l": "https://www.publico.pt/2026/12/26/mundo/noticia/terceiro-sabado-seguido-telavive-protesta-eisenkot-confrontos-provocam-dezenas-feridos-2199517",
+      "i": "",
+      "p": "2026-12-26T23:53:35.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+      "n": "Público",
+      "c": "Atualidade"
+    },
+    {
+      "t": "&lt;![CDATA[ As verdades de Diogo Costa ]]&gt;",
+      "l": "https://www.record.pt/opiniao/cronistas/vitor-pinto/detalhe/as-verdades-de-diogo-costa",
+      "i": "",
+      "p": "2026-12-26T23:51:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+      "n": "Record",
+      "c": "Desporto"
+    },
+    {
+      "t": "\"Desta vez, fizemos bem as coisas\": J.K. Rowling elogia nova série de 'Harry Potter' e deixa bicada aos filmes",
+      "l": "https://sicnoticias.pt/cultura/livros/2026-12-26-desta-vez-fizemos-bem-as-coisas-j.k.-rowling-elogia-nova-serie-de-harry-potter-e-deixa-bicada-aos-filmes-c0edd389",
+      "i": "https://images.impresa.pt/sicnot/2026-12-26-jk-rowling-6736f26d-1/1.91x1/mw-1200?outputFormat=jpeg",
+      "p": "2026-12-26T23:45:48.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
+      "n": "SIC Notícias",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Santa Clara x Est. Amadora: antevisão, ausências e onzes prováveis",
+      "l": "https://www.zerozero.pt/noticias/santa-clara-x-est-amadora-antevisao-ausencias-e-onzes-provaveis/1295186",
+      "i": "https://www.zerozero.pt/img/noticias/186/imgS620I1295186T20261226172438.png",
+      "p": "2026-12-26T23:30:02.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
+      "n": "ZeroZero",
+      "c": "Desporto"
+    },
+    {
+      "t": "&lt;![CDATA[ A fífia escandalosa de Donnarumma contra o Newcastle: e vão 40 erros diretos para golo ]]&gt;",
+      "l": "https://www.record.pt/internacional/paises/inglaterra/man--city/detalhe/a-fifia-escandalosa-de-donnarumma-contra-o-newcastle-e-vao-40-erros-diretos-para-golo",
+      "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-26-23-14-31-2484148.jpg",
+      "p": "2026-12-26T23:21:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+      "n": "Record",
+      "c": "Desporto"
+    },
+    {
+      "t": "&lt;![CDATA[ Petit contra a malapata do fim de ano do Santa Clara ]]&gt;",
+      "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/santa-clara/detalhe/petit-contra-a-malapata-do-fim-de-ano-do-santa-clara",
+      "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-19-15-35-00-2482847.jpg",
+      "p": "2026-12-26T23:07:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+      "n": "Record",
+      "c": "Desporto"
+    },
+    {
+      "t": "Netanyahu encoraja protestos e manifestantes geram confrontos violentos com forças policiais",
+      "l": "https://www.rtp.pt/noticias/mundo/netanyahu-encoraja-protestos-e-manifestantes-geram-confrontos-violentos-com-forcas-policiais_n1787868",
+      "i": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format",
+      "p": "2026-12-26T22:56:15.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+      "n": "RTP",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Raúl Asencio aconselha Endrick a seguir José Mourinho e elogia Vinícius Júnior: «É impossível estar ao nível em que Cristiano Ronaldo e Messi estiveram no auge da sua forma»",
+      "l": "https://bolanarede.pt/internacional/liga-espanhola/raul-asencio-aconselha-endrick-a-seguir-jose-mourinho-e-elogia-vinicius-junior-e-impossivel-estar-ao-nivel-em-que-cristiano-ronaldo-e-messi-estiveram-no-auge-da-sua-forma/",
+      "i": "https://binny-bolanarede.b-cdn.net/wp-content/uploads/2026/08/Real-Madrid-Jogadores-3-1024x577.jpg",
+      "p": "2026-12-26T22:56:11.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=bolanarede.pt",
+      "n": "Bola na Rede",
+      "c": "Desporto"
+    },
+    {
+      "t": "Exército israelita anuncia ataque contra alto responsável militar do Hezbollah no Líbano",
+      "l": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/exercito-israelita-anuncia-ataque-contra-alto-responsavel-militar-do-hezbollah-no-libano_n1787869",
+      "i": "https://cdn-images.rtp.pt/icm/noticias/images/13/133fa37bf2cfc5e0727fb43d0755ac46?w=350&q=50&rect=0,176,1500,822&auto=format",
+      "p": "2026-12-26T22:54:36.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+      "n": "RTP",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Iraola revoltado com arbitragem do jogo com o Hull: «O assistente pediu-me desculpa»",
+      "l": "https://www.zerozero.pt/noticias/iraola-revoltado-com-arbitragem-do-jogo-com-o-hull-o-assistente-pediu-me-desculpa/1295341",
+      "i": "https://www.zerozero.pt/img/noticias/341/imgS620I1295341T20261226225246.jpg",
+      "p": "2026-12-26T22:53:06.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
+      "n": "ZeroZero",
+      "c": "Desporto"
+    },
+    {
+      "t": "Netanyahu volta a mobilizar apoiantes contra Eisenkot: confrontos em Telavive deixam cinco polícias feridos",
+      "l": "https://sapo.pt/artigo/com-netanyahu-a-mobilizar-a-oposicao-eisenkot-denuncia-campanha-de-mentiras-contra-governo-de-israel-6b303c19a27590ca0ef1e94c",
+      "i": "https://thumbs.web.sapo.io/?H=630&W=1120&crop=center&delay_optim=1&epic=V2%3AwI2p2UA8wnFoG5bPNOZ62VwjG4lUnQa%2B2UKycvsgmy42OuZPhxPf6dpeiwP6duzAV9%2F%2FBGwzE0wNfMSTd5TLo4HimGtRgAF4vIshvKY4VddxE6GtGdeTCi9X%2FP5VKKN6",
+      "p": "2026-12-26T22:45:25.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=mag.sapo.pt",
+      "n": "SAPO Mag",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Asencio aconselha Endrick a ficar no Real: «Se Mourinho te pede para ficares...»",
+      "l": "https://www.zerozero.pt/noticias/asencio-aconselha-endrick-a-ficar-no-real-se-mourinho-te-pede-para-ficares/1295305",
+      "i": "https://www.zerozero.pt/img/noticias/305/imgS620I1295305T20261226224017.jpg",
+      "p": "2026-12-26T22:41:20.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
+      "n": "ZeroZero",
+      "c": "Desporto"
+    },
+    {
       "t": "Nuno Moreira prepara-se para trocar de clube orientado por português nas Américas em negócio de 1,8 milhões de euros",
       "l": "https://bolanarede.pt/internacional/resto-do-mundo/nuno-moreira-prepara-se-para-trocar-de-clube-orientado-por-portugues-nas-americas-em-negocio-de-18-milhoes-de-euros/",
       "i": "",
@@ -265,13 +697,13 @@
       "c": "Desporto"
     },
     {
-      "t": "City vence Newcastle e pressiona Arsenal na liga",
-      "l": "https://observador.pt/2026/12/26/manchester-city-vence-em-st-james-park-e-fica-a-tres-pontos-do-lider-arsenal/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1126:nowe:0:55/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/26223507/48347186.jpg",
-      "p": "2026-12-26T22:39:26.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
-      "c": "Atualidade"
+      "t": "Betis identifica três jogadores da Liga Portugal Betclic para o mercado de inverno",
+      "l": "https://www.zerozero.pt/noticias/betis-identifica-tres-jogadores-da-liga-portugal-betclic-para-o-mercado-de-inverno/1295298",
+      "i": "https://www.zerozero.pt/img/noticias/298/imgS620I1295298T20261226223630.jpg",
+      "p": "2026-12-26T22:37:55.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
+      "n": "ZeroZero",
+      "c": "Desporto"
     },
     {
       "t": "Aviões de reabastecimento norte-americanos chegam Ã Florida, a menos de 150 quilómetros de Cuba",
@@ -316,6 +748,15 @@
       "p": "2026-12-26T22:30:09.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
       "n": "RTP",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Casas de apostas no futebol: a mão de ferro em Inglaterra e o braço-de-ferro em Portugal",
+      "l": "https://www.publico.pt/2026/12/26/desporto/noticia/casas-apostas-futebol-mao-ferro-inglaterra-bracodeferro-portugal-2199515",
+      "i": "",
+      "p": "2026-12-26T22:30:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+      "n": "Público",
       "c": "Atualidade"
     },
     {
@@ -391,15 +832,6 @@
       "c": "Atualidade"
     },
     {
-      "t": "22h. IPMA prevê descida das temperaturas na passagem de ano",
-      "l": "https://observador.pt/programas/noticiario/as-noticias-das-22h-1922/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-      "p": "2026-12-26T22:13:03.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
-      "c": "Atualidade"
-    },
-    {
       "t": "Israel anuncia ataque contra alto responsável militar do Hezbollah no Líbano",
       "l": "https://expresso.pt/medio-oriente/conflito/2026-12-26-israel-anuncia-ataque-contra-alto-responsavel-militar-do-hezbollah-no-libano-9d103195",
       "i": "https://images.impresa.pt/expresso/2026-09-01-tanque_guerra_israel-188ee649/1.91x1/mw-1200?outputFormat=jpeg",
@@ -418,30 +850,12 @@
       "c": "Atualidade"
     },
     {
-      "t": "Perfumes para Ventura e o Tutankhamon. Ofertas aos deputados",
-      "l": "https://observador.pt/especiais/dos-perfumes-para-ventura-a-mascara-de-tutankhamon-o-que-mostram-os-registos-de-ofertas-e-viagens-dos-deputados/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1121:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/11/09110628/48094932.jpg",
-      "p": "2026-12-26T22:04:12.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
-      "c": "Atualidade"
-    },
-    {
       "t": "Huntelaar revela ter sofrido esgotamento: «Estou a recompor-me pouco a pouco»",
       "l": "https://www.zerozero.pt/noticias/huntelaar-revela-ter-sofrido-esgotamento-estou-a-recompor-me-pouco-a-pouco/1295288",
       "i": "https://www.zerozero.pt/img/noticias/288/imgS620I1295288T20261226220219.jpg",
       "p": "2026-12-26T22:04:06.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
       "n": "ZeroZero",
-      "c": "Desporto"
-    },
-    {
-      "t": "&lt;![CDATA[ Ainda o vestido vermelho da mulher de Kiwior: «Estou a receber mensagens bastante desagradáveis» ]]&gt;",
-      "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/ainda-o-vestido-vermelho-da-namorada-de-kiwior-estou-a-receber-mensagens-bastante-desagradaveis",
-      "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-26-22-08-09-2484139.png",
-      "p": "2026-12-26T22:04:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-      "n": "Record",
       "c": "Desporto"
     },
     {
@@ -463,15 +877,6 @@
       "c": "Desporto"
     },
     {
-      "t": "Jornal Die Welt escreve \"triste fim de carreira de Ronaldo no deserto\"",
-      "l": "https://www.rtp.pt/noticias/futebol-internacional/jornal-die-welt-escreve-triste-fim-de-carreira-de-ronaldo-no-deserto_d1787863",
-      "i": "https://cdn-images.rtp.pt/icm/noticias/images/39/39debc572f9b0a91fdccee675581c8a0.JPG?w=350&q=50&auto=format",
-      "p": "2026-12-26T22:02:08.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-      "n": "RTP",
-      "c": "Atualidade"
-    },
-    {
       "t": "&#34;A vida real nem sempre tem um final feliz&#34;: o trailer da terceira temporada de &#34;The Pitt&#34;",
       "l": "https://sapo.pt/artigo/a-vida-real-nem-sempre-tem-um-final-feliz-o-trailer-da-terceira-temporada-de-the-pitt-6b296714531a9fa317f32260",
       "i": "https://thumbs.web.sapo.io/?H=720&W=1280&crop=center&delay_optim=1&epic=V2%3ASHptgUldxjCeiMN9WhVDDyeKssxlgKAaQuDOr5PDGPiG2n0cqBOvI9LlYNpIKzyY4bNzPK28YzEpN4o25bUgSpbUUm8RpHv3XxsFbNxQlKGfvAmIDGsaKq53vR9mkmDB",
@@ -479,6 +884,15 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=sapo.pt",
       "n": "Cinema e Séries",
       "c": "Cultura"
+    },
+    {
+      "t": "\"Cubanos vão defender a sua soberania até à morte\", garante Associação Portugal-Cuba",
+      "l": "https://rr.pt/noticia/mundo/2026/12/26/cubanos-vao-defender-a-sua-soberania-ate-a-morte-garante-associacao-portugal-cuba/498975/?utm_medium=rss",
+      "i": "https://images.rr.pt/4802731315068f8829dd_standard.jpg",
+      "p": "2026-12-26T22:00:48.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+      "n": "Renascença",
+      "c": "Atualidade"
     },
     {
       "t": "âThe Kingâs Trust: Um Legado Realâ. Rei Carlos III e Idris Elba juntam-se num documentário cheio de esperança",
@@ -496,15 +910,6 @@
       "p": "2026-12-26T21:59:21.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
       "n": "ZeroZero",
-      "c": "Desporto"
-    },
-    {
-      "t": "&lt;![CDATA[ Man. City vence em Newcastle com golaço de Doku a salvar mais um erro de Donnarruma ]]&gt;",
-      "l": "https://www.record.pt/internacional/paises/inglaterra/detalhe/newcastle-man-city-em-direto",
-      "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-26-21-46-49-2484134.jpg",
-      "p": "2026-12-26T21:59:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-      "n": "Record",
       "c": "Desporto"
     },
     {
@@ -562,12 +967,12 @@
       "c": "Cultura"
     },
     {
-      "t": "Israel: Milhares de manifestantes em Telavive em novo protesto antigovernamental",
-      "l": "https://executivedigest.sapo.pt/israel-milhares-de-manifestantes-em-telavive-em-novo-protesto-antigovernamental/",
-      "i": "https://thumbs.web.sapo.io/?H=630&W=1120&crop=center&delay_optim=1&epic=V2%3AL6PcyV9sMgB2BAg%2F6bcXxK1RnpSNuxVMZ4m%2Bup4SrO60nbvcyHkiZyhfm5oCmuYPALBSNqqPWoZgmfgpiDT4rzm69sd5F4iH8lYP8au7n8ubMpjlK3LnTTQYav0pOi4p",
-      "p": "2026-12-26T21:53:10.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=mag.sapo.pt",
-      "n": "SAPO Mag",
+      "t": "Simone Inzaghi operado de urgência",
+      "l": "https://rr.pt/bola-branca/noticia/futebol-internacional/2026/12/26/simone-inzaghi-operado-de-urgencia/498976/?utm_medium=rss",
+      "i": "https://images.rr.pt/41925451967549c06ea0_standard.jpg",
+      "p": "2026-12-26T21:54:35.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+      "n": "Renascença",
       "c": "Atualidade"
     },
     {
@@ -580,15 +985,6 @@
       "c": "Desporto"
     },
     {
-      "t": "&lt;![CDATA[ FC Porto sem sinais sobre eventual saída de Gimenez em janeiro ]]&gt;",
-      "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/fc-porto-sem-sinais-sobre-eventual-saida-de-gimenez-em-janeiro",
-      "i": "https://cdn.record.pt/images/2026-11/img_220x220uu2026-11-24-23-11-14-2477238.jpg",
-      "p": "2026-12-26T21:50:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-      "n": "Record",
-      "c": "Desporto"
-    },
-    {
       "t": "Ye provoca ‘filme de casamento’ com Bianca Censori após celebração repleta de estrelas",
       "l": "https://www.billboard.com/music/music-news/kanye-west-wedding-film-bianca-censori-1236413562/",
       "i": "https://www.billboard.com/wp-content/uploads/2026/12/2298597919-e1798042564468.jpg?w=237&#038;h=147&#038;crop=1",
@@ -596,15 +992,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
       "n": "Billboard",
       "c": "Música"
-    },
-    {
-      "t": "&lt;![CDATA[ IPMA prevê descida das temperaturas e possibilidade de chuva no fim do ano ]]&gt;",
-      "l": "https://www.record.pt/fora-de-campo/detalhe/ipma-preve-descida-das-temperaturas-e-possibilidade-de-chuva-no-fim-do-ano",
-      "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-26-21-47-00-2484135.jpg",
-      "p": "2026-12-26T21:48:22.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-      "n": "Record",
-      "c": "Desporto"
     },
     {
       "t": "IPMA prevê descida de temperaturas e chuva fraca para o fim de ano em Portugal",
@@ -652,39 +1039,12 @@
       "c": "Atualidade"
     },
     {
-      "t": "&lt;![CDATA[ Perdeu o pai há um mês e estreou-se na Premier League aos 27 anos: «Esteve a olhar por mim» ]]&gt;",
-      "l": "https://www.record.pt/internacional/paises/inglaterra/brentford/detalhe/perdeu-o-pai-ha-um-mes-e-estreou-se-na-premier-league-aos-27-anos-esteve-a-olhar-por-mim",
-      "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-26-21-20-00-2484131.jpg",
-      "p": "2026-12-26T21:36:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-      "n": "Record",
-      "c": "Desporto"
-    },
-    {
-      "t": "&lt;![CDATA[ Vestido vermelho da mulher de Kiwior dá que falar: «Não tenho pachorra para estas parvoíces» ]]&gt;",
-      "l": "https://www.record.pt/multimedia/videos/detalhe/vestido-vermelho-da-mulher-de-kiwior-nao-tenho-pachorra-para-estas-parvoices",
-      "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-26-22-05-54-2484138.jpg",
-      "p": "2026-12-26T21:36:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-      "n": "Record",
-      "c": "Desporto"
-    },
-    {
-      "t": "&lt;![CDATA[ Nuno Moreira a caminho do Santos Laguna de Renato Paiva ]]&gt;",
-      "l": "https://www.record.pt/internacional/detalhe/nuno-moreira-a-caminho-do-santos-laguna-de-renato-paiva",
-      "i": "https://cdn.record.pt/images/2026-01/img_220x220uu2026-01-27-00-06-24-2417611.jpg",
-      "p": "2026-12-26T21:33:36.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-      "n": "Record",
-      "c": "Desporto"
-    },
-    {
-      "t": "IPMA prevê chuva e frio no fim do ano em Portugal",
-      "l": "https://observador.pt/2026/12/26/ipma-preve-descida-das-temperaturas-e-possibilidade-de-chuva-no-fim-do-ano/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1123:nowe:0:211/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/02/09212606/46498199.jpg",
-      "p": "2026-12-26T21:31:46.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
+      "t": "Drone russo viola espaço aéreo da Polónia e cai perto da fronteira com a Ucrânia",
+      "l": "https://rr.pt/noticia/mundo/2026/12/26/drone-russo-viola-espaco-aereo-da-polonia-e-cai-perto-da-fronteira-com-a-ucrania/498973/?utm_medium=rss",
+      "i": "https://images.rr.pt/4814228137894ded9326_standard.jpg",
+      "p": "2026-12-26T21:36:46.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+      "n": "Renascença",
       "c": "Atualidade"
     },
     {
@@ -697,30 +1057,12 @@
       "c": "Atualidade"
     },
     {
-      "t": "Timothy Garton Ash: “Ser europeu hoje é estar em casa no estrangeiro”",
-      "l": "https://www.publico.pt/2026/12/26/culturaipsilon/entrevista/timothy-garton-ash-europeu-hoje-estar-casa-estrangeiro-2199109",
-      "i": "",
-      "p": "2026-12-26T21:30:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-      "n": "Público",
-      "c": "Atualidade"
-    },
-    {
       "t": "Portugal entre os nomeados para Melhor Seleção Masculina do Mundo",
       "l": "https://www.zerozero.pt/noticias/portugal-entre-os-nomeados-para-melhor-selecao-masculina-do-mundo/1295310",
       "i": "https://www.zerozero.pt/img/noticias/310/imgS620I1295310T20261226212634.jpg",
       "p": "2026-12-26T21:29:45.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
       "n": "ZeroZero",
-      "c": "Desporto"
-    },
-    {
-      "t": "&lt;![CDATA[ Sporting prepara surpresa para o dérbi com o Benfica na Luz? «Vêm aí novidades...» ]]&gt;",
-      "l": "https://www.record.pt/multimedia/record-na-hora/detalhe/sporting-prepara-surpresa-para-o-derbi-com-o-benfica-na-luz-vem-ai-novidades",
-      "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-26-21-16-18-2484130.jpg",
-      "p": "2026-12-26T21:29:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-      "n": "Record",
       "c": "Desporto"
     },
     {
@@ -751,33 +1093,6 @@
       "c": "Desporto"
     },
     {
-      "t": "Liverpool não passa em Hull e falha subida ao pódio da Premier League",
-      "l": "https://www.rtp.pt/noticias/futebol-internacional/liverpool-nao-passa-em-hull-e-falha-subida-ao-podio-da-premier-league_d1787860",
-      "i": "https://cdn-images.rtp.pt/icm/noticias/images/1a/1a69544fb11f65059d5f810c89648052.JPG?w=350&q=50&auto=format",
-      "p": "2026-12-26T21:23:45.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-      "n": "RTP",
-      "c": "Atualidade"
-    },
-    {
-      "t": "21h Urgência do Hospital Amadora-Sintra, o tempo de espera é de quase 10 horas",
-      "l": "https://www.rtp.pt/noticias/noticiario-antena1/21h-urgencia-do-hospital-amadora-sintra-o-tempo-de-espera-e-de-quase-10-horas_a1_1787861",
-      "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
-      "p": "2026-12-26T21:23:03.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-      "n": "RTP",
-      "c": "Atualidade"
-    },
-    {
-      "t": "20h O exército da Polónia acusa a Rússia de ter violado o espaço aéreo polaco",
-      "l": "https://www.rtp.pt/noticias/noticiario-antena1/20h-o-exercito-da-polonia-acusa-a-russia-de-ter-violado-o-espaco-aereo-polaco_a1_1787859",
-      "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
-      "p": "2026-12-26T21:18:03.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-      "n": "RTP",
-      "c": "Atualidade"
-    },
-    {
       "t": "Minissérie de 6 episódios da Netflix é perfeita para os fãs de Chernobyl",
       "l": "https://www.magazine-hd.com/apps/wp/netflix-minisserie-criancas-chumbo-catalogo/",
       "i": "",
@@ -794,33 +1109,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=4gnews.pt",
       "n": "4gnews",
       "c": "Tek"
-    },
-    {
-      "t": "21h. Gaza. 11 mortos em novo ataque israelita",
-      "l": "https://observador.pt/programas/noticiario/as-noticias-das-21h-1857/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-      "p": "2026-12-26T21:12:37.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
-      "c": "Atualidade"
-    },
-    {
-      "t": "Como vai estar o tempo no fim do ano? Prevê-se descida das temperaturas e talvez chuva fraca",
-      "l": "https://www.publico.pt/2026/12/26/azul/noticia/vai-estar-tempo-fim-ano-prevese-descida-temperaturas-possibilidade-chuva-2199516",
-      "i": "",
-      "p": "2026-12-26T21:10:50.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-      "n": "Público",
-      "c": "Atualidade"
-    },
-    {
-      "t": "&lt;![CDATA[ Pablo Fernández perto de trocar a União de Leiria pelo Farense ]]&gt;",
-      "l": "https://www.record.pt/futebol/futebol-nacional/2--liga/farense/detalhe/pablo-fernandez-perto-de-trocar-a-uniao-de-leiria-pelo-farense",
-      "i": "https://cdn.record.pt/images/2025-08/img_220x220uu2025-08-29-22-09-00-2386657.png",
-      "p": "2026-12-26T21:10:06.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-      "n": "Record",
-      "c": "Desporto"
     },
     {
       "t": "Eterno alvo do Sporting: Deportivo de La Coruña define preço de Yeremay Hernández para o mercado de janeiro",
@@ -841,15 +1129,6 @@
       "c": "Desporto"
     },
     {
-      "t": "Respeitinho não, é mesmo medo",
-      "l": "https://www.publico.pt/2026/12/26/p3/cronica/respeitinho-nao-medo-2199365",
-      "i": "",
-      "p": "2026-12-26T21:04:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-      "n": "Público",
-      "c": "Atualidade"
-    },
-    {
       "t": "Janeiro arranca com más notícias para os portugueses com Via Verde",
       "l": "https://www.magazine-hd.com/apps/wp/janeiro-arranca-com-mas-noticias-portugueses-via-verde/",
       "i": "",
@@ -868,39 +1147,12 @@
       "c": "Tek"
     },
     {
-      "t": "Pelo menos 39 mortos em dois dias durante distribuição de alimentos na Nigéria",
-      "l": "https://www.publico.pt/2026/12/26/mundo/noticia/menos-39-mortos-dois-dias-durante-distribuicao-alimentos-nigeria-2199513",
+      "t": "FC Porto quer fechar o ano em beleza na fortaleza azul e branca",
+      "l": "https://www.abola.pt/noticias/fc-porto-quer-fechar-o-ano-em-beleza-na-fortaleza-azul-e-branca-2026122512030812095",
       "i": "",
       "p": "2026-12-26T21:00:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-      "n": "Público",
-      "c": "Atualidade"
-    },
-    {
-      "t": "&lt;![CDATA[ Entrevista completa a Diogo Costa: frustração com arbitragem é \"gasolina\" para o FC Porto, o futuro e o Sporting ainda na luta ]]&gt;",
-      "l": "https://www.record.pt/multimedia/videos/detalhe/entrevista-completa-a-diogo-costa-frustracao-com-arbitragem-e-gasolina-para-o-fc-porto-o-futuro-e-o-sporting-ainda-na-luta",
-      "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-26-19-24-05-2484106.jpg",
-      "p": "2026-12-26T21:00:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-      "n": "Record",
-      "c": "Desporto"
-    },
-    {
-      "t": "André Clóvis desperta o interesse do futebol chinês",
-      "l": "https://www.zerozero.pt/noticias/andre-clovis-desperta-o-interesse-do-futebol-chines/1295249",
-      "i": "https://www.zerozero.pt/img/noticias/249/imgS620I1295249T20261226205232.jpg",
-      "p": "2026-12-26T20:59:52.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
-      "n": "ZeroZero",
-      "c": "Desporto"
-    },
-    {
-      "t": "Imprensa italiana antevê dominó no mercado de transferências com Federico Gatti a chegar ao Sporting para render ida de Gonçalo Inácio para o AC Milan de Ruben Amorim",
-      "l": "https://bolanarede.pt/nacional/sporting/imprensa-italiana-anteve-domino-no-mercado-de-transferencias-com-federico-gatti-a-chegar-ao-sporting-para-render-ida-de-goncalo-inacio-para-o-ac-milan-de-ruben-amorim/",
-      "i": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f1f5-1f1f9.png",
-      "p": "2026-12-26T20:58:47.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=bolanarede.pt",
-      "n": "Bola na Rede",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
+      "n": "A Bola",
       "c": "Desporto"
     },
     {
@@ -920,15 +1172,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=expresso.pt",
       "n": "Expresso",
       "c": "Atualidade"
-    },
-    {
-      "t": "Â«Passei de sofrer um aborto a ganhar a Liga dos CampeõesÂ»",
-      "l": "https://www.abola.pt/noticias/passei-de-sofrer-um-aborto-a-ganhar-a-liga-dos-campeoes-2026122620525556940",
-      "i": "",
-      "p": "2026-12-26T20:52:55.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
-      "n": "A Bola",
-      "c": "Desporto"
     },
     {
       "t": "Estes são os 7 sketches mais vistos de sempre dos Gato Fedorento (Ricardo Araújo Pereira)",
@@ -958,42 +1201,6 @@
       "c": "Atualidade"
     },
     {
-      "t": "Protestos no Líbano. Hezbollah bloqueia acessos ao aeroporto de Beirute",
-      "l": "https://www.rtp.pt/noticias/mundo/protestos-no-libano-hezbollah-bloqueia-acessos-ao-aeroporto-de-beirute_v1787858",
-      "i": "https://cdn-images.rtp.pt/icm/images/d0/d0ea2d77560e36a985984ba720590ad8_N.jpg?",
-      "p": "2026-12-26T20:49:48.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-      "n": "RTP",
-      "c": "Atualidade"
-    },
-    {
-      "t": "Hansi Flick trava saída de Alejandro Balde para o Liverpool",
-      "l": "https://www.zerozero.pt/noticias/hansi-flick-trava-saida-de-alejandro-balde-para-o-liverpool/1295289",
-      "i": "https://www.zerozero.pt/img/noticias/289/imgS620I1295289T20261226204830.jpg",
-      "p": "2026-12-26T20:48:55.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
-      "n": "ZeroZero",
-      "c": "Desporto"
-    },
-    {
-      "t": "Mais restaurantes a fechar. Maior número de insolvências dos últimos 5 anos",
-      "l": "https://www.rtp.pt/noticias/economia/mais-restaurantes-a-fechar-maior-numero-de-insolvencias-dos-ultimos-5-anos_v1787856",
-      "i": "https://cdn-images.rtp.pt/icm/images/95/9559f39438ea835f35777bc163f2aada_N.jpg?",
-      "p": "2026-12-26T20:42:49.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-      "n": "RTP",
-      "c": "Atualidade"
-    },
-    {
-      "t": "Bruno Pinheiro suspenso e multado após jogo em Braga",
-      "l": "https://www.zerozero.pt/noticias/bruno-pinheiro-suspenso-e-multado-apos-jogo-em-braga/1295234",
-      "i": "https://www.zerozero.pt/img/noticias/234/imgS620I1295234T20261226204050.jpg",
-      "p": "2026-12-26T20:41:14.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
-      "n": "ZeroZero",
-      "c": "Desporto"
-    },
-    {
       "t": "Doja Cat Surprise lança ‘Girljunk Mixtape’, coleção de 20 músicas inéditas",
       "l": "https://www.rollingstone.com/music/music-news/doja-cat-surprise-releases-girljunk-mixtape-1235683558/",
       "i": "",
@@ -1001,15 +1208,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
       "n": "Rolling Stone",
       "c": "Música"
-    },
-    {
-      "t": "Torcida Verde apela ao boicote da compra de camisolas com publicidade por parte dos adeptos",
-      "l": "https://www.zerozero.pt/noticias/torcida-verde-apela-ao-boicote-da-compra-de-camisolas-com-publicidade-por-parte-dos-adeptos/1295282",
-      "i": "https://www.zerozero.pt/img/noticias/282/imgS620I1295282T20261226202925.jpg",
-      "p": "2026-12-26T20:38:02.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
-      "n": "ZeroZero",
-      "c": "Desporto"
     },
     {
       "t": "Netanyahu volta a mobilizar apoiantes contra Eisenkot: confrontos em Telavive deixam cinco polícias feridos",
@@ -1057,15 +1255,6 @@
       "c": "Cultura"
     },
     {
-      "t": "Eisenkot denuncia planos de assassinato ligados à oposição",
-      "l": "https://observador.pt/2026/12/26/eisenkot-alerta-que-mentiras-sobre-governo-israelita-estao-a-gerar-planos-de-assassinato/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:48/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/26195455/48324917.jpg",
-      "p": "2026-12-26T20:23:35.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
-      "c": "Atualidade"
-    },
-    {
       "t": "Ferido em estado grave helitransportado para Lisboa após violenta colisão em Olhão",
       "l": "https://sapo.pt/artigo/ferido-em-estado-grave-helitransportado-para-lisboa-apos-violenta-colisao-em-olhao-6b30144da27590ca0eef3a2d",
       "i": "https://thumbs.web.sapo.io/?H=627&W=1114&crop=center&delay_optim=1&epic=V2%3Ay7dy4Ji5a9SxH1WdubpaWX7jAPwd24yPbKemH1vW9SJN5%2FhltPKUpuxtwzaaR3jwrE7ewBZxSfsUshd1J8%2FNoCTOaDN4vTNrQXfk%2BJ%2BLr%2B%2BfMbfTG2%2Fe38ZJ0ScnaadA",
@@ -1102,39 +1291,12 @@
       "c": "Cultura"
     },
     {
-      "t": "Dez anos de Guterres na ONU: um secretário-geral que ficou aquém",
-      "l": "https://www.publico.pt/2026/12/26/mundo/noticia/dez-anos-guterres-onu-secretariogeral-ficou-aquem-2199272",
-      "i": "",
-      "p": "2026-12-26T20:15:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-      "n": "Público",
-      "c": "Atualidade"
-    },
-    {
       "t": "\"Não haverá rendição nem surpresas\": Presidente de Cuba responde às ameaças dos EUA",
       "l": "https://rr.pt/noticia/mundo/2026/12/26/nao-havera-rendicao-nem-surpresas-presidente-de-cuba-responde-as-ameacas-dos-eua/498968/?utm_medium=rss",
       "i": "https://images.rr.pt/467966775376359995ef_standard.jpg",
       "p": "2026-12-26T20:14:13.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
       "n": "Renascença",
-      "c": "Atualidade"
-    },
-    {
-      "t": "20h. Navio guerra norte-americano avistado ao largo de Cuba",
-      "l": "https://observador.pt/programas/noticiario/as-noticias-das-20h-2119/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-      "p": "2026-12-26T20:10:44.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
-      "c": "Atualidade"
-    },
-    {
-      "t": "GNR detém em Braga neerlandês de 43 anos procurado por homicídio",
-      "l": "https://www.publico.pt/2026/12/26/sociedade/noticia/gnr-detem-braga-neerlandes-43-anos-procurado-homicidio-2199514",
-      "i": "",
-      "p": "2026-12-26T20:05:30.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-      "n": "Público",
       "c": "Atualidade"
     },
     {
@@ -1147,39 +1309,12 @@
       "c": "Atualidade"
     },
     {
-      "t": "Incêndio em Castelo Branco faz três feridos",
-      "l": "https://observador.pt/2026/12/26/incendio-em-predio-de-castelo-branco-provoca-tres-feridos-e-quatro-assistidos/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1605:902:nowe:0:142/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/07/05100038/gco-incendio-vouzela-4-julho-2026-011.jpg",
-      "p": "2026-12-26T20:04:04.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
-      "c": "Atualidade"
-    },
-    {
-      "t": "Oito mortos em ataque terrorista na noite de Natal",
-      "l": "https://observador.pt/2026/12/26/pelo-menos-oito-mortos-em-mocambique-num-ataque-terrorista-em-muidumbe/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1121:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2023/08/23113420/41095953-1.jpg",
-      "p": "2026-12-26T19:55:58.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
-      "c": "Atualidade"
-    },
-    {
       "t": "Rangers reforça liderança",
       "l": "https://rr.pt/bola-branca/noticia/futebol-internacional/2026/12/26/rangers-reforca-lideranca/498967/?utm_medium=rss",
       "i": "https://images.rr.pt/jogador-do-vitoria-de-guimaraes-f-hugo-delgado9704ccc3_standard.jpg",
       "p": "2026-12-26T19:55:29.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
       "n": "Renascença",
-      "c": "Atualidade"
-    },
-    {
-      "t": "Cheias ameaçam norte de Moçambique",
-      "l": "https://observador.pt/2026/12/26/autoridades-mocambicanas-alertam-para-risco-de-inundacoes-no-norte-do-pais/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:25/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/26193507/46460105.jpg",
-      "p": "2026-12-26T19:54:04.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
       "c": "Atualidade"
     },
     {
@@ -1219,24 +1354,6 @@
       "c": "Cultura"
     },
     {
-      "t": "Quatro petroleiros incendiados depois de colidirem com minas navais no estreito de Ormuz, diz o Irão",
-      "l": "https://www.publico.pt/2026/12/26/mundo/noticia/quatro-petroleiros-incendiados-colidirem-minas-navais-estreito-ormuz-irao-2199510",
-      "i": "",
-      "p": "2026-12-26T19:41:15.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-      "n": "Público",
-      "c": "Atualidade"
-    },
-    {
-      "t": "Johan Manzambi é um homem de esquerda. E de direita. E do centrão",
-      "l": "https://www.publico.pt/2026/12/26/desporto/noticia/johan-manzambi-homem-esquerda-direita-centrao-2199512",
-      "i": "",
-      "p": "2026-12-26T19:40:25.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-      "n": "Público",
-      "c": "Atualidade"
-    },
-    {
       "t": "Espaço aéreo da Polónia violado por drone russo",
       "l": "https://sicnoticias.pt/mundo/europa/2026-12-26-espaco-aereo-polaco-violado-por-drone-russo-0d9072c3",
       "i": "https://images.impresa.pt/sicnot/2026-09-24-governo-polonia-67492913/1.91x1/mw-1200?outputFormat=jpeg",
@@ -1244,6 +1361,15 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
       "n": "SIC Notícias",
       "c": "Atualidade"
+    },
+    {
+      "t": "Mac Allister ainda deu esperança ao Liverpool, mas Hull é mesmo fortaleza",
+      "l": "https://www.abola.pt/noticias/mac-allister-ainda-deu-esperanca-ao-liverpool-mas-hull-e-mesmo-fortaleza-2026122619364479196",
+      "i": "",
+      "p": "2026-12-26T19:36:44.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
+      "n": "A Bola",
+      "c": "Desporto"
     },
     {
       "t": "Treinador do Académico de Viseu punido com um jogo de castigo",
@@ -1264,15 +1390,6 @@
       "c": "Desporto"
     },
     {
-      "t": "Sem sinal do jovem desaparecido na Póvoa de Varzim, buscas retomam no domingo",
-      "l": "https://www.publico.pt/2026/12/26/local/noticia/sinal-jovem-desaparecido-povoa-varzim-buscas-retomam-domingo-2199511",
-      "i": "",
-      "p": "2026-12-26T19:31:53.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-      "n": "Público",
-      "c": "Atualidade"
-    },
-    {
       "t": "Drama com Maggie Smith (Harry Potter) estreia finalmente no canal Cinemundo",
       "l": "https://www.magazine-hd.com/apps/wp/drama-maggie-smith-harry-potter-estreia-canal-cinemundo-downton-abbey/",
       "i": "",
@@ -1282,10 +1399,19 @@
       "c": "Cultura"
     },
     {
-      "t": "Balanço de 2026 do Benfica: de Mourinho e âzero titoliâ Ã esperança no 39 com Marco Silva",
-      "l": "https://www.abola.pt/noticias/balanco-de-2026-do-benfica-de-mourinho-e-zero-titoli-a-esperanca-no-39-com-marco-silva-2026122614434791267",
+      "t": "Â«Gonçalo Ramos? Vejo-o mais no Como do que no Milan...Â»",
+      "l": "https://www.abola.pt/noticias/goncalo-ramos-vejo-o-mais-no-como-do-que-no-milan-2026122619184249740",
       "i": "",
-      "p": "2026-12-26T19:30:00.000Z",
+      "p": "2026-12-26T19:27:57.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
+      "n": "A Bola",
+      "c": "Desporto"
+    },
+    {
+      "t": "Quase licenciado em psicologia, Trey Murphy falou do impacto de um telefonema que o impediu voltar a casa",
+      "l": "https://www.abola.pt/noticias/quase-licenciado-em-psicologia-trey-murphy-falou-do-impacto-de-um-telefonema-que-o-impediu-voltar-a-casa-2026122619163642831",
+      "i": "",
+      "p": "2026-12-26T19:22:31.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
       "n": "A Bola",
       "c": "Desporto"
@@ -1313,15 +1439,6 @@
       "l": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/12/26/petit-estrela-tem-jogadores-de-qualidade/498966/?utm_medium=rss",
       "i": "https://images.rr.pt/480136541347aa29574d_standard.jpg",
       "p": "2026-12-26T19:12:32.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-      "n": "Renascença",
-      "c": "Atualidade"
-    },
-    {
-      "t": "GNR detém em Braga homem procurado por homicídio nos Países Baixos",
-      "l": "https://rr.pt/noticia/pais/2026/12/26/gnr-detem-em-braga-homem-procurado-por-homicidio-nos-paises-baixos/498965/?utm_medium=rss",
-      "i": "https://images.rr.pt/35118685582244fa76a5_standard.JPG",
-      "p": "2026-12-26T19:10:54.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
       "n": "Renascença",
       "c": "Atualidade"
@@ -1381,24 +1498,6 @@
       "c": "Música"
     },
     {
-      "t": "Bruno Pinheiro castigado com um jogo",
-      "l": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/12/26/bruno-pinheiro-castigado-com-um-jogo/498962/?utm_medium=rss",
-      "i": "https://images.rr.pt/bruno-pinheiro-paulo-novais4145ad04_standard.jpg",
-      "p": "2026-12-26T18:56:45.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-      "n": "Renascença",
-      "c": "Atualidade"
-    },
-    {
-      "t": "Tem um BMW? Marca vai chamar até dois milhões de veículos à oficina",
-      "l": "https://rr.pt/noticia/economia/2026/12/26/tem-um-bmw-marca-vai-chamar-ate-dois-milhoes-de-veiculos-a-oficina/498961/?utm_medium=rss",
-      "i": "https://images.rr.pt/2026-07-09t135505z-1783605296-dpaf260709x99x13484-rtrfipp-4-car-industry-emblem-manufacturerslogo-trademark876550df_standard.jpg",
-      "p": "2026-12-26T18:56:26.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-      "n": "Renascença",
-      "c": "Atualidade"
-    },
-    {
       "t": "Mariah Carey diz que ‘All I Want for Christmas Is You’ é sua música natalina favorita: ‘Changed My Life’",
       "l": "https://www.billboard.com/music/pop/mariah-carey-all-i-want-for-christmas-is-you-favorite-song-1236413544/",
       "i": "https://www.billboard.com/wp-content/uploads/2026/10/P106DV7E-e1792443186142.jpg?w=237&#038;h=147&#038;crop=1",
@@ -1426,10 +1525,10 @@
       "c": "Cultura"
     },
     {
-      "t": "Ronaldo arrasado na Alemanha: Â«Triste fim de carreira no desertoÂ»",
-      "l": "https://www.abola.pt/noticias/ronaldo-arrasado-na-alemanha-triste-fim-de-carreira-no-deserto-2026122618311880854",
+      "t": "Colega deixa aviso a Endrick: Â«Se Mourinho te pede para ficares...Â»",
+      "l": "https://www.abola.pt/noticias/colega-deixa-aviso-a-endrick-se-mourinho-te-pede-para-ficares-2026122618394102791",
       "i": "",
-      "p": "2026-12-26T18:45:58.000Z",
+      "p": "2026-12-26T18:46:32.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
       "n": "A Bola",
       "c": "Desporto"
@@ -1496,6 +1595,15 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.maistecnologia.com",
       "n": "Mais Tecnologia",
       "c": "Tek"
+    },
+    {
+      "t": "'Seagulls' viram aves de rapina em Craven Cottage (resumo)",
+      "l": "https://www.abola.pt/video/seagulls-viram-aves-de-rapina-em-craven-cottage-resumo-2026122617081217992",
+      "i": "",
+      "p": "2026-12-26T17:57:45.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
+      "n": "A Bola",
+      "c": "Desporto"
     },
     {
       "t": "Norte-americano compra casa e muda-se para uma aldeia algarvia sem nunca a ter visto",
@@ -1579,15 +1687,6 @@
       "c": "Tek"
     },
     {
-      "t": "Â«Já temos 7 penáltis contra nós, só nos f****Â»: Bruno Pinheiro castigado",
-      "l": "https://www.abola.pt/noticias/ja-temos-7-penaltis-contra-nos-so-nos-f-bruno-pinheiro-castigado-2026122617000653424",
-      "i": "",
-      "p": "2026-12-26T17:00:06.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
-      "n": "A Bola",
-      "c": "Desporto"
-    },
-    {
       "t": "Steam não fica para trás da Epic Games e oferece mais 7 jogos completamente grátis",
       "l": "https://4gnews.pt/steam-nao-fica-para-tras-da-epic-games-e-oferece-mais-7-jogos-completamente-gratis/",
       "i": "https://cdn.4gnews.pt/imagens/steam-nao-fica-para-tras-da-epic-games-e-oferece-mais-7-jogos-completamente-gratis-og.jpg",
@@ -1606,15 +1705,6 @@
       "c": "Tek"
     },
     {
-      "t": "Entrou em choque com Amorim e virou 'peso morto': Â«Quer sair, é óbvioÂ»",
-      "l": "https://www.abola.pt/noticias/entrou-em-choque-com-amorim-e-virou-peso-morto-quer-sair-e-obvio-2026122616173057297",
-      "i": "",
-      "p": "2026-12-26T16:32:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
-      "n": "A Bola",
-      "c": "Desporto"
-    },
-    {
       "t": "Novas imagens do iPhone 18 já circulam e revelam surpresa que poucos esperavam",
       "l": "https://4gnews.pt/novas-imagens-do-iphone-18-ja-circulam-e-revelam-surpresa-que-poucos-esperavam/",
       "i": "https://cdn.4gnews.pt/imagens/novas-imagens-do-iphone-18-ja-circulam-e-revelam-surpresa-que-poucos-esperavam-og.jpg",
@@ -1624,9 +1714,9 @@
       "c": "Tek"
     },
     {
-      "t": "Hezbollah interrompe trégua de Natal e bloqueia o aeroporto de Beirute",
-      "l": "https://sapo.pt/artigo/hezbollah-interrompe-tregua-de-natal-e-bloqueia-o-aeroporto-de-beirute-veja-imagens-6b2fe339425707e5abcdede3",
-      "i": "https://thumbs.web.sapo.io/?H=675&W=1200&crop=center&delay_optim=1&epic=V2%3Aq1n1OqMEPfBy6HS1wgYnnAfPNchSOS54HFy5c9G7LWwT2mWiELKB3VKFpcvPNMqfeHjQI6M32sV0M%2FGxWZI1PqagXTmGWgPWpcNxZpyEKD0zaqYiYuujtMPPLPJdr3fZ",
+      "t": "Equador enfrenta inundações e deslizamentos que causam pelo menos 17 mortos",
+      "l": "https://sapo.pt/artigo/equador-enfrenta-inundacoes-e-deslizamentos-que-causam-pelo-menos-17-mortos-6b2fd9cb4ecad1b7e5896532",
+      "i": "https://thumbs.web.sapo.io/?H=675&W=1200&crop=center&delay_optim=1&epic=V2%3A%2F8JO%2BCwDF3532CxQ8aXFXyIkcjoHKQJ9xDYABsPoHviURRZ16Yail9ZdQI1JZsZ%2BW0R5qD%2BvwIJXHWcOmR3xGs9OPiTC791yk%2BiqgXFRMMYOlSvKa%2FzXDeCWDaLCKlqi",
       "p": "2026-12-26T16:21:55.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=mag.sapo.pt",
       "n": "SAPO Mag",
@@ -1757,6 +1847,15 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=4gnews.pt",
       "n": "4gnews",
       "c": "Tek"
+    },
+    {
+      "t": "Prestianni no 'top' das maiores valorizações de 2026",
+      "l": "https://www.abola.pt/noticias/prestianni-no-top-das-maiores-valorizacoes-de-2026-2026122614495956331",
+      "i": "",
+      "p": "2026-12-26T14:49:59.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
+      "n": "A Bola",
+      "c": "Desporto"
     },
     {
       "t": "U2 divulgam especial de Natal em memória de Glen Hansard, falecido este ano",
@@ -1903,15 +2002,6 @@
       "c": "Música"
     },
     {
-      "t": "Mercado FC Porto: plano da SAD para Santiago Gimenez é claro",
-      "l": "https://www.abola.pt/noticias/mercado-fc-porto-plano-da-sad-para-santiago-gimenez-e-claro-2026122613235389872",
-      "i": "",
-      "p": "2026-12-26T13:48:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
-      "n": "A Bola",
-      "c": "Desporto"
-    },
-    {
       "t": "Chegaram os saldos da Zara: os melhores achados de inverno a metade do preço",
       "l": "https://www.nit.pt/compras/moda/chegaram-os-saldos-da-zara-os-melhores-achados-de-inverno-a-metade-do-preco",
       "i": "",
@@ -1955,15 +2045,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=4gnews.pt",
       "n": "4gnews",
       "c": "Tek"
-    },
-    {
-      "t": "De Zerbi: Â«Tenho apenas um arrependimento no Tottenham, não ter mantido PalhinhaÂ»",
-      "l": "https://www.abola.pt/noticias/benfica-de-zerbi-tenho-apenas-um-arrependimento-no-tottenham-nao-ter-mantido-palhinha-2026122612552119431",
-      "i": "",
-      "p": "2026-12-26T13:10:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
-      "n": "A Bola",
-      "c": "Desporto"
     },
     {
       "t": "Roupa Nova surpreende fãs ao anunciar fim da banda após 50 anos",
@@ -2056,15 +2137,6 @@
       "c": "Atualidade"
     },
     {
-      "t": "Pelo menos 33 mulheres assassinadas em Portugal este ano",
-      "l": "https://sicnoticias.pt/pais/2026-12-26-video-pelo-menos-33-mulheres-assassinadas-em-portugal-este-ano-um-aumento-em-relacao-a-2025-0dbc5067",
-      "i": "https://images.impresa.pt/sicnot/2026-11-25-violencia-domestica-mulher-3538b3d1/1.91x1/mw-1200?outputFormat=jpeg",
-      "p": "2026-12-26T11:25:03.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
-      "n": "SIC Notícias",
-      "c": "Atualidade"
-    },
-    {
       "t": "Arcádia chega às Caldas da Rainha com uma nova loja (já são 50 em Portugal)",
       "l": "https://www.nit.pt/comida/restaurantes/arcadia-chega-as-caldas-da-rainha-com-uma-nova-loja-ja-sao-50-em-portugal",
       "i": "",
@@ -2072,33 +2144,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
       "n": "NiT",
       "c": "Cultura"
-    },
-    {
-      "t": "Histórico Café do Abel renasce em Lisboa com um menu de almoço por 7€",
-      "l": "https://www.nit.pt/comida/cafes-e-bares/historico-cafe-do-abel-renasce-em-lisboa-com-um-menu-de-almoco-por-7e",
-      "i": "",
-      "p": "2026-12-26T11:20:18.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
-      "n": "NiT",
-      "c": "Cultura"
-    },
-    {
-      "t": "Alfama vai trocar o Fado pela música dos The Cure durante uma tarde",
-      "l": "https://www.nit.pt/cultura/cinema/alfama-vai-trocar-o-fado-pela-musica-dos-the-cure-durante-uma-tarde",
-      "i": "",
-      "p": "2026-12-26T11:15:54.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
-      "n": "NiT",
-      "c": "Cultura"
-    },
-    {
-      "t": "Homenagem dos Lakers no regresso de LeBron a ex-casa",
-      "l": "https://www.abola.pt/video/homenagem-dos-lakers-no-regresso-de-lebron-a-ex-casa-2026122610413022079",
-      "i": "",
-      "p": "2026-12-26T10:41:30.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
-      "n": "A Bola",
-      "c": "Desporto"
     },
     {
       "t": "As melhores imagens do espaço num calendário de 2027 pronto a imprimir",
@@ -2182,42 +2227,6 @@
       "c": "Música"
     },
     {
-      "t": "Resposta e dicas do Wordle de hoje para #2016 em 26 de dezembro",
-      "l": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
-      "i": "https://www.nme.com/wp-content/uploads/2023/10/Wordle-credit-Jakub-PorzyckiNurPhoto-via-Getty@2000x1270.jpg",
-      "p": "2026-12-26T00:01:34.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
-      "n": "NME",
-      "c": "Música"
-    },
-    {
-      "t": "Respostas e dicas de ‘Conexões’ para hoje, 26 de dezembro",
-      "l": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
-      "i": "https://www.nme.com/wp-content/uploads/2023/12/NYT-Connections-answers-and-hints.jpg",
-      "p": "2026-12-26T00:00:27.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
-      "n": "NME",
-      "c": "Música"
-    },
-    {
-      "t": "Resposta Globle hoje – aqui está a resposta e dicas para 26 de dezembro",
-      "l": "https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991",
-      "i": "https://www.nme.com/wp-content/uploads/2024/01/globle@2000x1270.jpg",
-      "p": "2026-12-26T00:00:17.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
-      "n": "NME",
-      "c": "Música"
-    },
-    {
-      "t": "Resposta estruturada hoje – aqui está a solução para 26 de dezembro",
-      "l": "https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186",
-      "i": "https://www.nme.com/wp-content/uploads/2022/03/Framed-header-1.jpg",
-      "p": "2026-12-26T00:00:09.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
-      "n": "NME",
-      "c": "Música"
-    },
-    {
       "t": "Los Angeles Rams x Seattle Seahawks: veja onde assistir o jogo da NFL no dia de Natal ao vivo on-line gratuito",
       "l": "https://www.billboard.com/culture/product-recommendations/la-rams-seattle-seahawks-watch-nfl-christmas-live-online-free-1236412972/",
       "i": "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&h=512&crop=1",
@@ -2243,15 +2252,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=artesonora.pt",
       "n": "Arte Sonora",
       "c": "Música"
-    },
-    {
-      "t": "Salah publicou uma fotografia que todos os anos enfurece boa parte do mundo",
-      "l": "https://www.abola.pt/noticias/salah-publicou-uma-fotografia-que-todos-os-anos-enfurece-boa-parte-do-mundo-2026122513224279003",
-      "i": "",
-      "p": "2026-12-25T22:30:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
-      "n": "A Bola",
-      "c": "Desporto"
     },
     {
       "t": "Ney Matogrosso e um discurso forte sobre a morte",
@@ -2326,10 +2326,10 @@
       "c": "Tek"
     },
     {
-      "t": "Vote: qual deve ser o onze do FC Porto frente ao Nacional?",
-      "l": "https://www.abola.pt/noticias/vote-qual-deve-ser-o-onze-do-fc-porto-frente-ao-nacional-2026122515582966208",
+      "t": "Abel acelera ao volante de novo kart e encanta (e assusta) adeptos do Palmeiras [VÃDEO]",
+      "l": "https://www.abola.pt/noticias/abel-acelera-ao-volante-de-novo-kart-e-encanta-e-assusta-adeptos-do-palmeiras-video-2026122515254682260",
       "i": "",
-      "p": "2026-12-25T16:00:00.000Z",
+      "p": "2026-12-25T15:37:19.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
       "n": "A Bola",
       "c": "Desporto"
@@ -2371,15 +2371,6 @@
       "c": "Música"
     },
     {
-      "t": "O ano de 1996 de Mariah Carey foi o fim da primeira parte de sua carreira? ",
-      "l": "https://www.billboard.com/music/pop/mariah-carey-1996-greatest-pop-stars-podcast-1236413520/",
-      "i": "",
-      "p": "2026-12-25T14:55:52.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
-      "n": "Billboard",
-      "c": "Música"
-    },
-    {
       "t": "Anitta, IZA, Vita e mais: os 10 discos nacionais favoritos do Papelpop em 2026",
       "l": "https://www.papelpop.com/2026/12/anitta-iza-vita-e-mais-os-discos-nacionais-favoritos-do-papelpop-em-2026/",
       "i": "https://assets.papelpop.com/wp-content/uploads/2026/12/IMG_7470.JPG-400x261.jpeg",
@@ -2398,6 +2389,15 @@
       "c": "Música"
     },
     {
+      "t": "A mensagem de boas festas do presidente da SAD do Estrela",
+      "l": "https://www.abola.pt/video/a-mensagem-de-boas-festas-do-presidente-da-sad-do-estrela-2026122513034108552",
+      "i": "",
+      "p": "2026-12-25T13:04:43.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
+      "n": "A Bola",
+      "c": "Desporto"
+    },
+    {
       "t": "Solange lança site artístico pelos 10 anos de ‘A Seat at the Table’, com reedições beneficentes",
       "l": "https://rollingstone.com.br/musica/solange-lanca-site-artistico-pelos-10-anos-de-a-seat-at-the-table-com-reedicoes-beneficentes/",
       "i": "https://rollingstone.com.br/wp-content/uploads/2026/12/solange-Arnold-Jerocki-Getty-Images-foto-jornalística-2237678590-406x228.jpg",
@@ -2405,6 +2405,15 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
       "n": "Rolling Stone Brasil",
       "c": "Música"
+    },
+    {
+      "t": "Â«Sonhos transformaram-se em conquistasÂ»: a mensagem de Natal do Ac. Viseu",
+      "l": "https://www.abola.pt/noticias/sonhos-transformaram-se-em-conquistas-a-mensagem-de-natal-do-ac-viseu-2026122512500365511",
+      "i": "",
+      "p": "2026-12-25T12:50:03.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
+      "n": "A Bola",
+      "c": "Desporto"
     },
     {
       "t": "Como jogar Grand Theft Auto VI sem precisar de ter uma PS5 ou Xbox Series X?",
@@ -3062,15 +3071,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=viva-porto.pt",
       "n": "Viva Porto",
       "c": "Atualidade"
-    },
-    {
-      "t": "James LaBrie detona IA e diz que Dream Theater lançará novo disco",
-      "l": "https://www.tenhomaisdiscosqueamigos.com/2026/12/23/james-labrie-detona-ia-dream-theater-novo-disco/",
-      "i": "https://www.youtube.com/embed/LXnyNL-q_IA",
-      "p": "2026-12-23T12:18:14.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.tenhomaisdiscosqueamigos.com",
-      "n": "TMDQA",
-      "c": "Música"
     },
     {
       "t": "Tito Paris apresenta &#8220;Quem Está Aí?&#8221; no Coliseu dos Recreios a 1 de maio de 2027",
@@ -3952,6 +3952,15 @@
       "categoria": "Atualidade",
       "artigos": [
         {
+          "t": "\"Desta vez, fizemos bem as coisas\": J.K. Rowling elogia nova série de 'Harry Potter' e deixa bicada aos filmes",
+          "l": "https://sicnoticias.pt/cultura/livros/2026-12-26-desta-vez-fizemos-bem-as-coisas-j.k.-rowling-elogia-nova-serie-de-harry-potter-e-deixa-bicada-aos-filmes-c0edd389",
+          "i": "https://images.impresa.pt/sicnot/2026-12-26-jk-rowling-6736f26d-1/1.91x1/mw-1200?outputFormat=jpeg",
+          "p": "2026-12-26T23:45:48.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
+          "n": "SIC Notícias",
+          "c": "Atualidade"
+        },
+        {
           "t": "Champanhe, fogo de artifício e muito frio: é assim que 2027 pode chegar a Portugal",
           "l": "https://sicnoticias.pt/meteorologia/2026-12-26-vai-celebrar-a-passagem-de-ano-na-rua--prepare-o-casaco-frio-e-chuva-podem-marcar-a-chegada-de-2027-7fd06fdc",
           "i": "https://images.impresa.pt/sicnot/2026-12-26-frio-casaco-d51977f7/1.91x1/mw-1200?outputFormat=jpeg",
@@ -4031,15 +4040,6 @@
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
           "n": "SIC Notícias",
           "c": "Atualidade"
-        },
-        {
-          "t": "Pelo menos 33 mulheres assassinadas em Portugal este ano",
-          "l": "https://sicnoticias.pt/pais/2026-12-26-video-pelo-menos-33-mulheres-assassinadas-em-portugal-este-ano-um-aumento-em-relacao-a-2025-0dbc5067",
-          "i": "https://images.impresa.pt/sicnot/2026-11-25-violencia-domestica-mulher-3538b3d1/1.91x1/mw-1200?outputFormat=jpeg",
-          "p": "2026-12-26T11:25:03.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
-          "n": "SIC Notícias",
-          "c": "Atualidade"
         }
       ]
     },
@@ -4048,91 +4048,91 @@
       "categoria": "Atualidade",
       "artigos": [
         {
-          "t": "City vence Newcastle e pressiona Arsenal na liga",
-          "l": "https://observador.pt/2026/12/26/manchester-city-vence-em-st-james-park-e-fica-a-tres-pontos-do-lider-arsenal/",
-          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1126:nowe:0:55/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/26223507/48347186.jpg",
-          "p": "2026-12-26T22:39:26.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-          "n": "Observador",
-          "c": "Atualidade"
-        },
-        {
-          "t": "22h. IPMA prevê descida das temperaturas na passagem de ano",
-          "l": "https://observador.pt/programas/noticiario/as-noticias-das-22h-1922/",
+          "t": "As notícias das 2h",
+          "l": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2510/",
           "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-          "p": "2026-12-26T22:13:03.000Z",
+          "p": "2026-12-27T02:14:04.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
           "n": "Observador",
           "c": "Atualidade"
         },
         {
-          "t": "Perfumes para Ventura e o Tutankhamon. Ofertas aos deputados",
-          "l": "https://observador.pt/especiais/dos-perfumes-para-ventura-a-mascara-de-tutankhamon-o-que-mostram-os-registos-de-ofertas-e-viagens-dos-deputados/",
-          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1121:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/11/09110628/48094932.jpg",
-          "p": "2026-12-26T22:04:12.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-          "n": "Observador",
-          "c": "Atualidade"
-        },
-        {
-          "t": "IPMA prevê chuva e frio no fim do ano em Portugal",
-          "l": "https://observador.pt/2026/12/26/ipma-preve-descida-das-temperaturas-e-possibilidade-de-chuva-no-fim-do-ano/",
-          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1123:nowe:0:211/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/02/09212606/46498199.jpg",
-          "p": "2026-12-26T21:31:46.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-          "n": "Observador",
-          "c": "Atualidade"
-        },
-        {
-          "t": "21h. Gaza. 11 mortos em novo ataque israelita",
-          "l": "https://observador.pt/programas/noticiario/as-noticias-das-21h-1857/",
+          "t": "1h. Buscas por jovem na Póvoa de Varzim retomadas esta manhã",
+          "l": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2486/",
           "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-          "p": "2026-12-26T21:12:37.000Z",
+          "p": "2026-12-27T01:11:15.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
           "n": "Observador",
           "c": "Atualidade"
         },
         {
-          "t": "Eisenkot denuncia planos de assassinato ligados à oposição",
-          "l": "https://observador.pt/2026/12/26/eisenkot-alerta-que-mentiras-sobre-governo-israelita-estao-a-gerar-planos-de-assassinato/",
-          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:48/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/26195455/48324917.jpg",
-          "p": "2026-12-26T20:23:35.000Z",
+          "t": "Renascer das cinzas",
+          "l": "https://observador.pt/opiniao/renascer-das-cinzas-2/",
+          "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A2224%3A2224%3Anowe%3A226%3A374%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F05%2F04170541%2Fandre-amaral.jpg",
+          "p": "2026-12-27T00:22:41.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
           "n": "Observador",
           "c": "Atualidade"
         },
         {
-          "t": "20h. Navio guerra norte-americano avistado ao largo de Cuba",
-          "l": "https://observador.pt/programas/noticiario/as-noticias-das-20h-2119/",
+          "t": "ABC de 2026",
+          "l": "https://observador.pt/opiniao/abc-de-2026/",
+          "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A1941%3A1940%3Anowe%3A488%3A542%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F05%2F04170600%2Ftiago-cavaco.jpg",
+          "p": "2026-12-27T00:20:03.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+          "n": "Observador",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Deus fez-se homem para que o homem se tornasse Deus",
+          "l": "https://observador.pt/opiniao/deus-fez-se-homem-para-que-o-homem-se-tornasse-deus/",
+          "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A466%3A466%3Anowe%3A38%3A20%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2023%2F07%2F06224048%2Fbernardo-ribeiro-da-cunha.jpg",
+          "p": "2026-12-27T00:19:24.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+          "n": "Observador",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Dom Duarte de Bragança: cinquenta anos de serviço",
+          "l": "https://observador.pt/opiniao/dom-duarte-de-braganca-cinquenta-anos-de-servico/",
+          "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A467%3A467%3Anowe%3A0%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2019%2F12%2F04133124%2Fhome-3_467x467_acf_cropped.jpg",
+          "p": "2026-12-27T00:15:01.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+          "n": "Observador",
+          "c": "Atualidade"
+        },
+        {
+          "t": "O animalismo do CHEGA",
+          "l": "https://observador.pt/opiniao/o-animalismo-do-chega/",
+          "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A467%3A467%3Anowe%3A0%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2020%2F07%2F29070030%2Ftmr-1_467x467_acf_cropped.jpg",
+          "p": "2026-12-27T00:13:03.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+          "n": "Observador",
+          "c": "Atualidade"
+        },
+        {
+          "t": "A UE e o Ensino e a Formação profissional",
+          "l": "https://observador.pt/opiniao/a-estrategia-europeia-para-o-ensino-e-a-formacao-profissionais-2026-2030/",
+          "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A763%3A763%3Anowe%3A209%3A248%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2021%2F02%2F15172400%2Fhelder-sousa-silva-presidente-da-cm-mafra.jpg",
+          "p": "2026-12-27T00:11:50.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+          "n": "Observador",
+          "c": "Atualidade"
+        },
+        {
+          "t": "00h. Drone \"provavelmente russo\" viola espaço aéreo polaco",
+          "l": "https://observador.pt/programas/noticiario/00h-drone-provavelmente-russo-viola-espaco-aereo-polaco/",
           "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-          "p": "2026-12-26T20:10:44.000Z",
+          "p": "2026-12-27T00:10:21.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
           "n": "Observador",
           "c": "Atualidade"
         },
         {
-          "t": "Incêndio em Castelo Branco faz três feridos",
-          "l": "https://observador.pt/2026/12/26/incendio-em-predio-de-castelo-branco-provoca-tres-feridos-e-quatro-assistidos/",
-          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1605:902:nowe:0:142/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/07/05100038/gco-incendio-vouzela-4-julho-2026-011.jpg",
-          "p": "2026-12-26T20:04:04.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-          "n": "Observador",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Oito mortos em ataque terrorista na noite de Natal",
-          "l": "https://observador.pt/2026/12/26/pelo-menos-oito-mortos-em-mocambique-num-ataque-terrorista-em-muidumbe/",
-          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1121:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2023/08/23113420/41095953-1.jpg",
-          "p": "2026-12-26T19:55:58.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-          "n": "Observador",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Cheias ameaçam norte de Moçambique",
-          "l": "https://observador.pt/2026/12/26/autoridades-mocambicanas-alertam-para-risco-de-inundacoes-no-norte-do-pais/",
-          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:25/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/26193507/46460105.jpg",
-          "p": "2026-12-26T19:54:04.000Z",
+          "t": "Greves Natalícias ou privatização da CP?",
+          "l": "https://observador.pt/opiniao/greves-natalicias-ou-privatizacao-da-cp/",
+          "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A500%3A500%3Anowe%3A0%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2020%2F05%2F09210104%2Ffoto_prof_luis_valadares_tavares.jpg",
+          "p": "2026-12-27T00:08:35.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
           "n": "Observador",
           "c": "Atualidade"
@@ -4143,6 +4143,33 @@
       "nome": "Renascença",
       "categoria": "Atualidade",
       "artigos": [
+        {
+          "t": "\"Cubanos vão defender a sua soberania até à morte\", garante Associação Portugal-Cuba",
+          "l": "https://rr.pt/noticia/mundo/2026/12/26/cubanos-vao-defender-a-sua-soberania-ate-a-morte-garante-associacao-portugal-cuba/498975/?utm_medium=rss",
+          "i": "https://images.rr.pt/4802731315068f8829dd_standard.jpg",
+          "p": "2026-12-26T22:00:48.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+          "n": "Renascença",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Simone Inzaghi operado de urgência",
+          "l": "https://rr.pt/bola-branca/noticia/futebol-internacional/2026/12/26/simone-inzaghi-operado-de-urgencia/498976/?utm_medium=rss",
+          "i": "https://images.rr.pt/41925451967549c06ea0_standard.jpg",
+          "p": "2026-12-26T21:54:35.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+          "n": "Renascença",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Drone russo viola espaço aéreo da Polónia e cai perto da fronteira com a Ucrânia",
+          "l": "https://rr.pt/noticia/mundo/2026/12/26/drone-russo-viola-espaco-aereo-da-polonia-e-cai-perto-da-fronteira-com-a-ucrania/498973/?utm_medium=rss",
+          "i": "https://images.rr.pt/4814228137894ded9326_standard.jpg",
+          "p": "2026-12-26T21:36:46.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+          "n": "Renascença",
+          "c": "Atualidade"
+        },
         {
           "t": "Manchester City ganha fora e reforça segundo lugar",
           "l": "https://rr.pt/bola-branca/noticia/futebol-internacional/2026/12/26/manchester-city-ganha-fora-e-reforca-segundo-lugar/498974/?utm_medium=rss",
@@ -4202,33 +4229,6 @@
           "l": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/12/26/petit-estrela-tem-jogadores-de-qualidade/498966/?utm_medium=rss",
           "i": "https://images.rr.pt/480136541347aa29574d_standard.jpg",
           "p": "2026-12-26T19:12:32.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-          "n": "Renascença",
-          "c": "Atualidade"
-        },
-        {
-          "t": "GNR detém em Braga homem procurado por homicídio nos Países Baixos",
-          "l": "https://rr.pt/noticia/pais/2026/12/26/gnr-detem-em-braga-homem-procurado-por-homicidio-nos-paises-baixos/498965/?utm_medium=rss",
-          "i": "https://images.rr.pt/35118685582244fa76a5_standard.JPG",
-          "p": "2026-12-26T19:10:54.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-          "n": "Renascença",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Bruno Pinheiro castigado com um jogo",
-          "l": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/12/26/bruno-pinheiro-castigado-com-um-jogo/498962/?utm_medium=rss",
-          "i": "https://images.rr.pt/bruno-pinheiro-paulo-novais4145ad04_standard.jpg",
-          "p": "2026-12-26T18:56:45.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-          "n": "Renascença",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Tem um BMW? Marca vai chamar até dois milhões de veículos à oficina",
-          "l": "https://rr.pt/noticia/economia/2026/12/26/tem-um-bmw-marca-vai-chamar-ate-dois-milhoes-de-veiculos-a-oficina/498961/?utm_medium=rss",
-          "i": "https://images.rr.pt/2026-07-09t135505z-1783605296-dpaf260709x99x13484-rtrfipp-4-car-industry-emblem-manufacturerslogo-trademark876550df_standard.jpg",
-          "p": "2026-12-26T18:56:26.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
           "n": "Renascença",
           "c": "Atualidade"
@@ -4912,6 +4912,15 @@
       "categoria": "Música",
       "artigos": [
         {
+          "t": "Sônia Braga revela humildade de Clint Eastwood em homenagem",
+          "l": "https://www.tenhomaisdiscosqueamigos.com/2026/12/26/sonia-braga-humildade-clint-eastwood/",
+          "i": "https://www.tenhomaisdiscosqueamigos.com/www.tenhomaisdiscosqueamigos.com/wp-content/uploads/2020/08/jason-momoa-baixo-feliz-rhcp.jpg",
+          "p": "2026-12-27T01:04:09.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.tenhomaisdiscosqueamigos.com",
+          "n": "TMDQA",
+          "c": "Música"
+        },
+        {
           "t": "Ney Matogrosso e um discurso forte sobre a morte",
           "l": "https://www.tenhomaisdiscosqueamigos.com/2026/12/25/ney-matogrosso-discurso-forte-morte/",
           "i": "https://www.tenhomaisdiscosqueamigos.com/uploads.tenhomaisdiscosqueamigos.com/2026/12/Screenshot-2026-12-22-130619-180x180.png",
@@ -4988,15 +4997,6 @@
           "l": "https://www.tenhomaisdiscosqueamigos.com/2026/12/23/legend-of-zelda-nintendo-primeiro-trailer-filme/",
           "i": "https://www.youtube.com/embed/nij2SeF120M",
           "p": "2026-12-23T13:02:38.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.tenhomaisdiscosqueamigos.com",
-          "n": "TMDQA",
-          "c": "Música"
-        },
-        {
-          "t": "James LaBrie detona IA e diz que Dream Theater lançará novo disco",
-          "l": "https://www.tenhomaisdiscosqueamigos.com/2026/12/23/james-labrie-detona-ia-dream-theater-novo-disco/",
-          "i": "https://www.youtube.com/embed/LXnyNL-q_IA",
-          "p": "2026-12-23T12:18:14.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.tenhomaisdiscosqueamigos.com",
           "n": "TMDQA",
           "c": "Música"
@@ -5584,6 +5584,60 @@
       "categoria": "Atualidade",
       "artigos": [
         {
+          "t": "02h Trabalhadores da Ryanair que prestam serviços de assistência em terra em greve total",
+          "l": "https://www.rtp.pt/noticias/noticiario-antena1/02h-trabalhadores-da-ryanair-que-prestam-servicos-de-assistencia-em-terra-em-greve-total_a1_1787875",
+          "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
+          "p": "2026-12-27T02:21:02.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+          "n": "RTP",
+          "c": "Atualidade"
+        },
+        {
+          "t": "1h Nuno Pereira e Solange Jesus venceram a São Silvestre de Lisboa",
+          "l": "https://www.rtp.pt/noticias/noticiario-antena1/1h-nuno-pereira-e-solange-jesus-venceram-a-sao-silvestre-de-lisboa_a1_1787872",
+          "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
+          "p": "2026-12-27T01:22:01.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+          "n": "RTP",
+          "c": "Atualidade"
+        },
+        {
+          "t": "0h Telavive, mais de 30 polícias feridos em manifestação de apoio a Netanyahu",
+          "l": "https://www.rtp.pt/noticias/noticiario-antena1/0h-telavive-mais-de-30-policias-feridos-em-manifestacao-de-apoio-a-netanyahu_a1_1787871",
+          "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
+          "p": "2026-12-27T00:22:02.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+          "n": "RTP",
+          "c": "Atualidade"
+        },
+        {
+          "t": "23h Tempo de espera na urgência do Hospital Amadora-Sintra chega às 10 horas",
+          "l": "https://www.rtp.pt/noticias/noticiario-antena1/23h-tempo-de-espera-na-urgencia-do-hospital-amadora-sintra-chega-as-10-horas_a1_1787870",
+          "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
+          "p": "2026-12-27T00:00:04.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+          "n": "RTP",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Netanyahu encoraja protestos e manifestantes geram confrontos violentos com forças policiais",
+          "l": "https://www.rtp.pt/noticias/mundo/netanyahu-encoraja-protestos-e-manifestantes-geram-confrontos-violentos-com-forcas-policiais_n1787868",
+          "i": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format",
+          "p": "2026-12-26T22:56:15.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+          "n": "RTP",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Exército israelita anuncia ataque contra alto responsável militar do Hezbollah no Líbano",
+          "l": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/exercito-israelita-anuncia-ataque-contra-alto-responsavel-militar-do-hezbollah-no-libano_n1787869",
+          "i": "https://cdn-images.rtp.pt/icm/noticias/images/13/133fa37bf2cfc5e0727fb43d0755ac46?w=350&q=50&rect=0,176,1500,822&auto=format",
+          "p": "2026-12-26T22:54:36.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+          "n": "RTP",
+          "c": "Atualidade"
+        },
+        {
           "t": "Portugal e o mundo 26: Economia em revista",
           "l": "https://www.rtp.pt/noticias/economia/portugal-e-o-mundo-26-economia-em-revista_v1787867",
           "i": "https://cdn-images.rtp.pt/icm/images/d2/d2983fd1a3d001423f882f3379aeed85_N.jpg?",
@@ -5615,60 +5669,6 @@
           "l": "https://www.rtp.pt/noticias/noticiario-antena1/22h-urgencias-hospitalares-os-tempos-de-espera-sao-elevados_a1_1787866",
           "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
           "p": "2026-12-26T22:25:02.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-          "n": "RTP",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Jornal Die Welt escreve \"triste fim de carreira de Ronaldo no deserto\"",
-          "l": "https://www.rtp.pt/noticias/futebol-internacional/jornal-die-welt-escreve-triste-fim-de-carreira-de-ronaldo-no-deserto_d1787863",
-          "i": "https://cdn-images.rtp.pt/icm/noticias/images/39/39debc572f9b0a91fdccee675581c8a0.JPG?w=350&q=50&auto=format",
-          "p": "2026-12-26T22:02:08.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-          "n": "RTP",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Liverpool não passa em Hull e falha subida ao pódio da Premier League",
-          "l": "https://www.rtp.pt/noticias/futebol-internacional/liverpool-nao-passa-em-hull-e-falha-subida-ao-podio-da-premier-league_d1787860",
-          "i": "https://cdn-images.rtp.pt/icm/noticias/images/1a/1a69544fb11f65059d5f810c89648052.JPG?w=350&q=50&auto=format",
-          "p": "2026-12-26T21:23:45.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-          "n": "RTP",
-          "c": "Atualidade"
-        },
-        {
-          "t": "21h Urgência do Hospital Amadora-Sintra, o tempo de espera é de quase 10 horas",
-          "l": "https://www.rtp.pt/noticias/noticiario-antena1/21h-urgencia-do-hospital-amadora-sintra-o-tempo-de-espera-e-de-quase-10-horas_a1_1787861",
-          "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
-          "p": "2026-12-26T21:23:03.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-          "n": "RTP",
-          "c": "Atualidade"
-        },
-        {
-          "t": "20h O exército da Polónia acusa a Rússia de ter violado o espaço aéreo polaco",
-          "l": "https://www.rtp.pt/noticias/noticiario-antena1/20h-o-exercito-da-polonia-acusa-a-russia-de-ter-violado-o-espaco-aereo-polaco_a1_1787859",
-          "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
-          "p": "2026-12-26T21:18:03.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-          "n": "RTP",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Protestos no Líbano. Hezbollah bloqueia acessos ao aeroporto de Beirute",
-          "l": "https://www.rtp.pt/noticias/mundo/protestos-no-libano-hezbollah-bloqueia-acessos-ao-aeroporto-de-beirute_v1787858",
-          "i": "https://cdn-images.rtp.pt/icm/images/d0/d0ea2d77560e36a985984ba720590ad8_N.jpg?",
-          "p": "2026-12-26T20:49:48.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-          "n": "RTP",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Mais restaurantes a fechar. Maior número de insolvências dos últimos 5 anos",
-          "l": "https://www.rtp.pt/noticias/economia/mais-restaurantes-a-fechar-maior-numero-de-insolvencias-dos-ultimos-5-anos_v1787856",
-          "i": "https://cdn-images.rtp.pt/icm/images/95/9559f39438ea835f35777bc163f2aada_N.jpg?",
-          "p": "2026-12-26T20:42:49.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
           "n": "RTP",
           "c": "Atualidade"
@@ -5776,19 +5776,19 @@
       "categoria": "Atualidade",
       "artigos": [
         {
-          "t": "Aviões de reabastecimento norte-americanos chegam Ã Florida, a menos de 150 quilómetros de Cuba",
-          "l": "https://sapo.pt/artigo/avioes-de-reabastecimento-norte-americanos-chegam-a-florida-a-menos-de-150-quilometros-de-cuba-6b303d504ecad1b7e590f618",
-          "i": "https://thumbs.web.sapo.io/?H=630&W=1120&crop=center&delay_optim=1&epic=V2%3AARDh%2FfpUGiLeAGauSCLYyEGxlqGWgWq%2FuRldSCgDQDKrXKsidGITlE44f4wph5UPt25IF8BAt4dpLb925oTJ4f5UG0KQb0mvhV206MDkiTfPuQY%2B%2B0Dwbi%2B7kS%2F7vets",
-          "p": "2026-12-26T22:33:37.000Z",
+          "t": "Netanyahu volta a mobilizar apoiantes contra Eisenkot: confrontos em Telavive deixam cinco polícias feridos",
+          "l": "https://sapo.pt/artigo/com-netanyahu-a-mobilizar-a-oposicao-eisenkot-denuncia-campanha-de-mentiras-contra-governo-de-israel-6b303c19a27590ca0ef1e94c",
+          "i": "https://thumbs.web.sapo.io/?H=630&W=1120&crop=center&delay_optim=1&epic=V2%3AwI2p2UA8wnFoG5bPNOZ62VwjG4lUnQa%2B2UKycvsgmy42OuZPhxPf6dpeiwP6duzAV9%2F%2FBGwzE0wNfMSTd5TLo4HimGtRgAF4vIshvKY4VddxE6GtGdeTCi9X%2FP5VKKN6",
+          "p": "2026-12-26T22:45:25.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=mag.sapo.pt",
           "n": "SAPO Mag",
           "c": "Atualidade"
         },
         {
-          "t": "Israel: Milhares de manifestantes em Telavive em novo protesto antigovernamental",
-          "l": "https://executivedigest.sapo.pt/israel-milhares-de-manifestantes-em-telavive-em-novo-protesto-antigovernamental/",
-          "i": "https://thumbs.web.sapo.io/?H=630&W=1120&crop=center&delay_optim=1&epic=V2%3AL6PcyV9sMgB2BAg%2F6bcXxK1RnpSNuxVMZ4m%2Bup4SrO60nbvcyHkiZyhfm5oCmuYPALBSNqqPWoZgmfgpiDT4rzm69sd5F4iH8lYP8au7n8ubMpjlK3LnTTQYav0pOi4p",
-          "p": "2026-12-26T21:53:10.000Z",
+          "t": "Aviões de reabastecimento norte-americanos chegam Ã Florida, a menos de 150 quilómetros de Cuba",
+          "l": "https://sapo.pt/artigo/avioes-de-reabastecimento-norte-americanos-chegam-a-florida-a-menos-de-150-quilometros-de-cuba-6b303d504ecad1b7e590f618",
+          "i": "https://thumbs.web.sapo.io/?H=630&W=1120&crop=center&delay_optim=1&epic=V2%3AARDh%2FfpUGiLeAGauSCLYyEGxlqGWgWq%2FuRldSCgDQDKrXKsidGITlE44f4wph5UPt25IF8BAt4dpLb925oTJ4f5UG0KQb0mvhV206MDkiTfPuQY%2B%2B0Dwbi%2B7kS%2F7vets",
+          "p": "2026-12-26T22:33:37.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=mag.sapo.pt",
           "n": "SAPO Mag",
           "c": "Atualidade"
@@ -5857,9 +5857,9 @@
           "c": "Atualidade"
         },
         {
-          "t": "Hezbollah interrompe trégua de Natal e bloqueia o aeroporto de Beirute",
-          "l": "https://sapo.pt/artigo/hezbollah-interrompe-tregua-de-natal-e-bloqueia-o-aeroporto-de-beirute-veja-imagens-6b2fe339425707e5abcdede3",
-          "i": "https://thumbs.web.sapo.io/?H=675&W=1200&crop=center&delay_optim=1&epic=V2%3Aq1n1OqMEPfBy6HS1wgYnnAfPNchSOS54HFy5c9G7LWwT2mWiELKB3VKFpcvPNMqfeHjQI6M32sV0M%2FGxWZI1PqagXTmGWgPWpcNxZpyEKD0zaqYiYuujtMPPLPJdr3fZ",
+          "t": "Equador enfrenta inundações e deslizamentos que causam pelo menos 17 mortos",
+          "l": "https://sapo.pt/artigo/equador-enfrenta-inundacoes-e-deslizamentos-que-causam-pelo-menos-17-mortos-6b2fd9cb4ecad1b7e5896532",
+          "i": "https://thumbs.web.sapo.io/?H=675&W=1200&crop=center&delay_optim=1&epic=V2%3A%2F8JO%2BCwDF3532CxQ8aXFXyIkcjoHKQJ9xDYABsPoHviURRZ16Yail9ZdQI1JZsZ%2BW0R5qD%2BvwIJXHWcOmR3xGs9OPiTC791yk%2BiqgXFRMMYOlSvKa%2FzXDeCWDaLCKlqi",
           "p": "2026-12-26T16:21:55.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=mag.sapo.pt",
           "n": "SAPO Mag",
@@ -5872,91 +5872,91 @@
       "categoria": "Atualidade",
       "artigos": [
         {
+          "t": "O bom método do diálogo e do compromisso",
+          "l": "https://www.publico.pt/2026/12/27/opiniao/opiniao/bom-metodo-dialogo-compromisso-2199155",
+          "i": "",
+          "p": "2026-12-27T00:30:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+          "n": "Público",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Mãos à obra, senhor ministro: por uma reforma do ensino que devolva dignidade ao saber prático na era da IA",
+          "l": "https://www.publico.pt/2026/12/27/opiniao/opiniao/maos-obra-senhor-ministro-reforma-ensino-devolva-dignidade-saber-pratico-ia-2198537",
+          "i": "",
+          "p": "2026-12-27T00:25:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+          "n": "Público",
+          "c": "Atualidade"
+        },
+        {
+          "t": "O regresso de Sísifo, talvez?",
+          "l": "https://www.publico.pt/2026/12/27/opiniao/opiniao/regresso-sisifo-2198666",
+          "i": "",
+          "p": "2026-12-27T00:20:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+          "n": "Público",
+          "c": "Atualidade"
+        },
+        {
+          "t": "O futuro económico do Douro em risco – carta aberta",
+          "l": "https://www.publico.pt/2026/12/27/opiniao/opiniao/futuro-economico-douro-risco-carta-aberta-2199420",
+          "i": "",
+          "p": "2026-12-27T00:15:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+          "n": "Público",
+          "c": "Atualidade"
+        },
+        {
+          "t": "A violência a que nos autorizamos",
+          "l": "https://www.publico.pt/2026/12/27/opiniao/opiniao/violencia-autorizamos-2199215",
+          "i": "",
+          "p": "2026-12-27T00:10:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+          "n": "Público",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Ver crescer os outros",
+          "l": "https://www.publico.pt/2026/12/27/opiniao/cronica/crescer-2199486",
+          "i": "",
+          "p": "2026-12-27T00:05:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+          "n": "Público",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Deixem-nos estar orgulhosos da criação, caramba!",
+          "l": "https://www.publico.pt/2026/12/27/opiniao/opiniao/deixemnos-estar-orgulhosos-criacao-caramba-2199488",
+          "i": "",
+          "p": "2026-12-27T00:00:01.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+          "n": "Público",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Pelo terceiro sábado seguido, Telavive protesta contra Eisenkot. Confrontos provocam dezenas de feridos, entre eles 13 polícias",
+          "l": "https://www.publico.pt/2026/12/26/mundo/noticia/terceiro-sabado-seguido-telavive-protesta-eisenkot-confrontos-provocam-dezenas-feridos-2199517",
+          "i": "",
+          "p": "2026-12-26T23:53:35.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+          "n": "Público",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Casas de apostas no futebol: a mão de ferro em Inglaterra e o braço-de-ferro em Portugal",
+          "l": "https://www.publico.pt/2026/12/26/desporto/noticia/casas-apostas-futebol-mao-ferro-inglaterra-bracodeferro-portugal-2199515",
+          "i": "",
+          "p": "2026-12-26T22:30:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+          "n": "Público",
+          "c": "Atualidade"
+        },
+        {
           "t": "Peças em prata escondidas numa parede brilham agora numa vitrine do Palácio de Queluz, quase 100 anos depois",
           "l": "https://www.publico.pt/2026/12/26/culturaipsilon/noticia/pecas-prata-escondidas-parede-brilham-vitrine-palacio-queluz-quase-100-anos-2199475",
           "i": "",
           "p": "2026-12-26T21:30:34.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-          "n": "Público",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Timothy Garton Ash: “Ser europeu hoje é estar em casa no estrangeiro”",
-          "l": "https://www.publico.pt/2026/12/26/culturaipsilon/entrevista/timothy-garton-ash-europeu-hoje-estar-casa-estrangeiro-2199109",
-          "i": "",
-          "p": "2026-12-26T21:30:00.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-          "n": "Público",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Como vai estar o tempo no fim do ano? Prevê-se descida das temperaturas e talvez chuva fraca",
-          "l": "https://www.publico.pt/2026/12/26/azul/noticia/vai-estar-tempo-fim-ano-prevese-descida-temperaturas-possibilidade-chuva-2199516",
-          "i": "",
-          "p": "2026-12-26T21:10:50.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-          "n": "Público",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Respeitinho não, é mesmo medo",
-          "l": "https://www.publico.pt/2026/12/26/p3/cronica/respeitinho-nao-medo-2199365",
-          "i": "",
-          "p": "2026-12-26T21:04:00.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-          "n": "Público",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Pelo menos 39 mortos em dois dias durante distribuição de alimentos na Nigéria",
-          "l": "https://www.publico.pt/2026/12/26/mundo/noticia/menos-39-mortos-dois-dias-durante-distribuicao-alimentos-nigeria-2199513",
-          "i": "",
-          "p": "2026-12-26T21:00:00.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-          "n": "Público",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Dez anos de Guterres na ONU: um secretário-geral que ficou aquém",
-          "l": "https://www.publico.pt/2026/12/26/mundo/noticia/dez-anos-guterres-onu-secretariogeral-ficou-aquem-2199272",
-          "i": "",
-          "p": "2026-12-26T20:15:00.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-          "n": "Público",
-          "c": "Atualidade"
-        },
-        {
-          "t": "GNR detém em Braga neerlandês de 43 anos procurado por homicídio",
-          "l": "https://www.publico.pt/2026/12/26/sociedade/noticia/gnr-detem-braga-neerlandes-43-anos-procurado-homicidio-2199514",
-          "i": "",
-          "p": "2026-12-26T20:05:30.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-          "n": "Público",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Quatro petroleiros incendiados depois de colidirem com minas navais no estreito de Ormuz, diz o Irão",
-          "l": "https://www.publico.pt/2026/12/26/mundo/noticia/quatro-petroleiros-incendiados-colidirem-minas-navais-estreito-ormuz-irao-2199510",
-          "i": "",
-          "p": "2026-12-26T19:41:15.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-          "n": "Público",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Johan Manzambi é um homem de esquerda. E de direita. E do centrão",
-          "l": "https://www.publico.pt/2026/12/26/desporto/noticia/johan-manzambi-homem-esquerda-direita-centrao-2199512",
-          "i": "",
-          "p": "2026-12-26T19:40:25.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-          "n": "Público",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Sem sinal do jovem desaparecido na Póvoa de Varzim, buscas retomam no domingo",
-          "l": "https://www.publico.pt/2026/12/26/local/noticia/sinal-jovem-desaparecido-povoa-varzim-buscas-retomam-domingo-2199511",
-          "i": "",
-          "p": "2026-12-26T19:31:53.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
           "n": "Público",
           "c": "Atualidade"
@@ -5967,6 +5967,42 @@
       "nome": "ZeroZero",
       "categoria": "Desporto",
       "artigos": [
+        {
+          "t": "Santa Clara x Est. Amadora: antevisão, ausências e onzes prováveis",
+          "l": "https://www.zerozero.pt/noticias/santa-clara-x-est-amadora-antevisao-ausencias-e-onzes-provaveis/1295186",
+          "i": "https://www.zerozero.pt/img/noticias/186/imgS620I1295186T20261226172438.png",
+          "p": "2026-12-26T23:30:02.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
+          "n": "ZeroZero",
+          "c": "Desporto"
+        },
+        {
+          "t": "Iraola revoltado com arbitragem do jogo com o Hull: «O assistente pediu-me desculpa»",
+          "l": "https://www.zerozero.pt/noticias/iraola-revoltado-com-arbitragem-do-jogo-com-o-hull-o-assistente-pediu-me-desculpa/1295341",
+          "i": "https://www.zerozero.pt/img/noticias/341/imgS620I1295341T20261226225246.jpg",
+          "p": "2026-12-26T22:53:06.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
+          "n": "ZeroZero",
+          "c": "Desporto"
+        },
+        {
+          "t": "Asencio aconselha Endrick a ficar no Real: «Se Mourinho te pede para ficares...»",
+          "l": "https://www.zerozero.pt/noticias/asencio-aconselha-endrick-a-ficar-no-real-se-mourinho-te-pede-para-ficares/1295305",
+          "i": "https://www.zerozero.pt/img/noticias/305/imgS620I1295305T20261226224017.jpg",
+          "p": "2026-12-26T22:41:20.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
+          "n": "ZeroZero",
+          "c": "Desporto"
+        },
+        {
+          "t": "Betis identifica três jogadores da Liga Portugal Betclic para o mercado de inverno",
+          "l": "https://www.zerozero.pt/noticias/betis-identifica-tres-jogadores-da-liga-portugal-betclic-para-o-mercado-de-inverno/1295298",
+          "i": "https://www.zerozero.pt/img/noticias/298/imgS620I1295298T20261226223630.jpg",
+          "p": "2026-12-26T22:37:55.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
+          "n": "ZeroZero",
+          "c": "Desporto"
+        },
         {
           "t": "Fridolina Rolfö revela luta contra abortos e doença autoimune",
           "l": "https://www.zerozero.pt/noticias/fridolina-rolfo-revela-luta-contra-abortos-e-doenca-autoimune/1295314",
@@ -6020,42 +6056,6 @@
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
           "n": "ZeroZero",
           "c": "Desporto"
-        },
-        {
-          "t": "André Clóvis desperta o interesse do futebol chinês",
-          "l": "https://www.zerozero.pt/noticias/andre-clovis-desperta-o-interesse-do-futebol-chines/1295249",
-          "i": "https://www.zerozero.pt/img/noticias/249/imgS620I1295249T20261226205232.jpg",
-          "p": "2026-12-26T20:59:52.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
-          "n": "ZeroZero",
-          "c": "Desporto"
-        },
-        {
-          "t": "Hansi Flick trava saída de Alejandro Balde para o Liverpool",
-          "l": "https://www.zerozero.pt/noticias/hansi-flick-trava-saida-de-alejandro-balde-para-o-liverpool/1295289",
-          "i": "https://www.zerozero.pt/img/noticias/289/imgS620I1295289T20261226204830.jpg",
-          "p": "2026-12-26T20:48:55.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
-          "n": "ZeroZero",
-          "c": "Desporto"
-        },
-        {
-          "t": "Bruno Pinheiro suspenso e multado após jogo em Braga",
-          "l": "https://www.zerozero.pt/noticias/bruno-pinheiro-suspenso-e-multado-apos-jogo-em-braga/1295234",
-          "i": "https://www.zerozero.pt/img/noticias/234/imgS620I1295234T20261226204050.jpg",
-          "p": "2026-12-26T20:41:14.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
-          "n": "ZeroZero",
-          "c": "Desporto"
-        },
-        {
-          "t": "Torcida Verde apela ao boicote da compra de camisolas com publicidade por parte dos adeptos",
-          "l": "https://www.zerozero.pt/noticias/torcida-verde-apela-ao-boicote-da-compra-de-camisolas-com-publicidade-por-parte-dos-adeptos/1295282",
-          "i": "https://www.zerozero.pt/img/noticias/282/imgS620I1295282T20261226202925.jpg",
-          "p": "2026-12-26T20:38:02.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
-          "n": "ZeroZero",
-          "c": "Desporto"
         }
       ]
     },
@@ -6064,91 +6064,91 @@
       "categoria": "Desporto",
       "artigos": [
         {
-          "t": "Â«Passei de sofrer um aborto a ganhar a Liga dos CampeõesÂ»",
-          "l": "https://www.abola.pt/noticias/passei-de-sofrer-um-aborto-a-ganhar-a-liga-dos-campeoes-2026122620525556940",
+          "t": "FC Porto quer fechar o ano em beleza na fortaleza azul e branca",
+          "l": "https://www.abola.pt/noticias/fc-porto-quer-fechar-o-ano-em-beleza-na-fortaleza-azul-e-branca-2026122512030812095",
           "i": "",
-          "p": "2026-12-26T20:52:55.000Z",
+          "p": "2026-12-26T21:00:00.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
           "n": "A Bola",
           "c": "Desporto"
         },
         {
-          "t": "Balanço de 2026 do Benfica: de Mourinho e âzero titoliâ Ã esperança no 39 com Marco Silva",
-          "l": "https://www.abola.pt/noticias/balanco-de-2026-do-benfica-de-mourinho-e-zero-titoli-a-esperanca-no-39-com-marco-silva-2026122614434791267",
+          "t": "Mac Allister ainda deu esperança ao Liverpool, mas Hull é mesmo fortaleza",
+          "l": "https://www.abola.pt/noticias/mac-allister-ainda-deu-esperanca-ao-liverpool-mas-hull-e-mesmo-fortaleza-2026122619364479196",
           "i": "",
-          "p": "2026-12-26T19:30:00.000Z",
+          "p": "2026-12-26T19:36:44.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
           "n": "A Bola",
           "c": "Desporto"
         },
         {
-          "t": "Ronaldo arrasado na Alemanha: Â«Triste fim de carreira no desertoÂ»",
-          "l": "https://www.abola.pt/noticias/ronaldo-arrasado-na-alemanha-triste-fim-de-carreira-no-deserto-2026122618311880854",
+          "t": "Â«Gonçalo Ramos? Vejo-o mais no Como do que no Milan...Â»",
+          "l": "https://www.abola.pt/noticias/goncalo-ramos-vejo-o-mais-no-como-do-que-no-milan-2026122619184249740",
           "i": "",
-          "p": "2026-12-26T18:45:58.000Z",
+          "p": "2026-12-26T19:27:57.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
           "n": "A Bola",
           "c": "Desporto"
         },
         {
-          "t": "Â«Já temos 7 penáltis contra nós, só nos f****Â»: Bruno Pinheiro castigado",
-          "l": "https://www.abola.pt/noticias/ja-temos-7-penaltis-contra-nos-so-nos-f-bruno-pinheiro-castigado-2026122617000653424",
+          "t": "Quase licenciado em psicologia, Trey Murphy falou do impacto de um telefonema que o impediu voltar a casa",
+          "l": "https://www.abola.pt/noticias/quase-licenciado-em-psicologia-trey-murphy-falou-do-impacto-de-um-telefonema-que-o-impediu-voltar-a-casa-2026122619163642831",
           "i": "",
-          "p": "2026-12-26T17:00:06.000Z",
+          "p": "2026-12-26T19:22:31.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
           "n": "A Bola",
           "c": "Desporto"
         },
         {
-          "t": "Entrou em choque com Amorim e virou 'peso morto': Â«Quer sair, é óbvioÂ»",
-          "l": "https://www.abola.pt/noticias/entrou-em-choque-com-amorim-e-virou-peso-morto-quer-sair-e-obvio-2026122616173057297",
+          "t": "Colega deixa aviso a Endrick: Â«Se Mourinho te pede para ficares...Â»",
+          "l": "https://www.abola.pt/noticias/colega-deixa-aviso-a-endrick-se-mourinho-te-pede-para-ficares-2026122618394102791",
           "i": "",
-          "p": "2026-12-26T16:32:00.000Z",
+          "p": "2026-12-26T18:46:32.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
           "n": "A Bola",
           "c": "Desporto"
         },
         {
-          "t": "Mercado FC Porto: plano da SAD para Santiago Gimenez é claro",
-          "l": "https://www.abola.pt/noticias/mercado-fc-porto-plano-da-sad-para-santiago-gimenez-e-claro-2026122613235389872",
+          "t": "'Seagulls' viram aves de rapina em Craven Cottage (resumo)",
+          "l": "https://www.abola.pt/video/seagulls-viram-aves-de-rapina-em-craven-cottage-resumo-2026122617081217992",
           "i": "",
-          "p": "2026-12-26T13:48:00.000Z",
+          "p": "2026-12-26T17:57:45.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
           "n": "A Bola",
           "c": "Desporto"
         },
         {
-          "t": "De Zerbi: Â«Tenho apenas um arrependimento no Tottenham, não ter mantido PalhinhaÂ»",
-          "l": "https://www.abola.pt/noticias/benfica-de-zerbi-tenho-apenas-um-arrependimento-no-tottenham-nao-ter-mantido-palhinha-2026122612552119431",
+          "t": "Prestianni no 'top' das maiores valorizações de 2026",
+          "l": "https://www.abola.pt/noticias/prestianni-no-top-das-maiores-valorizacoes-de-2026-2026122614495956331",
           "i": "",
-          "p": "2026-12-26T13:10:00.000Z",
+          "p": "2026-12-26T14:49:59.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
           "n": "A Bola",
           "c": "Desporto"
         },
         {
-          "t": "Homenagem dos Lakers no regresso de LeBron a ex-casa",
-          "l": "https://www.abola.pt/video/homenagem-dos-lakers-no-regresso-de-lebron-a-ex-casa-2026122610413022079",
+          "t": "Abel acelera ao volante de novo kart e encanta (e assusta) adeptos do Palmeiras [VÃDEO]",
+          "l": "https://www.abola.pt/noticias/abel-acelera-ao-volante-de-novo-kart-e-encanta-e-assusta-adeptos-do-palmeiras-video-2026122515254682260",
           "i": "",
-          "p": "2026-12-26T10:41:30.000Z",
+          "p": "2026-12-25T15:37:19.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
           "n": "A Bola",
           "c": "Desporto"
         },
         {
-          "t": "Salah publicou uma fotografia que todos os anos enfurece boa parte do mundo",
-          "l": "https://www.abola.pt/noticias/salah-publicou-uma-fotografia-que-todos-os-anos-enfurece-boa-parte-do-mundo-2026122513224279003",
+          "t": "A mensagem de boas festas do presidente da SAD do Estrela",
+          "l": "https://www.abola.pt/video/a-mensagem-de-boas-festas-do-presidente-da-sad-do-estrela-2026122513034108552",
           "i": "",
-          "p": "2026-12-25T22:30:00.000Z",
+          "p": "2026-12-25T13:04:43.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
           "n": "A Bola",
           "c": "Desporto"
         },
         {
-          "t": "Vote: qual deve ser o onze do FC Porto frente ao Nacional?",
-          "l": "https://www.abola.pt/noticias/vote-qual-deve-ser-o-onze-do-fc-porto-frente-ao-nacional-2026122515582966208",
+          "t": "Â«Sonhos transformaram-se em conquistasÂ»: a mensagem de Natal do Ac. Viseu",
+          "l": "https://www.abola.pt/noticias/sonhos-transformaram-se-em-conquistas-a-mensagem-de-natal-do-ac-viseu-2026122512500365511",
           "i": "",
-          "p": "2026-12-25T16:00:00.000Z",
+          "p": "2026-12-25T12:50:03.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
           "n": "A Bola",
           "c": "Desporto"
@@ -6160,91 +6160,91 @@
       "categoria": "Desporto",
       "artigos": [
         {
-          "t": "&lt;![CDATA[ Ainda o vestido vermelho da mulher de Kiwior: «Estou a receber mensagens bastante desagradáveis» ]]&gt;",
-          "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/ainda-o-vestido-vermelho-da-namorada-de-kiwior-estou-a-receber-mensagens-bastante-desagradaveis",
-          "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-26-22-08-09-2484139.png",
-          "p": "2026-12-26T22:04:00.000Z",
+          "t": "&lt;![CDATA[ Livolant reencontra caminho do golo um ano depois ]]&gt;",
+          "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/casa-pia/detalhe/livolant-reencontra-caminho-do-golo-um-ano-depois",
+          "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-21-20-12-47-2483336.jpg",
+          "p": "2026-12-27T02:11:00.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
           "n": "Record",
           "c": "Desporto"
         },
         {
-          "t": "&lt;![CDATA[ Man. City vence em Newcastle com golaço de Doku a salvar mais um erro de Donnarruma ]]&gt;",
-          "l": "https://www.record.pt/internacional/paises/inglaterra/detalhe/newcastle-man-city-em-direto",
-          "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-26-21-46-49-2484134.jpg",
-          "p": "2026-12-26T21:59:00.000Z",
+          "t": "&lt;![CDATA[ Mais e melhor ]]&gt;",
+          "l": "https://www.record.pt/opiniao/detalhe/mais-e-melhor",
+          "i": "",
+          "p": "2026-12-27T02:10:33.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
           "n": "Record",
           "c": "Desporto"
         },
         {
-          "t": "&lt;![CDATA[ FC Porto sem sinais sobre eventual saída de Gimenez em janeiro ]]&gt;",
-          "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/fc-porto-sem-sinais-sobre-eventual-saida-de-gimenez-em-janeiro",
-          "i": "https://cdn.record.pt/images/2026-11/img_220x220uu2026-11-24-23-11-14-2477238.jpg",
-          "p": "2026-12-26T21:50:00.000Z",
+          "t": "&lt;![CDATA[ Gabriel Silva a ganhar peso no Sp. Braga ]]&gt;",
+          "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sp--braga/detalhe/gabriel-silva-a-ganhar-peso-no-sp-braga",
+          "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-27-00-15-45-2484161.jpg",
+          "p": "2026-12-27T02:09:00.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
           "n": "Record",
           "c": "Desporto"
         },
         {
-          "t": "&lt;![CDATA[ IPMA prevê descida das temperaturas e possibilidade de chuva no fim do ano ]]&gt;",
-          "l": "https://www.record.pt/fora-de-campo/detalhe/ipma-preve-descida-das-temperaturas-e-possibilidade-de-chuva-no-fim-do-ano",
-          "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-26-21-47-00-2484135.jpg",
-          "p": "2026-12-26T21:48:22.000Z",
+          "t": "&lt;![CDATA[ Gil Vicente procura quebrar malapata contra o Arouca ]]&gt;",
+          "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/gil-vicente/detalhe/gil-vicente-procura-quebrar-malapata-contra-o-arouca",
+          "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-27-00-14-14-2484160.jpg",
+          "p": "2026-12-27T01:47:00.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
           "n": "Record",
           "c": "Desporto"
         },
         {
-          "t": "&lt;![CDATA[ Perdeu o pai há um mês e estreou-se na Premier League aos 27 anos: «Esteve a olhar por mim» ]]&gt;",
-          "l": "https://www.record.pt/internacional/paises/inglaterra/brentford/detalhe/perdeu-o-pai-ha-um-mes-e-estreou-se-na-premier-league-aos-27-anos-esteve-a-olhar-por-mim",
-          "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-26-21-20-00-2484131.jpg",
-          "p": "2026-12-26T21:36:00.000Z",
+          "t": "&lt;![CDATA[ Vasco Seabra de volta onde já foi feliz ]]&gt;",
+          "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/rio-ave/detalhe/vasco-seabra-de-volta-onde-ja-foi-feliz",
+          "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-20-14-17-00-2483046.jpg",
+          "p": "2026-12-27T01:18:00.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
           "n": "Record",
           "c": "Desporto"
         },
         {
-          "t": "&lt;![CDATA[ Vestido vermelho da mulher de Kiwior dá que falar: «Não tenho pachorra para estas parvoíces» ]]&gt;",
-          "l": "https://www.record.pt/multimedia/videos/detalhe/vestido-vermelho-da-mulher-de-kiwior-nao-tenho-pachorra-para-estas-parvoices",
-          "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-26-22-05-54-2484138.jpg",
-          "p": "2026-12-26T21:36:00.000Z",
+          "t": "&lt;![CDATA[ Nuno Pereira e Solange Jesus vencem na São Silvestre de Lisboa ]]&gt;",
+          "l": "https://www.record.pt/modalidades/atletismo/detalhe/nuno-pereira-e-solange-jesus-vencem-na-sao-silvestre-de-lisboa",
+          "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-27-01-09-32-2484171.jpg",
+          "p": "2026-12-27T01:10:27.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
           "n": "Record",
           "c": "Desporto"
         },
         {
-          "t": "&lt;![CDATA[ Nuno Moreira a caminho do Santos Laguna de Renato Paiva ]]&gt;",
-          "l": "https://www.record.pt/internacional/detalhe/nuno-moreira-a-caminho-do-santos-laguna-de-renato-paiva",
-          "i": "https://cdn.record.pt/images/2026-01/img_220x220uu2026-01-27-00-06-24-2417611.jpg",
-          "p": "2026-12-26T21:33:36.000Z",
+          "t": "&lt;![CDATA[ Guzzo é a grande dúvida ]]&gt;",
+          "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/maritimo/detalhe/guzzo-e-a-grande-duvida",
+          "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-18-16-45-00-2482664.jpg",
+          "p": "2026-12-27T00:30:00.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
           "n": "Record",
           "c": "Desporto"
         },
         {
-          "t": "&lt;![CDATA[ Sporting prepara surpresa para o dérbi com o Benfica na Luz? «Vêm aí novidades...» ]]&gt;",
-          "l": "https://www.record.pt/multimedia/record-na-hora/detalhe/sporting-prepara-surpresa-para-o-derbi-com-o-benfica-na-luz-vem-ai-novidades",
-          "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-26-21-16-18-2484130.jpg",
-          "p": "2026-12-26T21:29:00.000Z",
+          "t": "&lt;![CDATA[ As verdades de Diogo Costa ]]&gt;",
+          "l": "https://www.record.pt/opiniao/cronistas/vitor-pinto/detalhe/as-verdades-de-diogo-costa",
+          "i": "",
+          "p": "2026-12-26T23:51:00.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
           "n": "Record",
           "c": "Desporto"
         },
         {
-          "t": "&lt;![CDATA[ Pablo Fernández perto de trocar a União de Leiria pelo Farense ]]&gt;",
-          "l": "https://www.record.pt/futebol/futebol-nacional/2--liga/farense/detalhe/pablo-fernandez-perto-de-trocar-a-uniao-de-leiria-pelo-farense",
-          "i": "https://cdn.record.pt/images/2025-08/img_220x220uu2025-08-29-22-09-00-2386657.png",
-          "p": "2026-12-26T21:10:06.000Z",
+          "t": "&lt;![CDATA[ A fífia escandalosa de Donnarumma contra o Newcastle: e vão 40 erros diretos para golo ]]&gt;",
+          "l": "https://www.record.pt/internacional/paises/inglaterra/man--city/detalhe/a-fifia-escandalosa-de-donnarumma-contra-o-newcastle-e-vao-40-erros-diretos-para-golo",
+          "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-26-23-14-31-2484148.jpg",
+          "p": "2026-12-26T23:21:00.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
           "n": "Record",
           "c": "Desporto"
         },
         {
-          "t": "&lt;![CDATA[ Entrevista completa a Diogo Costa: frustração com arbitragem é \"gasolina\" para o FC Porto, o futuro e o Sporting ainda na luta ]]&gt;",
-          "l": "https://www.record.pt/multimedia/videos/detalhe/entrevista-completa-a-diogo-costa-frustracao-com-arbitragem-e-gasolina-para-o-fc-porto-o-futuro-e-o-sporting-ainda-na-luta",
-          "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-26-19-24-05-2484106.jpg",
-          "p": "2026-12-26T21:00:00.000Z",
+          "t": "&lt;![CDATA[ Petit contra a malapata do fim de ano do Santa Clara ]]&gt;",
+          "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/santa-clara/detalhe/petit-contra-a-malapata-do-fim-de-ano-do-santa-clara",
+          "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-19-15-35-00-2482847.jpg",
+          "p": "2026-12-26T23:07:00.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
           "n": "Record",
           "c": "Desporto"
@@ -6255,6 +6255,15 @@
       "nome": "Bola na Rede",
       "categoria": "Desporto",
       "artigos": [
+        {
+          "t": "Raúl Asencio aconselha Endrick a seguir José Mourinho e elogia Vinícius Júnior: «É impossível estar ao nível em que Cristiano Ronaldo e Messi estiveram no auge da sua forma»",
+          "l": "https://bolanarede.pt/internacional/liga-espanhola/raul-asencio-aconselha-endrick-a-seguir-jose-mourinho-e-elogia-vinicius-junior-e-impossivel-estar-ao-nivel-em-que-cristiano-ronaldo-e-messi-estiveram-no-auge-da-sua-forma/",
+          "i": "https://binny-bolanarede.b-cdn.net/wp-content/uploads/2026/08/Real-Madrid-Jogadores-3-1024x577.jpg",
+          "p": "2026-12-26T22:56:11.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=bolanarede.pt",
+          "n": "Bola na Rede",
+          "c": "Desporto"
+        },
         {
           "t": "Nuno Moreira prepara-se para trocar de clube orientado por português nas Américas em negócio de 1,8 milhões de euros",
           "l": "https://bolanarede.pt/internacional/resto-do-mundo/nuno-moreira-prepara-se-para-trocar-de-clube-orientado-por-portugues-nas-americas-em-negocio-de-18-milhoes-de-euros/",
@@ -6335,15 +6344,6 @@
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=bolanarede.pt",
           "n": "Bola na Rede",
           "c": "Desporto"
-        },
-        {
-          "t": "Imprensa italiana antevê dominó no mercado de transferências com Federico Gatti a chegar ao Sporting para render ida de Gonçalo Inácio para o AC Milan de Ruben Amorim",
-          "l": "https://bolanarede.pt/nacional/sporting/imprensa-italiana-anteve-domino-no-mercado-de-transferencias-com-federico-gatti-a-chegar-ao-sporting-para-render-ida-de-goncalo-inacio-para-o-ac-milan-de-ruben-amorim/",
-          "i": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f1f5-1f1f9.png",
-          "p": "2026-12-26T20:58:47.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=bolanarede.pt",
-          "n": "Bola na Rede",
-          "c": "Desporto"
         }
       ]
     },
@@ -6351,6 +6351,15 @@
       "nome": "Billboard",
       "categoria": "Música",
       "artigos": [
+        {
+          "t": "Lana Del Rey provoca nova balada e diz que há mais por vir na véspera de Ano Novo",
+          "l": "https://www.billboard.com/music/music-news/lana-del-rey-new-song-teaser-christmas-new-years-eve-2026-1236413568/",
+          "i": "https://www.billboard.com/wp-content/uploads/2026/12/lana-del-rey-oct-2026-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
+          "p": "2026-12-27T00:18:23.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
+          "n": "Billboard",
+          "c": "Música"
+        },
         {
           "t": "Ye provoca ‘filme de casamento’ com Bianca Censori após celebração repleta de estrelas",
           "l": "https://www.billboard.com/music/music-news/kanye-west-wedding-film-bianca-censori-1236413562/",
@@ -6428,15 +6437,6 @@
           "l": "https://www.billboard.com/culture/product-recommendations/nba-dunk-the-halls-christmas-spurs-knicks-watch-online-free-1236412423/",
           "i": "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&#038;h=512&#038;crop=1",
           "p": "2026-12-25T15:00:00.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
-          "n": "Billboard",
-          "c": "Música"
-        },
-        {
-          "t": "O ano de 1996 de Mariah Carey foi o fim da primeira parte de sua carreira? ",
-          "l": "https://www.billboard.com/music/pop/mariah-carey-1996-greatest-pop-stars-podcast-1236413520/",
-          "i": "",
-          "p": "2026-12-25T14:55:52.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
           "n": "Billboard",
           "c": "Música"
@@ -7024,46 +7024,46 @@
       "categoria": "Música",
       "artigos": [
         {
+          "t": "Resposta e dicas do Wordle de hoje para #2017 em 27 de dezembro",
+          "l": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
+          "i": "https://www.nme.com/wp-content/uploads/2023/10/Wordle-credit-Jakub-PorzyckiNurPhoto-via-Getty@2000x1270.jpg",
+          "p": "2026-12-27T00:01:34.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
+          "n": "NME",
+          "c": "Música"
+        },
+        {
+          "t": "Respostas e dicas de ‘Conexões’ para hoje, 27 de dezembro",
+          "l": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
+          "i": "https://www.nme.com/wp-content/uploads/2023/12/NYT-Connections-answers-and-hints.jpg",
+          "p": "2026-12-27T00:00:27.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
+          "n": "NME",
+          "c": "Música"
+        },
+        {
+          "t": "Resposta Globle hoje – aqui está a resposta e dicas para 27 de dezembro",
+          "l": "https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991",
+          "i": "https://www.nme.com/wp-content/uploads/2024/01/globle@2000x1270.jpg",
+          "p": "2026-12-27T00:00:17.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
+          "n": "NME",
+          "c": "Música"
+        },
+        {
+          "t": "Resposta estruturada hoje – aqui está a solução para 27 de dezembro",
+          "l": "https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186",
+          "i": "https://www.nme.com/wp-content/uploads/2022/03/Framed-header-1.jpg",
+          "p": "2026-12-27T00:00:09.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
+          "n": "NME",
+          "c": "Música"
+        },
+        {
           "t": "Fãs de ‘Harry Potter’ reagem à estreia da série da HBO no dia de Natal: “Eles superaram todas as minhas expectativas”",
           "l": "https://www.nme.com/news/tv/harry-potter-fans-react-hbo-christmas-day-debut-exceeded-all-expectations-3979918",
           "i": "https://www.nme.com/wp-content/uploads/2026/12/Harry-Potter-arabella-stanton-dominic-mclaughlin-alastair-stout.jpg",
           "p": "2026-12-26T08:02:53.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
-          "n": "NME",
-          "c": "Música"
-        },
-        {
-          "t": "Resposta e dicas do Wordle de hoje para #2016 em 26 de dezembro",
-          "l": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
-          "i": "https://www.nme.com/wp-content/uploads/2023/10/Wordle-credit-Jakub-PorzyckiNurPhoto-via-Getty@2000x1270.jpg",
-          "p": "2026-12-26T00:01:34.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
-          "n": "NME",
-          "c": "Música"
-        },
-        {
-          "t": "Respostas e dicas de ‘Conexões’ para hoje, 26 de dezembro",
-          "l": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
-          "i": "https://www.nme.com/wp-content/uploads/2023/12/NYT-Connections-answers-and-hints.jpg",
-          "p": "2026-12-26T00:00:27.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
-          "n": "NME",
-          "c": "Música"
-        },
-        {
-          "t": "Resposta Globle hoje – aqui está a resposta e dicas para 26 de dezembro",
-          "l": "https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991",
-          "i": "https://www.nme.com/wp-content/uploads/2024/01/globle@2000x1270.jpg",
-          "p": "2026-12-26T00:00:17.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
-          "n": "NME",
-          "c": "Música"
-        },
-        {
-          "t": "Resposta estruturada hoje – aqui está a solução para 26 de dezembro",
-          "l": "https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186",
-          "i": "https://www.nme.com/wp-content/uploads/2022/03/Framed-header-1.jpg",
-          "p": "2026-12-26T00:00:09.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
           "n": "NME",
           "c": "Música"
@@ -7606,6 +7606,24 @@
       "categoria": "Cultura",
       "artigos": [
         {
+          "t": "Hairstylist de famosas revela como fazer 2 penteados perfeitos para a Passagem de Ano",
+          "l": "https://www.nit.pt/compras/beleza/hairstylist-de-famosas-revela-como-fazer-2-penteados-perfeitos-para-a-passagem-de-ano",
+          "i": "",
+          "p": "2026-12-27T02:19:29.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
+          "n": "NiT",
+          "c": "Cultura"
+        },
+        {
+          "t": "2026 foi o ano do Bambi print. Este vestido prova que ainda não estamos fartas",
+          "l": "https://www.nit.pt/compras/lojas-e-marcas/2026-foi-o-ano-do-bambi-print-este-vestido-prova-que-ainda-nao-estamos-fartas",
+          "i": "https://www.nit.pt/wp-content/uploads/2026/12/9036235c43e29ffb90040cf979c23bec.jpg",
+          "p": "2026-12-27T00:21:07.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
+          "n": "NiT",
+          "c": "Cultura"
+        },
+        {
           "t": "GG Gaming: este antigo armazém de Lisboa virou um paraíso para fãs de videojogos",
           "l": "https://www.nit.pt/fora-de-casa/miudos/gg-gaming-este-antigo-armazem-de-lisboa-virou-um-paraiso-para-fas-de-videojogos",
           "i": "",
@@ -7673,24 +7691,6 @@
           "l": "https://www.nit.pt/comida/restaurantes/arcadia-chega-as-caldas-da-rainha-com-uma-nova-loja-ja-sao-50-em-portugal",
           "i": "",
           "p": "2026-12-26T11:20:38.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
-          "n": "NiT",
-          "c": "Cultura"
-        },
-        {
-          "t": "Histórico Café do Abel renasce em Lisboa com um menu de almoço por 7€",
-          "l": "https://www.nit.pt/comida/cafes-e-bares/historico-cafe-do-abel-renasce-em-lisboa-com-um-menu-de-almoco-por-7e",
-          "i": "",
-          "p": "2026-12-26T11:20:18.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
-          "n": "NiT",
-          "c": "Cultura"
-        },
-        {
-          "t": "Alfama vai trocar o Fado pela música dos The Cure durante uma tarde",
-          "l": "https://www.nit.pt/cultura/cinema/alfama-vai-trocar-o-fado-pela-musica-dos-the-cure-durante-uma-tarde",
-          "i": "",
-          "p": "2026-12-26T11:15:54.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
           "n": "NiT",
           "c": "Cultura"
