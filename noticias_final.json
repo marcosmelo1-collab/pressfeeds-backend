@@ -1,5 +1,5 @@
 {
-  "ultimasAtualizacao": "2026-12-31T21:49:10.191Z",
+  "ultimasAtualizacao": "2027-01-01T02:36:53.977Z",
   "fontesAtivas": [
     {
       "n": "SIC Notícias",
@@ -262,6 +262,492 @@
   ],
   "todosArtigosPlanos": [
     {
+      "t": "2h Presidente da República lamenta perda de António Damásio",
+      "l": "https://www.rtp.pt/noticias/noticiario-antena1/2h-presidente-da-republica-lamenta-perda-de-antonio-damasio_a1_1788835",
+      "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
+      "p": "2027-01-01T02:26:03.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+      "n": "RTP",
+      "c": "Atualidade"
+    },
+    {
+      "t": "As notícias das 2h",
+      "l": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2515/",
+      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "p": "2027-01-01T02:11:39.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Lainey Wilson anuncia novo álbum ‘Golden West’ e single ‘Ride All Night’ antes da apresentação na véspera de Ano Novo",
+      "l": "https://www.billboard.com/music/country/lainey-wilson-ride-all-night-golden-west-album-release-date-1236415841/",
+      "i": "https://www.billboard.com/wp-content/uploads/2026/12/How-to-Watch-Dick-Clarks-New-Years-Rockin-Eve-for-Free-Online.png?w=237&#038;h=147&#038;crop=1",
+      "p": "2027-01-01T02:11:01.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
+      "n": "Billboard",
+      "c": "Música"
+    },
+    {
+      "t": "25 melhores álbuns de R&B de 2026",
+      "l": "https://ratedrnb.com/2026/12/25-best-rb-albums-2026/",
+      "i": "",
+      "p": "2027-01-01T01:46:39.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=ratedrnb.com",
+      "n": "Rated R&B",
+      "c": "Música"
+    },
+    {
+      "t": "O regresso de “Baywatch” e as outras estreias desta semana no streaming",
+      "l": "https://www.nit.pt/cultura/televisao/o-regresso-de-baywatch-e-as-outras-estreias-desta-semana-no-streaming",
+      "i": "",
+      "p": "2027-01-01T01:45:49.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
+      "n": "NiT",
+      "c": "Cultura"
+    },
+    {
+      "t": "Loucura coletiva: este vestido de malha da Mango custa menos de 5€",
+      "l": "https://www.nit.pt/compras/lojas-e-marcas/loucura-coletiva-este-vestido-de-malha-da-mango-custa-menos-de-5e",
+      "i": "https://www.nit.pt/wp-content/uploads/2026/12/e282a36eac76637f458412dea532d672.jpg",
+      "p": "2027-01-01T01:45:43.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
+      "n": "NiT",
+      "c": "Cultura"
+    },
+    {
+      "t": "Harry Potter: terceiro episódio da série da HBO será o mais curto até agora",
+      "l": "https://popnow.com.br/harry-potter-terceiro-episodio-da-serie-da-hbo-sera-o-mais-curto-ate-agora/",
+      "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/IMG_0977.webp?resize=150%2C150&ssl=1",
+      "p": "2027-01-01T01:40:55.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=popnow.com.br",
+      "n": "PopNow",
+      "c": "Música"
+    },
+    {
+      "t": "Lana Del Rey anuncia dois álbuns para o mesmo dia em 2027; veja capas e tracklists de “Stove” e “You’ve Got a Friend”",
+      "l": "https://popnow.com.br/lana-del-rey-dois-albuns-stove-youve-got-a-friend-2027/",
+      "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/stove-large.png?resize=150%2C150&ssl=1",
+      "p": "2027-01-01T01:37:41.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=popnow.com.br",
+      "n": "PopNow",
+      "c": "Música"
+    },
+    {
+      "t": "Veja onde assistir ‘A Toast to 2026!’ Ao vivo on-line de graça",
+      "l": "https://www.billboard.com/culture/product-recommendations/a-toast-to-2026-new-years-eve-watch-nbc-live-online-free-1236411858/",
+      "i": "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&#038;h=512&#038;crop=1",
+      "p": "2027-01-01T01:30:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
+      "n": "Billboard",
+      "c": "Música"
+    },
+    {
+      "t": "1h. PR diz que morte de António Damásio é perda irreparável",
+      "l": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2491/",
+      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "p": "2027-01-01T01:12:45.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Chappell Roan reflete sobre ‘Pior ano da minha vida’ e fornece atualizações promissoras sobre o novo álbum",
+      "l": "https://www.billboard.com/music/music-news/chappell-roan-new-album-update-new-years-letter-1236415810/",
+      "i": "https://www.billboard.com/wp-content/uploads/2026/10/olivia-rodrigo-chappell-roan-expectations-Phoenix-Johnson-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
+      "p": "2027-01-01T00:26:34.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
+      "n": "Billboard",
+      "c": "Música"
+    },
+    {
+      "t": "Cuba e os saudosistas de Che Guevara",
+      "l": "https://observador.pt/opiniao/cuba-e-os-saudosistas-de-che-guevara/",
+      "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A1254%3A1254%3Anowe%3A0%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F12%2F31143336%2Feugravata.png",
+      "p": "2027-01-01T00:24:49.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Enquanto o pau vai e vem",
+      "l": "https://observador.pt/opiniao/enquanto-o-pau-vai-e-vem/",
+      "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A1067%3A1067%3Anowe%3A0%3A173%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F02%2F09152750%2Fjoao-basto.jpeg",
+      "p": "2027-01-01T00:22:07.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "De que servem respostas que ninguém compreende?",
+      "l": "https://observador.pt/opiniao/de-que-servem-respostas-que-ninguem-compreende/",
+      "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A600%3A600%3Anowe%3A0%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2022%2F10%2F27190624%2Fmafalda-pratas-fernandes-467x467-acf-cropped.jpeg",
+      "p": "2027-01-01T00:21:47.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "A mitologia do safe space (III)",
+      "l": "https://observador.pt/opiniao/a-mitologia-do-safe-space-o-espirito-da-epoca-e-a-nova-ordem-moral-iii/",
+      "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A635%3A635%3Anowe%3A212%3A65%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2025%2F02%2F06000207%2F2696bedd-5924-43c3-9525-6b39c4c58d0a.jpeg",
+      "p": "2027-01-01T00:20:24.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Ana Bárbara e Clara entram num bar… do Grupo Impresa",
+      "l": "https://observador.pt/opiniao/ana-barbara-e-clara-entram-num-bar-do-grupo-impresa/",
+      "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A525%3A525%3Anowe%3A30%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2020%2F11%2F26104954%2Fabeltavares.jpg",
+      "p": "2027-01-01T00:15:05.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "2027: Resolução n.º 1 — Cancelem-se",
+      "l": "https://observador.pt/opiniao/2027-resolucao-n-o-1-cancelem-se-cinco-a-bem-da-pluralidade/",
+      "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A2560%3A2560%3Anowe%3A0%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F12%2F06115156%2FP0.Profile_photo_joao_1-copy-scaled.jpg",
+      "p": "2027-01-01T00:14:44.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "“Pacto para a Saúde” - No cancro, o que é novo?",
+      "l": "https://observador.pt/opiniao/pacto-para-a-saude-no-cancro-o-que-e-novo-e-o-que-ja-tinhamos-prometido/",
+      "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A467%3A467%3Anowe%3A0%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2017%2F10%2F20120439%2Fcolunista_flcosta_467.png",
+      "p": "2027-01-01T00:12:46.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Os invisíveis que ninguém quer ver",
+      "l": "https://observador.pt/opiniao/os-invisiveis-que-ninguem-quer-ver/",
+      "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A835%3A835%3Anowe%3A0%3A35%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F12%2F31014804%2FGFB-2.jpg",
+      "p": "2027-01-01T00:11:44.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Resposta e dicas do Wordle de hoje para #2022 em 1º de janeiro",
+      "l": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
+      "i": "https://www.nme.com/wp-content/uploads/2023/10/Wordle-credit-Jakub-PorzyckiNurPhoto-via-Getty@2000x1270.jpg",
+      "p": "2027-01-01T00:01:34.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
+      "n": "NME",
+      "c": "Música"
+    },
+    {
+      "t": "Respostas e dicas de ‘Conexões’ para hoje, 1º de janeiro",
+      "l": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
+      "i": "https://www.nme.com/wp-content/uploads/2023/12/NYT-Connections-answers-and-hints.jpg",
+      "p": "2027-01-01T00:00:27.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
+      "n": "NME",
+      "c": "Música"
+    },
+    {
+      "t": "Resposta Globle hoje – aqui está a resposta e dicas para 1º de janeiro",
+      "l": "https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991",
+      "i": "https://www.nme.com/wp-content/uploads/2024/01/globle@2000x1270.jpg",
+      "p": "2027-01-01T00:00:17.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
+      "n": "NME",
+      "c": "Música"
+    },
+    {
+      "t": "Resposta estruturada hoje – aqui está a solução para 1º de janeiro",
+      "l": "https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186",
+      "i": "https://www.nme.com/wp-content/uploads/2022/03/Framed-header-1.jpg",
+      "p": "2027-01-01T00:00:09.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
+      "n": "NME",
+      "c": "Música"
+    },
+    {
+      "t": "Como assistir ‘Dick Clark’s New Year’s Rockin’ Eve’ gratuitamente on-line para ver Lainey Wilson, RAYE, Ne-Yo e mais",
+      "l": "https://www.billboard.com/culture/product-recommendations/dick-clarks-new-years-rockin-eve-how-to-watch-online-free-2-1236414217/",
+      "i": "https://www.billboard.com/wp-content/uploads/2026/11/Get-DirecTV-free-trial-2.png?w=512&#038;h=512&#038;crop=1",
+      "p": "2027-01-01T00:00:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
+      "n": "Billboard",
+      "c": "Música"
+    },
+    {
+      "t": "Como assistir ‘New Year’s Eve Live: Nashville’s Big Bash’ gratuitamente on-line para ver Ella Langley, Keith Urban e mais",
+      "l": "https://www.billboard.com/culture/product-recommendations/how-to-watch-nashville-new-years-eve-2026-2027-free-online-1236414631/",
+      "i": "https://www.billboard.com/wp-content/uploads/2026/11/Get-DirecTV-free-trial-2.png?w=512&h=512&crop=1",
+      "p": "2027-01-01T00:00:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
+      "n": "Billboard",
+      "c": "Música"
+    },
+    {
+      "t": "\"Perda irreparável\" de uma \"mente brilhante\": Seguro, Montenegro e Marcelo lamentam morte de António Damásio",
+      "l": "https://rr.pt/noticia/pais/2027/01/01/perda-irreparavel-de-uma-mente-brilhante-seguro-montenegro-e-marcelo-lamentam-morte-de-antonio-damasio/499548/?utm_medium=rss",
+      "i": "https://images.rr.pt/antonio-damasio-no-fronteiras-do-pensamento-porto-alegre-201388225e4f_standard.png",
+      "p": "2026-12-31T23:53:30.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+      "n": "Renascença",
+      "c": "Atualidade"
+    },
+    {
+      "t": "22h Morreu o neurocientista António Damásio",
+      "l": "https://www.rtp.pt/noticias/noticiario-antena1/22h-morreu-o-neurocientista-antonio-damasio_a1_1788829",
+      "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
+      "p": "2026-12-31T23:51:02.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+      "n": "RTP",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Rosetta Stone está com 20% de desconto: aproveite a oferta e aprenda um novo idioma para cantar junto com seus sucessos favoritos em latim e K-Pop",
+      "l": "https://www.billboard.com/culture/product-recommendations/learn-new-language-international-music-shop-lessons-here-1236415731/",
+      "i": "https://www.billboard.com/wp-content/uploads/2026/12/Shop-Rosetta-Stone-Sales-on-Subscriptions-Online.png?w=512&h=512&crop=1",
+      "p": "2026-12-31T23:36:09.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
+      "n": "Billboard",
+      "c": "Música"
+    },
+    {
+      "t": "Marcelo lamenta morte de \"um dos maiores cientistas portugueses contemporâneos\"",
+      "l": "https://sicnoticias.pt/pais/2026-12-31-marcelo-lamenta-morte-de-um-dos-maiores-cientistas-portugueses-contemporaneos-a9390112",
+      "i": "https://images.impresa.pt/sicnot/2026-12-31-antonio-damasio-b2696763/1.91x1/mw-1200?outputFormat=jpeg",
+      "p": "2026-12-31T23:34:21.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
+      "n": "SIC Notícias",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Bastonário recorda António Damásio como \"um dos mais brilhantes médicos portugueses\"",
+      "l": "https://sicnoticias.pt/pais/2026-12-31-bastonario-recorda-antonio-damasio-como-um-dos-mais-brilhantes-medicos-portugueses-f594d02a",
+      "i": "https://images.impresa.pt/sicnot/2024-02-14-Antonio-Damasio-59e5ad93-1/1.91x1/mw-1200?outputFormat=jpeg",
+      "p": "2026-12-31T23:29:12.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
+      "n": "SIC Notícias",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Seguro lamenta \"irreparável\" perda de António Damásio, uma das \"figuras mais importantes do século\" na sua área",
+      "l": "https://sicnoticias.pt/pais/2026-12-31-seguro-lamenta-irreparavel-perda-de-antonio-damasio-uma-das-figuras-mais-importantes-do-seculo-na-sua-area-25447ea6",
+      "i": "https://images.impresa.pt/sicnot/2026-12-31-antonio-damasio-a27eee64/1.91x1/mw-1200?outputFormat=jpeg",
+      "p": "2026-12-31T23:05:59.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
+      "n": "SIC Notícias",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Kiefer Sutherland acusado de agressão e agressão por suposto incidente no Uber",
+      "l": "https://www.rollingstone.com/tv-movies/tv-movie-news/kiefer-sutherland-charged-misdemeanor-assault-battery-uber-1235685980/",
+      "i": "",
+      "p": "2026-12-31T23:01:52.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
+      "n": "Rolling Stone",
+      "c": "Música"
+    },
+    {
+      "t": "‘New Year’s Eve Live with Anderson Cooper and Andy Cohen’ 2026: veja como assistir ao vivo online gratuitamente",
+      "l": "https://www.billboard.com/culture/product-recommendations/new-years-eve-live-anderson-cooper-andy-cohen-watch-free-1236411932/",
+      "i": "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&h=512&crop=1",
+      "p": "2026-12-31T23:00:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
+      "n": "Billboard",
+      "c": "Música"
+    },
+    {
+      "t": "A coleção Viral Core de Parke está finalmente de volta em 2027. Veja como comprar o Drop",
+      "l": "https://www.rollingstone.com/product-recommendations/style/parke-core-collection-drop-2027-where-when-to-buy-online-1235685382/",
+      "i": "",
+      "p": "2026-12-31T23:00:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
+      "n": "Rolling Stone",
+      "c": "Música"
+    },
+    {
+      "t": "Shakira, Thalia, Chayanne e mais artistas latinos compartilham seus desejos para 2027",
+      "l": "https://www.billboard.com/music/latin/shakira-thalia-chayanne-latin-artists-new-years-wishes-1236415757/",
+      "i": "https://www.billboard.com/wp-content/uploads/2026/06/Danna-The-Roxy-1800.jpg?w=237&#038;h=147&#038;crop=1",
+      "p": "2026-12-31T22:55:40.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
+      "n": "Billboard",
+      "c": "Música"
+    },
+    {
+      "t": "Luís Montenegro enaltece António Damásio, \"um dos maiores portugueses contemporâneos\"",
+      "l": "https://sicnoticias.pt/pais/2026-12-31-luis-montenegro-enaltece-antonio-damasio-um-dos-maiores-portugueses-contemporaneos-95813d68",
+      "i": "https://images.impresa.pt/sicnot/2026-12-31-antonio-damasio-d48be0e0/1.91x1/mw-1200?outputFormat=jpeg",
+      "p": "2026-12-31T22:50:26.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
+      "n": "SIC Notícias",
+      "c": "Atualidade"
+    },
+    {
+      "t": "António Damásio, “uma das grandes referências do pensamento contemporâneo”",
+      "l": "https://rr.pt/noticia/pais/2026/12/31/antonio-damasio-uma-das-grandes-referencias-do-pensamento-contemporaneo/499547/?utm_medium=rss",
+      "i": "https://images.rr.pt/4836556844130ef3c487_standard.jpg",
+      "p": "2026-12-31T22:47:34.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+      "n": "Renascença",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Presidente cubano acredita que é possível manter &#34;diálogo respeitoso&#34; com EUA",
+      "l": "https://sapo.pt/artigo/presidente-cubano-acredita-que-e-possivel-manter-dialogo-respeitoso-com-eua-6b36d7648a37cc8e25eb6b54",
+      "i": "https://thumbs.web.sapo.io/?H=630&W=1120&crop=center&delay_optim=1&epic=V2%3AAgXDyfXFixFz8pvtOkyzSwrZCTRTB7KrUTknCBtAyqfPIds1wI%2BtDgEmifjpmx4ExSSmtuzMJUPHWNc9use%2BGZjGmvNNNtjc6Yow0jShwBBg%2Fcy4uoab3Knhnek1qa3e",
+      "p": "2026-12-31T22:45:45.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=mag.sapo.pt",
+      "n": "SAPO Mag",
+      "c": "Atualidade"
+    },
+    {
+      "t": "António Damásio: morreu, aos 82 anos, o neurocientista que encontrou emoções na razão",
+      "l": "https://sapo.pt/artigo/antonio-damasio-1944-2026-morreu-aos-82-anos-o-neurocientista-que-encontrou-emocoes-na-razao-6b36bfdfa27590ca0e6ba3d4",
+      "i": "https://thumbs.web.sapo.io/?H=630&W=1120&crop=center&delay_optim=1&epic=V2%3AKpnOdAJCr8ByI4rQmCMvykbN0%2Ftqb2apS%2Fq3HySTupz0wASoETmkF16Hy9rOYbehj6XUUZZZxygAI5MD3F8bkoPdxHzGw8fXWsuKWnr%2BipuYJxi83Pz8fegOfJEyZI%2B4",
+      "p": "2026-12-31T22:42:08.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=mag.sapo.pt",
+      "n": "SAPO Mag",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Dois detidos em Estrasburgo depois de gritarem \"Deus é grande\" em igrejas",
+      "l": "https://sicnoticias.pt/pais/2026-12-31-dois-detidos-em-estrasburgo-depois-de-gritarem-deus-e-grande-em-igrejas-ade6038e",
+      "i": "https://images.impresa.pt/sicnot/2026-12-31-catedral-estrasburgo-94818224/1.91x1/mw-1200?outputFormat=jpeg",
+      "p": "2026-12-31T22:41:29.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
+      "n": "SIC Notícias",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Presidente cubano acredita que é possível manter \"diálogo respeitoso\" com EUA",
+      "l": "https://sicnoticias.pt/especiais/ataque-a-cuba/2026-12-31-presidente-cubano-acredita-que-e-possivel-manter-dialogo-respeitoso-com-eua-fdb6c677",
+      "i": "https://images.impresa.pt/sicnot/2026-12-29-miguel-diaz-canel-2cf14e56/1.91x1/mw-1200?outputFormat=jpeg",
+      "p": "2026-12-31T22:28:40.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
+      "n": "SIC Notícias",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Presidente da SPA: António Damásio deixa \"um trabalho notável\"",
+      "l": "https://rr.pt/noticia/pais/2026/12/31/presidente-da-spa-antonio-damasio-deixa-um-trabalho-notavel/499546/?utm_medium=rss",
+      "i": "https://images.rr.pt/doc2018032223914613066206176054d6a2_base.jpg",
+      "p": "2026-12-31T22:24:22.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+      "n": "Renascença",
+      "c": "Atualidade"
+    },
+    {
+      "t": "​Macron apela ao voto como “ato de resistência” na sua última mensagem de Ano Novo",
+      "l": "https://rr.pt/noticia/mundo/2026/12/31/macron-apela-ao-voto-como-ato-de-resistencia-na-sua-ultima-mensagem-de-ano-novo/499545/?utm_medium=rss",
+      "i": "https://images.rr.pt/482716531862c6920165_standard.jpg",
+      "p": "2026-12-31T22:21:45.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+      "n": "Renascença",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Morreu o médico e neurologista António Damásio",
+      "l": "https://www.rtp.pt/noticias/pais/morreu-o-medico-e-neurologista-antonio-damasio_n1788827",
+      "i": "https://cdn-images.rtp.pt/icm/noticias/images/fd/fd847e1468e2e669ed62f755898ddfa3.jpg?w=350&q=50&auto=format",
+      "p": "2026-12-31T22:14:40.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+      "n": "RTP",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Onde assistir ‘Dick Clark’s New Year’s Rockin Eve’ online gratuitamente",
+      "l": "https://www.rollingstone.com/tv-movies/tv-movie-news/watch-dick-clark-new-years-rockin-eve-2026-2027-free-stream-1235685275/",
+      "i": "",
+      "p": "2026-12-31T22:08:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
+      "n": "Rolling Stone",
+      "c": "Música"
+    },
+    {
+      "t": "10 curiosidades sobre a Liga Portuguesa em 2026",
+      "l": "https://www.zerozero.pt/noticias/10-curiosidades-sobre-a-liga-portuguesa-em-2026/1298847",
+      "i": "https://www.zerozero.pt/img/noticias/847/imgS620I1298847T20261231101808.jpg",
+      "p": "2026-12-31T22:00:03.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
+      "n": "ZeroZero",
+      "c": "Desporto"
+    },
+    {
+      "t": "Como assistir ‘NBC 100: The Countdown’ gratuitamente on-line para ver os melhores momentos da rede nos últimos 100 anos",
+      "l": "https://www.billboard.com/culture/product-recommendations/nbc-100-the-countdown-how-to-watch-special-free-online-1236414814/",
+      "i": "https://www.billboard.com/wp-content/uploads/2026/11/Get-DirecTV-free-trial-2.png?w=512&#038;h=512&#038;crop=1",
+      "p": "2026-12-31T22:00:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
+      "n": "Billboard",
+      "c": "Música"
+    },
+    {
+      "t": "Onde assistir o especial de ano novo da CNN com Anderson Cooper e Andy Cohen",
+      "l": "https://www.rollingstone.com/tv-movies/tv-movie-news/watch-cnn-new-years-eve-anderson-cooper-andy-cohen-2026-2027-1235684898/",
+      "i": "",
+      "p": "2026-12-31T22:00:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
+      "n": "Rolling Stone",
+      "c": "Música"
+    },
+    {
+      "t": "Como assistir online gratuitamente à transmissão da véspera de Ano Novo de 2026 da NBC",
+      "l": "https://www.rollingstone.com/tv-movies/tv-movie-news/watch-nbc-new-years-eve-special-2026-2027-online-free-stream-1235685303/",
+      "i": "",
+      "p": "2026-12-31T22:00:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
+      "n": "Rolling Stone",
+      "c": "Música"
+    },
+    {
+      "t": "SZA fica ‘baixa’ e se incomoda com ‘Scorsese Baby Daddy’ enquanto se despede de sua era ‘SOS’",
+      "l": "https://soulbounce.com/2026/12/sza-low-and-scorsese-baby-daddy-videos/",
+      "i": "https://soulbounce.com/wp-content/uploads/2026/12/SZA-Low-Still-Hero-800x450.jpg",
+      "p": "2026-12-31T22:00:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=soulbounce.com",
+      "n": "SoulBounce",
+      "c": "Música"
+    },
+    {
+      "t": "Morreu António Damásio, um dos neurocientistas mais relevantes do mundo",
+      "l": "https://www.publico.pt/2026/12/31/ciencia/noticia/morreu-antonio-damasio-neurocientistas-relevantes-mundo-2199929",
+      "i": "",
+      "p": "2026-12-31T21:55:27.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+      "n": "Público",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Filme de “Game of Thrones” sobre Aegon Targaryen começa a escalar elenco em 2027",
+      "l": "https://www.papelpop.com/2026/12/filme-de-game-of-thrones-sobre-aegon-targaryen-comeca-a-escalar-elenco-em-2027/",
+      "i": "https://assets.papelpop.com/wp-content/uploads/2024/02/got-400x261.png",
+      "p": "2026-12-31T21:54:22.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.papelpop.com",
+      "n": "Papelpop",
+      "c": "Música"
+    },
+    {
+      "t": "Lana Del Rey anuncia álbuns &#8220;Stove&#8221; e &#8220;You&#8217;ve Got a Friend&#8221;para abril de 2027",
+      "l": "https://www.papelpop.com/2026/12/lana-del-rey-anuncia-albuns-stove-e-youve-got-a-friendpara-abril-de-2027/",
+      "i": "https://assets.papelpop.com/wp-content/uploads/2026/12/Ha5bFgxXadKW_-e1798753928930-400x261.jpeg",
+      "p": "2026-12-31T21:53:07.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.papelpop.com",
+      "n": "Papelpop",
+      "c": "Música"
+    },
+    {
+      "t": "Júlio Machado Vaz: \"Não há gratidão que chegue\" para agradecer a António Damásio",
+      "l": "https://rr.pt/noticia/pais/2026/12/31/julio-machado-vaz-nao-ha-gratidao-que-chegue-para-agradecer-a-antonio-damasio/499544/?utm_medium=rss",
+      "i": "https://images.rr.pt/4836556844130ef3c487_standard.jpg",
+      "p": "2026-12-31T21:41:11.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+      "n": "Renascença",
+      "c": "Atualidade"
+    },
+    {
       "t": "Lana Del Rey detalha o novo single ‘You’ve Got a Friend’ e por que é seu ‘favorito pessoal’",
       "l": "https://www.rollingstone.com/music/music-news/lana-del-rey-stove-details-youve-got-a-friend-single-1235685943/",
       "i": "",
@@ -271,21 +757,21 @@
       "c": "Música"
     },
     {
-      "t": "Morreu António Damásio, neurocientista que estudou emoções",
-      "l": "https://observador.pt/2026/12/31/morreu-antonio-damasio-o-neurocientista-que-revolucionou-o-estudo-das-emocoes/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:3000:1687:nowe:0:156/q:70/plain/https://s3.observador.pt/wp-content/uploads/2025/11/29001956/237a8928.jpg",
-      "p": "2026-12-31T21:31:44.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
-      "c": "Atualidade"
-    },
-    {
       "t": "21h João Sacadura Pinhão é o novo presidente da Parpública",
       "l": "https://www.rtp.pt/noticias/noticiario-antena1/21h-joao-sacadura-pinhao-e-o-novo-presidente-da-parpublica_a1_1788826",
       "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
       "p": "2026-12-31T21:31:04.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
       "n": "RTP",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Morte de António Damásio. Bastonário dos Médicos diz que Portugal perde \"uma das suas brilhantes mentes\"",
+      "l": "https://rr.pt/noticia/pais/2026/12/31/morte-de-antonio-damasio-bastonario-dos-medicos-diz-que-portugal-perde-uma-das-suas-brilhantes-mentes/499542/?utm_medium=rss",
+      "i": "https://images.rr.pt/doc2018032223914610066206161613860c_base.jpg",
+      "p": "2026-12-31T21:30:25.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+      "n": "Renascença",
       "c": "Atualidade"
     },
     {
@@ -313,15 +799,6 @@
       "p": "2026-12-31T21:16:16.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
       "n": "SIC Notícias",
-      "c": "Atualidade"
-    },
-    {
-      "t": "As notícias das 21h",
-      "l": "https://observador.pt/programas/noticiario/as-noticias-das-21h-1862/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-      "p": "2026-12-31T21:15:40.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
       "c": "Atualidade"
     },
     {
@@ -415,30 +892,12 @@
       "c": "Atualidade"
     },
     {
-      "t": "NHL Winter Classic 2026: aqui é onde assistir Colorado Avalanche x Utah Mammoth ao vivo online grátis",
-      "l": "https://www.billboard.com/culture/product-recommendations/nhl-winter-classic-2026-colorado-utah-watch-live-online-1236412473/",
-      "i": "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&#038;h=512&#038;crop=1",
-      "p": "2026-12-31T21:00:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
-      "n": "Billboard",
-      "c": "Música"
-    },
-    {
       "t": "Como assistir ‘New Year’s Eve Live: Nashville’s Big Bash’ com Ella Langley, Miranda Lambert e mais",
       "l": "https://www.rollingstone.com/tv-movies/tv-movie-news/where-to-watch-nashville-new-years-eve-2026-2027-1235684268/",
       "i": "",
       "p": "2026-12-31T21:00:00.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
       "n": "Rolling Stone",
-      "c": "Música"
-    },
-    {
-      "t": "Lana Del Rey anuncia novos álbuns ‘Stove’ e ‘You’ve Got a Friend’: veja as tracklists",
-      "l": "https://www.billboard.com/music/music-news/lana-del-rey-stove-youve-got-a-friend-albums-tracklists-1236415708/",
-      "i": "https://www.billboard.com/wp-content/uploads/2026/12/lana-del-rey-feb-2026-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
-      "p": "2026-12-31T20:54:43.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
-      "n": "Billboard",
       "c": "Música"
     },
     {
@@ -469,9 +928,9 @@
       "c": "Atualidade"
     },
     {
-      "t": "Pão vão ficar mais caro a partir de 1 de janeiro",
-      "l": "https://www.rtp.pt/noticias/economia/pao-vao-ficar-mais-caro-a-partir-de-1-de-janeiro_v1788824",
-      "i": "https://cdn-images.rtp.pt/icm/images/6f/6fcd962ca9c89b40970f16551b5c1c52_N.jpg?",
+      "t": "Pão vai ficar mais caro a partir de 1 de janeiro",
+      "l": "https://www.rtp.pt/noticias/economia/pao-vai-ficar-mais-caro-a-partir-de-1-de-janeiro_v1788824",
+      "i": "https://cdn-images.rtp.pt/icm/noticias/images/b2/b2e1996221cfb9550bda72215c57f043.jpg?w=350&q=50&auto=format",
       "p": "2026-12-31T20:48:50.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
       "n": "RTP",
@@ -516,7 +975,7 @@
     {
       "t": "O adeus à ONU. Guterres deixa cargo de secretário-geral",
       "l": "https://www.rtp.pt/noticias/mundo/o-adeus-a-onu-guterres-deixa-cargo-de-secretario-geral_v1788822",
-      "i": "https://cdn-images.rtp.pt/icm/images/13/134488dd83aaf5677b22bddac3696fa4_N.jpg?",
+      "i": "https://cdn-images.rtp.pt/icm/noticias/images/cf/cf6bed5117abdedd3d83344ab1db6c9b.jpg?w=350&q=50&auto=format",
       "p": "2026-12-31T20:45:49.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
       "n": "RTP",
@@ -640,48 +1099,12 @@
       "c": "Atualidade"
     },
     {
-      "t": "Cuba encara ano novo após ataque dos EUA enquanto nega negociar com Washington",
-      "l": "https://sapo.pt/artigo/cuba-encara-ano-novo-apos-ataque-dos-eua-enquanto-nega-negociar-com-washington-6b36aad28a37cc8e25e8a47e",
-      "i": "https://thumbs.web.sapo.io/?H=675&W=1200&crop=center&delay_optim=1&epic=V2%3AKHrnKrGrIDONU8Rgn%2FYKMisUu6U6yEA3bl0c0qTHJCNE%2Bik30vq6WwhJOR%2B5PHK1ffkTwv1FEv4LPSkT4mADdO%2FIMk6BPRx2AlWCz7AkUZ9W2D9bXkzNiuq6r1P8F7KF",
-      "p": "2026-12-31T20:23:57.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=mag.sapo.pt",
-      "n": "SAPO Mag",
-      "c": "Atualidade"
-    },
-    {
-      "t": "Hong Kong recebe 2027 com o maior e mais longo fogo de artifício de sempre",
-      "l": "https://sapo.pt/artigo/hong-kong-recebe-2027-com-o-maior-e-mais-longo-fogo-de-artificio-de-sempre-6b36b5bca27590ca0e6afd71",
-      "i": "https://thumbs.web.sapo.io/?H=675&W=1200&crop=center&delay_optim=1&epic=V2%3AxfjVMJIFXgla7rMTb%2FnP9k9mCgTFRIc2QZc%2BTgcVANrIMs%2FfMjMPwtNK8odH8NThDGdjnQ6%2B0fjvF9aZzralqWKn90N7nR9YBGMLt4ugtO4iNiYdqW4%2BZc8BuNHsXpC4",
-      "p": "2026-12-31T20:23:57.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=mag.sapo.pt",
-      "n": "SAPO Mag",
-      "c": "Atualidade"
-    },
-    {
-      "t": "O 5º Element Festival 2027 foi cancelado: ‘Avançar neste momento comprometeria a experiência que imaginamos’",
-      "l": "https://www.billboard.com/music/music-news/the-5th-element-festival-canceled-puerto-rico-dance-music-1236415672/",
-      "i": "https://www.billboard.com/wp-content/uploads/2026/12/Billboard_The_5th-Element.jpeg?w=237&#038;h=147&#038;crop=1",
-      "p": "2026-12-31T20:23:19.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
-      "n": "Billboard",
-      "c": "Música"
-    },
-    {
       "t": "20h Clientes empresariais do BPI sem acesso online às contas",
       "l": "https://www.rtp.pt/noticias/noticiario-antena1/20h-clientes-empresariais-do-bpi-sem-acesso-online-as-contas_a1_1788817",
       "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
       "p": "2026-12-31T20:23:02.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
       "n": "RTP",
-      "c": "Atualidade"
-    },
-    {
-      "t": "As notícias das 20h",
-      "l": "https://observador.pt/programas/noticiario/as-noticias-das-20h-2124/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-      "p": "2026-12-31T20:15:44.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
       "c": "Atualidade"
     },
     {
@@ -692,15 +1115,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.magazine-hd.com",
       "n": "Magazine HD",
       "c": "Cultura"
-    },
-    {
-      "t": "O mundo a entrar em 2027: acompanhe os espetáculos de fogo de artifício",
-      "l": "https://sicnoticias.pt/agora",
-      "i": "https://images.impresa.pt/sicnot/2026-12-31-tailandia-fogo-artificio-2027-passagem-ano-185af5ba/1.91x1/mw-1200?outputFormat=jpeg",
-      "p": "2026-12-31T20:08:25.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
-      "n": "SIC Notícias",
-      "c": "Atualidade"
     },
     {
       "t": "Filme com Anthony Mackie (Avengers: Doomsday) e Forest Whitaker já no Top da Netflix",
@@ -739,24 +1153,6 @@
       "c": "Tek"
     },
     {
-      "t": "Ator processa Rockstar por alegado uso indevido da sua imagem na criação de personagem do GTA VI",
-      "l": "https://sicnoticias.pt/tecnologia/2026-12-31-ator-processa-rockstar-por-alegado-uso-indevido-da-sua-imagem-na-criacao-de-personagem-do-gta-vi-a0606c07",
-      "i": "https://images.impresa.pt/sicnot/2026-12-31-gta-vi-37b6a4e1/1.91x1/mw-1200?outputFormat=jpeg",
-      "p": "2026-12-31T19:58:33.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
-      "n": "SIC Notícias",
-      "c": "Atualidade"
-    },
-    {
-      "t": "Netanyahu convoca novas manifestações contra Governo de Eisenkot",
-      "l": "https://sicnoticias.pt/mundo/medio-oriente/2026-12-31-netanyahu-convoca-novas-manifestacoes-contra-governo-de-eisenkot-d03269a3",
-      "i": "https://images.impresa.pt/sicnot/2026-12-31-netanyahu--858f1d14/1.91x1/mw-1200?outputFormat=jpeg",
-      "p": "2026-12-31T19:57:55.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
-      "n": "SIC Notícias",
-      "c": "Atualidade"
-    },
-    {
       "t": "BPI detecta acesso não autorizado ao seu serviço de empresas",
       "l": "https://www.publico.pt/2026/12/31/economia/noticia/bpi-detecta-acesso-nao-autorizado-servico-empresas-2199928",
       "i": "",
@@ -766,27 +1162,9 @@
       "c": "Atualidade"
     },
     {
-      "t": "Rapper Future acusado de violar e agredir ex-namorada",
-      "l": "https://sicnoticias.pt/cultura/musica/2026-12-31-rapper-future-acusado-de-violar-e-agredir-ex-namorada-2dafb801",
-      "i": "https://images.impresa.pt/sicnot/2026-12-31-rapper-future-866dda05/1.91x1/mw-1200?outputFormat=jpeg",
-      "p": "2026-12-31T19:55:35.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
-      "n": "SIC Notícias",
-      "c": "Atualidade"
-    },
-    {
-      "t": "Papa lamenta que mundo se deixe atrair pelo que é \"poderoso e rico\" e apela ao olhar para quem sofre",
-      "l": "https://sicnoticias.pt/pais/2026-12-31-papa-lamenta-que-mundo-se-deixe-atrair-pelo-que-e-poderoso-e-rico-e-apela-ao-olhar-para-quem-sofre-980f2436",
-      "i": "https://images.impresa.pt/sicnot/2026-12-22-papa-leao-xiv-65176580/1.91x1/mw-1200?outputFormat=jpeg",
-      "p": "2026-12-31T19:54:32.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
-      "n": "SIC Notícias",
-      "c": "Atualidade"
-    },
-    {
       "t": "Morreu o neurologista e neurocientista António Damásio aos 82 anos",
       "l": "https://rr.pt/noticia/pais/2026/12/31/morreu-o-neurologista-e-neurocientista-antonio-damasio-aos-82-anos/499540/?utm_medium=rss",
-      "i": "https://images.rr.pt/doc2018032223914613066206176054d6a2_base.jpg",
+      "i": "https://images.rr.pt/antonio-damasio-no-fronteiras-do-pensamento-porto-alegre-201388225e4f_standard.png",
       "p": "2026-12-31T19:51:07.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
       "n": "Renascença",
@@ -809,15 +1187,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
       "n": "Rolling Stone",
       "c": "Música"
-    },
-    {
-      "t": "Chega exige ao Governo que explique decisão de aumentar ISP \"por um único dia\"",
-      "l": "https://www.rtp.pt/noticias/economia/chega-exige-ao-governo-que-explique-decisao-de-aumentar-isp-por-um-unico-dia_n1788814",
-      "i": "https://cdn-images.rtp.pt/icm/noticias/images/40/40faa21b410ae5f8225939a047a690ee.jpg?w=350&q=50&auto=format",
-      "p": "2026-12-31T19:46:20.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-      "n": "RTP",
-      "c": "Atualidade"
     },
     {
       "t": "As 10 Melhores Minisséries de 2026",
@@ -865,39 +1234,12 @@
       "c": "Desporto"
     },
     {
-      "t": "CNID lamenta atitude do FC Porto para com jornalistas da CMTV/NOW",
-      "l": "https://www.rtp.pt/noticias/futebol-nacional/cnid-lamenta-atitude-do-fc-porto-para-com-jornalistas-da-cmtvnow_d1788798",
-      "i": "https://cdn-images.rtp.pt/noticias/images/rtp-deporto_default.png?w=350&q=50&auto=format",
-      "p": "2026-12-31T19:43:11.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-      "n": "RTP",
-      "c": "Atualidade"
-    },
-    {
-      "t": "Sindicato alerta para \"grave situação\" de falta de anestesiologistas nas urgências em São José",
-      "l": "https://www.rtp.pt/noticias/pais/sindicato-alerta-para-grave-situacao-de-falta-de-anestesiologistas-nas-urgencias-em-sao-jose_n1788799",
-      "i": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format",
-      "p": "2026-12-31T19:42:27.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-      "n": "RTP",
-      "c": "Atualidade"
-    },
-    {
       "t": "João Sacadura Pinhão é o novo presidente da Parpública",
       "l": "https://rr.pt/noticia/pais/2026/12/31/joao-sacadura-pinhao-e-o-novo-presidente-da-parpublica/499538/?utm_medium=rss",
       "i": "https://images.rr.pt/parpublica1969f95c_standard.jpg",
       "p": "2026-12-31T19:41:41.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
       "n": "Renascença",
-      "c": "Atualidade"
-    },
-    {
-      "t": "Viajar no tempo a bordo de um avião? Estes voos vão aterrar em 2026 depois de descolarem em 2027",
-      "l": "https://sicnoticias.pt/mundo/2026-12-31-viajar-no-tempo-a-bordo-de-um-aviao--estes-voos-vao-aterrar-em-2026-depois-de-descolarem-em-2027-d1578d93",
-      "i": "https://images.impresa.pt/sicnot/2021-03-06-aviao-geral.jpg-6243f918-1/1.91x1/mw-1200?outputFormat=jpeg",
-      "p": "2026-12-31T19:41:15.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
-      "n": "SIC Notícias",
       "c": "Atualidade"
     },
     {
@@ -917,24 +1259,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
       "n": "Record",
       "c": "Desporto"
-    },
-    {
-      "t": "ADÉLA Surprise lança música que ela ‘Used to Hate’ junto com videoclipe inspirado em Beyoncé: Assistir",
-      "l": "https://www.billboard.com/music/music-news/adela-new-song-nasty-dirty-gross-beyonce-inspired-video-1236415616/",
-      "i": "https://www.billboard.com/wp-content/uploads/2026/10/06-adela-fonda-theatre-cr-christopher-polk-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
-      "p": "2026-12-31T19:34:16.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
-      "n": "Billboard",
-      "c": "Música"
-    },
-    {
-      "t": "Bar gay de Nova Iorque pede desculpa por exibir Harry Potter",
-      "l": "https://observador.pt/2026/12/31/bar-gay-de-nova-iorque-pede-desculpa-por-exibir-harry-potter-funcionarios-foram-ameacados-de-morte/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2303:nowe:0:214/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/31185741/gettyimages-1252179204-scaled.jpg",
-      "p": "2026-12-31T19:32:29.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
-      "c": "Atualidade"
     },
     {
       "t": "\"Não é compreensível\". Condutores surpreendidos com aumento do ISP",
@@ -973,15 +1297,6 @@
       "c": "Desporto"
     },
     {
-      "t": "Papa lamenta que mundo se deixe atrair pelo que é rico",
-      "l": "https://observador.pt/2026/12/31/papa-lamenta-que-mundo-se-deixe-atrair-pelo-que-e-rico-e-apela-para-olhar-para-quem-sofre/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:104/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/31191327/48365172.jpg",
-      "p": "2026-12-31T19:21:21.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
-      "c": "Atualidade"
-    },
-    {
       "t": "Netanyahu convoca protesto de sábado contra governo de Eisenkot",
       "l": "https://rr.pt/noticia/mundo/2026/12/31/netanyahu-convoca-protesto-de-sabado-contra-governo-de-eisenkot/499535/?utm_medium=rss",
       "i": "https://images.rr.pt/4788728816325987690e_standard.jpg",
@@ -998,87 +1313,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.magazine-hd.com",
       "n": "Magazine HD",
       "c": "Cultura"
-    },
-    {
-      "t": "Rodolfo Tristão: “Branco para o peixe e tinto para a carn...",
-      "l": "https://observador.pt/programas/convidado-extra/rodolfo-tristao-branco-para-o-peixe-e-tinto-para-a-carne-e-muito-redutor/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2021/04/13105535/770-podcast-convidado-extra.jpg",
-      "p": "2026-12-31T19:14:53.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
-      "c": "Atualidade"
-    },
-    {
-      "t": "Trump pondera mais ataques no Irã para começar o ano novo com mais mortes",
-      "l": "https://www.rollingstone.com/politics/politics-news/trump-iran-considers-strikes-new-years-1235685891/",
-      "i": "",
-      "p": "2026-12-31T19:14:27.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
-      "n": "Rolling Stone",
-      "c": "Música"
-    },
-    {
-      "t": "Higiene urbana. Sindicatos fazem balanço positivo da greve",
-      "l": "https://observador.pt/2026/12/31/sindicatos-fazem-balanco-positivo-da-greve-da-higiene-urbana-em-lisboa/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:105/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/30090633/48355859.jpg",
-      "p": "2026-12-31T19:13:33.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
-      "c": "Atualidade"
-    },
-    {
-      "t": "O baixista do Nirvana, Krist Novoselic, chama o socialismo de “coisa hipster”",
-      "l": "https://www.rollingstone.com/music/music-news/nirvana-bassist-krist-novoselic-socialism-hipster-thing-1235685870/",
-      "i": "",
-      "p": "2026-12-31T19:11:30.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
-      "n": "Rolling Stone",
-      "c": "Música"
-    },
-    {
-      "t": "As notícias das 19h",
-      "l": "https://observador.pt/programas/noticiario/as-noticias-das-19h-2264/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-      "p": "2026-12-31T19:11:20.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
-      "c": "Atualidade"
-    },
-    {
-      "t": "Demis Hassabis, o Nobel que move peças no xadrez da IA",
-      "l": "https://observador.pt/especiais/demis-hassabis-o-estratega-do-xadrez-vencedor-de-um-nobel-que-ensina-a-ia-da-google-a-pensar/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1540:866:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/21120027/770deepmind.jpg",
-      "p": "2026-12-31T19:09:50.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
-      "c": "Atualidade"
-    },
-    {
-      "t": "Especial. 3 indicadores económicos para 2027",
-      "l": "https://observador.pt/programas/boa-moeda-ma-moeda/especial-3-indicadores-economicos-para-2027/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2021/11/16233301/770-podcast-boa-moeda-ma-moedaainda-bem.jpg",
-      "p": "2026-12-31T19:06:21.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
-      "c": "Atualidade"
-    },
-    {
-      "t": "A nova fase do boom do catálogo K-Pop: estagnação além da venda de música e do impulso de investimento fracionário",
-      "l": "https://www.billboard.com/pro/k-pop-catalog-boom-beyond-music-stalled-sale-investment/",
-      "i": "https://www.billboard.com/wp-content/uploads/2025/09/jinwoo-jo-press-credit-Eui-seok-Jeong-2025-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
-      "p": "2026-12-31T19:03:58.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
-      "n": "Billboard",
-      "c": "Música"
-    },
-    {
-      "t": "Madonna reflete sobre a era ‘Confessions II’ em uma recapitulação de fim de ano repleta de estrelas: ‘I Burned 2026 to the Ground!’",
-      "l": "https://www.billboard.com/music/pop/madonna-confessions-ii-2026-year-end-recap-post-1236415589/",
-      "i": "https://www.billboard.com/wp-content/uploads/2026/07/02-madonna-2026-Credit-Rafael-Pavarotti-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
-      "p": "2026-12-31T19:02:10.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
-      "n": "Billboard",
-      "c": "Música"
     },
     {
       "t": "Aos 80 anos, Linda é uma das últimas no serviço de ambulância de Hebron, em New Hampshire",
@@ -1180,15 +1414,6 @@
       "c": "Atualidade"
     },
     {
-      "t": "Greve higiene urbana. Sindicatos fazem balanço positivo e lamentam \"serviços máximos\"",
-      "l": "https://rr.pt/noticia/pais/2026/12/31/greve-higiene-urbana-sindicatos-fazem-balanco-positivo-e-lamentam-servicos-maximos/499533/?utm_medium=rss",
-      "i": "https://images.rr.pt/4413876117380daded1b_standard.JPG",
-      "p": "2026-12-31T18:56:33.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-      "n": "Renascença",
-      "c": "Atualidade"
-    },
-    {
       "t": "Apple pode corrigir um dos pontos fracos do iPhone Duo",
       "l": "https://www.maistecnologia.com/iphone-duo-apple-pode-melhorar-a-camara-invisivel/",
       "i": "",
@@ -1234,15 +1459,6 @@
       "c": "Atualidade"
     },
     {
-      "t": "Casos de gripe e de Covid-19 aumentaram na semana passada",
-      "l": "https://rr.pt/noticia/pais/2026/12/31/casos-de-gripe-e-de-covid-19-aumentaram-na-semana-passada/499532/?utm_medium=rss",
-      "i": "https://images.rr.pt/doc20200403285729610834032410137929_base.jpg",
-      "p": "2026-12-31T18:46:58.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-      "n": "Renascença",
-      "c": "Atualidade"
-    },
-    {
       "t": "Luka Modric com elogios para Diego Moreira e Ruben Amorim: «Gosto muito dele porque tem uma grande humildade»",
       "l": "https://bolanarede.pt/especial-bola-na-rede/atualidade/luka-modric-com-elogios-para-diego-moreira-e-ruben-amorim-gosto-muito-dele-porque-tem-uma-grande-humildade/",
       "i": "https://binny-bolanarede.b-cdn.net/wp-content/uploads/2026/12/AC-Milan-Jogadores-1024x690.jpg",
@@ -1261,15 +1477,6 @@
       "c": "Cultura"
     },
     {
-      "t": "CNN Livestream: como assistir online sem cabo",
-      "l": "https://www.rollingstone.com/product-recommendations/lifestyle/how-to-watch-cnn-online-free-1234930832/",
-      "i": "",
-      "p": "2026-12-31T18:41:01.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
-      "n": "Rolling Stone",
-      "c": "Música"
-    },
-    {
       "t": "Por que Wayne Coyne disse ao Flaming Lips para ‘calar a boca e crescer’",
       "l": "https://ultimateclassicrock.com/wayne-coyne-flaming-lips-shut-up-grow-up/",
       "i": "https://townsquare.media/site/295/files/2026/12/attachment-wayne-coyne.jpg?format=natural",
@@ -1277,15 +1484,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=ultimateclassicrock.com",
       "n": "Ultimate Classic Rock",
       "c": "Música"
-    },
-    {
-      "t": "Combustíveis. O que levou o Governo a aumentar o ISP?",
-      "l": "https://rr.pt/artigo/explicador-renascenca/2026/12/31/combustiveis-o-que-levou-o-governo-a-aumentar-o-isp/499531/?utm_medium=rss",
-      "i": "https://d1gifpnctlcmg5.cloudfront.net/be03b976-08ec-46ac-b8a1-8cd7b89206b0/sources/04ef3bd3-80fb-47f0-b02b-a38a17755ea0.mp3",
-      "p": "2026-12-31T18:35:52.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-      "n": "Renascença",
-      "c": "Atualidade"
     },
     {
       "t": "&lt;![CDATA[ José Carlos Pinto terceiro nos 5 km da Cursa dels Nassos 2026 ]]&gt;",
@@ -1351,15 +1549,6 @@
       "c": "Desporto"
     },
     {
-      "t": "Underscores entra na zona final no vídeo ‘Innuendo (I Get U)’",
-      "l": "https://www.rollingstone.com/music/music-news/underscores-innuendo-i-get-u-music-video-1235685489/",
-      "i": "",
-      "p": "2026-12-31T18:22:59.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
-      "n": "Rolling Stone",
-      "c": "Música"
-    },
-    {
       "t": "&lt;![CDATA[ Nem Mourinho, nem Amorim: lesão grave de Endrick trava saída do Real Madrid e adia futuro no Milan ]]&gt;",
       "l": "https://www.record.pt/internacional/paises/espanha/real-madrid/detalhe/nem-mourinho-nem-amorim-lesao-grave-de-endrick-trava-saida-do-real-madrid-e-adia-futuro-no-milan",
       "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-31-18-19-00-2485159.jpg",
@@ -1378,31 +1567,13 @@
       "c": "Atualidade"
     },
     {
-      "t": "Avançado riscado pelo SC Braga 'brinca' com ausência de momentos altos em 2026",
-      "l": "https://www.abola.pt/noticias/avancado-riscado-pelo-sc-braga-brinca-com-ausencia-de-momentos-altos-em-2026-2026123118192882480",
-      "i": "",
-      "p": "2026-12-31T18:19:28.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
-      "n": "A Bola",
-      "c": "Desporto"
-    },
-    {
       "t": "Lana Del Rey anuncia novos álbuns Stove and You’ve Got a Friend",
       "l": "https://pitchfork.com/story/lana-del-rey-announces-new-albums-stove-and-youve-got-a-friend/",
-      "i": "https://media.pitchfork.com/photos/6b33fd12e8bb82b1fe7ed4cb/master/pass/GettyImages-2255666843.jpg",
+      "i": "https://media.pitchfork.com/photos/6b36d21b8e9ae2716b3baa28/master/pass/20250111_CG_LDR_ALBUM_COVER_03_0217_edit.jpg",
       "p": "2026-12-31T18:17:27.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=pitchfork.com",
       "n": "Pitchfork",
       "c": "Música"
-    },
-    {
-      "t": "Chega exige ao Governo que explique decisão de aumentar ISP \"por um único dia\"",
-      "l": "https://rr.pt/noticia/politica/2026/12/31/chega-exige-ao-governo-que-explique-decisao-de-aumentar-isp-por-um-unico-dia/499530/?utm_medium=rss",
-      "i": "https://images.rr.pt/4672431511443158a215_standard.jpg",
-      "p": "2026-12-31T18:14:56.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-      "n": "Renascença",
-      "c": "Atualidade"
     },
     {
       "t": "&lt;![CDATA[ Mercado a mexer: siga todos os rumores e confirmações ]]&gt;",
@@ -1430,15 +1601,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
       "n": "ZeroZero",
       "c": "Desporto"
-    },
-    {
-      "t": "Zara Larsson aborda rumores de brigas de rua depois que o vídeo se torna viral",
-      "l": "https://www.billboard.com/music/music-news/zara-larsson-debunks-viral-street-fight-video-not-me-1236415481/",
-      "i": "https://www.billboard.com/wp-content/uploads/2026/11/zara-larsson-sesame-street-cr-richard-termine-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
-      "p": "2026-12-31T18:06:53.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
-      "n": "Billboard",
-      "c": "Música"
     },
     {
       "t": "Largo ou pequeno? Os rumores do iPhone 20 Pro são confusos!",
@@ -1513,15 +1675,6 @@
       "c": "Cultura"
     },
     {
-      "t": "Leão XIV: \"A Igreja deve converter o seu modo de pensar e de julgar\"",
-      "l": "https://rr.pt/noticia/religiao/2026/12/31/leao-xiv-a-igreja-deve-converter-o-seu-modo-de-pensar-e-de-julgar/499522/?utm_medium=rss",
-      "i": "https://d1gifpnctlcmg5.cloudfront.net/be03b976-08ec-46ac-b8a1-8cd7b89206b0/assets/8cd23da6-b5c6-4d07-aaab-7dc232d156e2/a31a74dc-1e9f-4596-bdd8-120d1dbf001c/hls/index.m3u8",
-      "p": "2026-12-31T17:55:49.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-      "n": "Renascença",
-      "c": "Atualidade"
-    },
-    {
       "t": "Lucas Paes renova com o Torreense até 2028",
       "l": "https://www.zerozero.pt/noticias/lucas-paes-renova-com-o-torreense-ate-2028/1299216",
       "i": "https://www.zerozero.pt/img/noticias/216/imgS620I1299216T20261231175511.jpg",
@@ -1540,31 +1693,13 @@
       "c": "Atualidade"
     },
     {
-      "t": "GloRilla indiciada por crime de tráfico de drogas depois que policiais foram chamados para capturar ladrões focados em maconha",
-      "l": "https://www.rollingstone.com/music/music-news/glorilla-indicted-felony-drug-charge-burglary-marijuana-1235685812/",
+      "t": "Baixa prolongada no Real Madrid preocupa Mourinho... e Amorim",
+      "l": "https://www.abola.pt/noticias/baixa-prolongada-no-real-madrid-preocupa-mourinho-e-amorim-2026123117503877066",
       "i": "",
-      "p": "2026-12-31T17:49:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
-      "n": "Rolling Stone",
-      "c": "Música"
-    },
-    {
-      "t": "Calendário de eventos da indústria musical da Billboard",
-      "l": "https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/",
-      "i": "https://www.billboard.com/wp-content/uploads/2021/09/London-Skyline-2020-billboard-1548-1631033399.jpg?w=237&#038;h=147&#038;crop=1",
-      "p": "2026-12-31T17:46:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
-      "n": "Billboard",
-      "c": "Música"
-    },
-    {
-      "t": "Iniciativa Liberal desafia Governo a devolver o aumento do ISP",
-      "l": "https://rr.pt/noticia/politica/2026/12/31/iniciativa-liberal-desafia-governo-a-devolver-o-aumento-do-isp/499525/?utm_medium=rss",
-      "i": "https://images.rr.pt/friedemann-vogel2034a1eb_standard.jpg",
-      "p": "2026-12-31T17:45:52.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-      "n": "Renascença",
-      "c": "Atualidade"
+      "p": "2026-12-31T17:45:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
+      "n": "A Bola",
+      "c": "Desporto"
     },
     {
       "t": "Nova ferramenta de Inteligência Artificial ajuda a prevenir ataques cardíacos",
@@ -1603,17 +1738,8 @@
       "c": "Desporto"
     },
     {
-      "t": "7 coisas para saber sobre ‘The End of the World’, o clássico Heartbreak de 1962 que Sienna Spiro trouxe de volta ao Hot 100",
-      "l": "https://www.billboard.com/lists/the-end-of-the-world-skeeter-davis-1962-song/",
-      "i": "",
-      "p": "2026-12-31T17:38:07.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
-      "n": "Billboard",
-      "c": "Música"
-    },
-    {
-      "t": "Criança morre em ataque de drone russso em Kharkiv em mais uma violação da trégua acordada com a Rússia",
-      "l": "https://expresso.pt/internacional/2026-12-31-crianca-morre-em-ataque-de-drone-russso-em-kharkiv-em-mais-uma-violacao-da-tregua-acordada-com-a-russia-6a7b2831",
+      "t": "Criança morre em ataque de drone russo em Kharkiv em mais uma violação da trégua acordada com a Rússia",
+      "l": "https://expresso.pt/internacional/2026-12-31-crianca-morre-em-ataque-de-drone-russo-em-kharkiv-em-mais-uma-violacao-da-tregua-acordada-com-a-russia-6a7b2831",
       "i": "https://images.impresa.pt/expresso/2026-02-10-drone-russo-8bfe0c7e/1.91x1/mw-1200?outputFormat=jpeg",
       "p": "2026-12-31T17:35:07.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=expresso.pt",
@@ -1648,15 +1774,6 @@
       "c": "Atualidade"
     },
     {
-      "t": "Real Madrid chega a acordo por JJ Gabriel",
-      "l": "https://www.zerozero.pt/noticias/real-madrid-chega-a-acordo-por-jj-gabriel/1299181",
-      "i": "https://www.zerozero.pt/img/noticias/181/imgS620I1299181T20261231172725.jpg",
-      "p": "2026-12-31T17:31:21.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
-      "n": "ZeroZero",
-      "c": "Desporto"
-    },
-    {
       "t": "Um raro buraco abriu-se no gelo da Antárctida. O que aconteceu?",
       "l": "https://www.publico.pt/2026/12/31/azul/noticia/raro-buraco-abriuse-gelo-antarctida-aconteceu-2199908",
       "i": "",
@@ -1682,15 +1799,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
       "n": "NiT",
       "c": "Cultura"
-    },
-    {
-      "t": "Gil Vicente sonha com o Jamor: Â«Podemos atingir esse objetivoÂ»",
-      "l": "https://www.abola.pt/noticias/gil-vicente-sonha-com-o-jamor-podemos-atingir-esse-objetivo-2026123117134748468",
-      "i": "",
-      "p": "2026-12-31T17:23:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
-      "n": "A Bola",
-      "c": "Desporto"
     },
     {
       "t": "Em 2026, a Marinha acompanhou 75 navios da Federação Russa em águas nacionais",
@@ -1729,15 +1837,6 @@
       "c": "Desporto"
     },
     {
-      "t": "Oficial: JJ Gabriel no Real Madrid, após acordo com o Manchester United",
-      "l": "https://www.abola.pt/noticias/oficial-jj-gabriel-no-real-madrid-apos-acordo-com-o-manchester-united-2026123117115349410",
-      "i": "",
-      "p": "2026-12-31T17:11:53.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
-      "n": "A Bola",
-      "c": "Desporto"
-    },
-    {
       "t": "Os 15 principais acontecimentos políticos nacionais de 2026 em revista",
       "l": "https://www.publico.pt/2026/12/31/politica/noticia/15-principais-acontecimentos-politicos-nacionais-2026-revista-2199692",
       "i": "",
@@ -1747,7 +1846,7 @@
       "c": "Atualidade"
     },
     {
-      "t": "Liz Harris Surprise do Grouper lança novo mecanismo de álbum",
+      "t": "Liz Harris Surprise do Grouper lança novo motor de álbum",
       "l": "https://pitchfork.com/story/groupers-liz-harris-surprise-releases-new-album-engine/",
       "i": "https://media.pitchfork.com/photos/6b368b1eefece07707008914/master/pass/Grouper,%20photo%20by%20Nina%20Corcoran.png",
       "p": "2026-12-31T17:07:08.000Z",
@@ -1772,6 +1871,15 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=4gnews.pt",
       "n": "4gnews",
       "c": "Tek"
+    },
+    {
+      "t": "Mercado oficial: Nápoles 'antecipa' saída de De Bruyne no Brasil",
+      "l": "https://www.abola.pt/noticias/mercado-oficial-napoles-antecipa-saida-de-de-bruyne-no-brasil-2026123116385253384",
+      "i": "",
+      "p": "2026-12-31T16:58:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
+      "n": "A Bola",
+      "c": "Desporto"
     },
     {
       "t": "PCP e BE apontam bons sinais de 2026, Livre deixa desejos e Chega pede ambição",
@@ -1799,6 +1907,15 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=tek.sapo.pt",
       "n": "Tek Sapo",
       "c": "Tek"
+    },
+    {
+      "t": "Â«Não há melhor maneira de acabar o anoÂ»: Cristiano Ronaldo celebra Dolores Aveiro",
+      "l": "https://www.abola.pt/noticias/nao-ha-melhor-maneira-de-acabar-o-ano-cristiano-ronaldo-celebra-dolores-aveiro-2026123116343419910",
+      "i": "",
+      "p": "2026-12-31T16:42:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
+      "n": "A Bola",
+      "c": "Desporto"
     },
     {
       "t": "Mar e sol de Portugal ganham terreno ao gelo nórdico na corrida aos centros de dados de IA",
@@ -1855,15 +1972,6 @@
       "c": "Música"
     },
     {
-      "t": "Â«Ganhar no mínimo a liga e a ChampionsÂ»",
-      "l": "https://www.abola.pt/noticias/ganhar-no-minimo-a-liga-e-a-champions-2026123116184469286",
-      "i": "",
-      "p": "2026-12-31T16:23:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
-      "n": "A Bola",
-      "c": "Desporto"
-    },
-    {
       "t": "Wegovy em comprimidos chega a Portugal em janeiro. Já sabemos quanto vai custar",
       "l": "https://www.nit.pt/fit/saude/wegovy-em-comprimidos-chega-a-portugal-em-janeiro-ja-sabemos-quanto-vai-custar",
       "i": "",
@@ -1871,6 +1979,15 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
       "n": "NiT",
       "c": "Cultura"
+    },
+    {
+      "t": "Mainoo revela impacto de mudanças de Pochettino no United",
+      "l": "https://www.abola.pt/noticias/mainoo-revela-impacto-de-mudancas-de-pochettino-no-united-2026123115452252890",
+      "i": "",
+      "p": "2026-12-31T16:11:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
+      "n": "A Bola",
+      "c": "Desporto"
     },
     {
       "t": "2027 já chegou a vários países: veja as primeiras imagens da festa",
@@ -1889,15 +2006,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.maistecnologia.com",
       "n": "Mais Tecnologia",
       "c": "Tek"
-    },
-    {
-      "t": "Homem mata menina cigana de nove anos na Hungria",
-      "l": "https://www.publico.pt/2026/12/31/mundo/noticia/homem-mata-menina-cigana-nove-anos-hungria-2199925",
-      "i": "",
-      "p": "2026-12-31T16:06:11.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-      "n": "Público",
-      "c": "Atualidade"
     },
     {
       "t": "Concertos gratuitos, mercados e magia: o que fazer no primeiro fim de semana de 2027",
@@ -1927,6 +2035,15 @@
       "c": "Tek"
     },
     {
+      "t": "10 estádios que ficaram ao 'abandono' (fotos)",
+      "l": "https://www.abola.pt/noticias/10-estadios-que-ficaram-ao-abandono-fotogaleria-2025071113372303766",
+      "i": "",
+      "p": "2026-12-31T16:00:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
+      "n": "A Bola",
+      "c": "Desporto"
+    },
+    {
       "t": "Prepare a carteira. Portagens vão aumentar em todo o País a partir desta sexta-feira",
       "l": "https://www.nit.pt/fora-de-casa/na-cidade/prepare-o-bolso-portagens-de-todo-o-pais-vao-aumentar-a-partir-desta-sexta-feira",
       "i": "",
@@ -1943,6 +2060,15 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
       "n": "NiT",
       "c": "Cultura"
+    },
+    {
+      "t": "Lotaria Popular: já há número a valer 100 mil euros",
+      "l": "https://www.abola.pt/noticias/lotaria-popular-ja-ha-numero-a-valer-100-mil-euros-2026123115575781610",
+      "i": "",
+      "p": "2026-12-31T15:47:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
+      "n": "A Bola",
+      "c": "Desporto"
     },
     {
       "t": "Action tem uma lâmpada de medusa que acalma o ambiente e está a encantar quem a vê",
@@ -2008,15 +2134,6 @@
       "c": "Música"
     },
     {
-      "t": "Bruno Nogueira revela momentos inéditos das gravações de “Ruído”",
-      "l": "https://www.nit.pt/cultura/televisao/bruno-nogueira-revela-momentos-ineditos-das-gravacoes-de-ruido",
-      "i": "",
-      "p": "2026-12-31T15:17:24.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
-      "n": "NiT",
-      "c": "Cultura"
-    },
-    {
       "t": "Firefox ganhou mais de 8 milhões de utilizadores graças à UE",
       "l": "https://www.maistecnologia.com/firefox-ganhou-mais-de-8-milhoes-de-utilizadores-gracas-a-ue/",
       "i": "",
@@ -2053,18 +2170,9 @@
       "c": "Atualidade"
     },
     {
-      "t": "Médicos lançam novo alerta para os riscos de comer algumas partes do camarão",
-      "l": "https://www.nit.pt/fit/saude/medicos-lancam-novo-alerta-para-os-riscos-de-comer-algumas-partes-do-camarao",
-      "i": "",
-      "p": "2026-12-31T14:57:06.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
-      "n": "NiT",
-      "c": "Cultura"
-    },
-    {
       "t": "Netflix hoje: ‘Rick and Morty’ e ‘Sonic 2’ entre as estreias",
       "l": "https://popnow.com.br/netflix-hoje-rick-and-morty-sonic-2-estreias/",
-      "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/Seyi_Vibez.jpg?fit=199%2C300&ssl=1",
+      "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/stove-large.png?fit=300%2C300&ssl=1",
       "p": "2026-12-31T14:51:41.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=popnow.com.br",
       "n": "PopNow",
@@ -2073,7 +2181,7 @@
     {
       "t": "Seyi Vibez é detido na Nigéria após mortes em show em Lagos",
       "l": "https://popnow.com.br/seyi-vibez-detido-nigeria-mortes-show-lagos/",
-      "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/Seyi_Vibez.jpg?fit=199%2C300&ssl=1",
+      "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/stove-large.png?fit=300%2C300&ssl=1",
       "p": "2026-12-31T14:50:14.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=popnow.com.br",
       "n": "PopNow",
@@ -2091,7 +2199,7 @@
     {
       "t": "‘Resenha das Amigas’ reúne 18 cantoras em projeto inédito",
       "l": "https://popnow.com.br/resenha-das-amigas-18-cantoras-projeto/",
-      "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/Seyi_Vibez.jpg?fit=199%2C300&ssl=1",
+      "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/stove-large.png?fit=300%2C300&ssl=1",
       "p": "2026-12-31T14:47:23.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=popnow.com.br",
       "n": "PopNow",
@@ -2100,20 +2208,11 @@
     {
       "t": "Harry Styles lança ‘Berlin, Berlin’, filme com bastidores do novo álbum",
       "l": "https://popnow.com.br/harry-styles-berlin-berlin-filme-bastidores/",
-      "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/Seyi_Vibez.jpg?fit=199%2C300&ssl=1",
+      "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/stove-large.png?fit=300%2C300&ssl=1",
       "p": "2026-12-31T14:45:26.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=popnow.com.br",
       "n": "PopNow",
       "c": "Música"
-    },
-    {
-      "t": "Pedro Miguel antecipa: Â«Sporting será para desfrutarÂ»",
-      "l": "https://www.abola.pt/noticias/pedro-miguel-antecipa-sporting-sera-para-desfrutar-2026123114385766536",
-      "i": "",
-      "p": "2026-12-31T14:43:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
-      "n": "A Bola",
-      "c": "Desporto"
     },
     {
       "t": "Starlink e AST SpaceMobile: O que determina o sucesso das ligações diretas do satélite ao telemóvel?",
@@ -2206,15 +2305,6 @@
       "c": "Atualidade"
     },
     {
-      "t": "Arsenal 'agarra' prodígio de 17 anos que não se cansa de bater recordes",
-      "l": "https://www.abola.pt/noticias/arsenal-agarra-prodigio-de-17-anos-que-nao-se-cansa-de-bater-recordes-2026123114041164791",
-      "i": "",
-      "p": "2026-12-31T14:11:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
-      "n": "A Bola",
-      "c": "Desporto"
-    },
-    {
       "t": "The Who está trabalhando em seu primeiro novo álbum desde 2019",
       "l": "https://www.nme.com/news/music/the-who-are-working-on-their-first-new-album-since-2019-3980096",
       "i": "https://www.nme.com/wp-content/uploads/2026/12/who_townshend_daltrey.jpg",
@@ -2249,6 +2339,15 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=4gnews.pt",
       "n": "4gnews",
       "c": "Tek"
+    },
+    {
+      "t": "Premier League admite que o Manchester United foi beneficiado contra o Arsenal",
+      "l": "https://www.abola.pt/noticias/premier-league-admite-que-o-manchester-united-foi-beneficiado-contra-o-arsenal-2026123113372911150",
+      "i": "",
+      "p": "2026-12-31T13:48:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
+      "n": "A Bola",
+      "c": "Desporto"
     },
     {
       "t": "Entre ameaças Ã humanidade e um ponto de viragem: O que dizem os chefes da IA?",
@@ -2294,6 +2393,15 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.tenhomaisdiscosqueamigos.com",
       "n": "TMDQA",
       "c": "Música"
+    },
+    {
+      "t": "Taça: Felgueiras solta o espumante, elimina E. Amadora e chega mais longe que nunca",
+      "l": "https://www.abola.pt/noticias/taca-felgueiras-solta-o-espumante-e-elimina-e-amadora-2026123113025320754",
+      "i": "",
+      "p": "2026-12-31T13:02:53.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
+      "n": "A Bola",
+      "c": "Desporto"
     },
     {
       "t": "Metro do Porto torna-se patrono associado da Casa da Arquitetura, em Matosinhos",
@@ -2467,15 +2575,6 @@
       "c": "Tek"
     },
     {
-      "t": "Veja Tinashe documentar a produção de ‘Popstar’ em novo curta-metragem",
-      "l": "https://www.nme.com/news/music/watch-tinashe-document-the-making-of-popstar-in-new-short-film-3980080",
-      "i": "https://www.nme.com/wp-content/uploads/2026/12/tinashe_photo_2026.jpg",
-      "p": "2026-12-31T10:13:30.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
-      "n": "NME",
-      "c": "Música"
-    },
-    {
       "t": "Arco de Noêda já foi demolido em Campanhã. Obras terminam em janeiro",
       "l": "https://viva-porto.pt/o-arco-em-campanha-que-esta-muito-perto-de-ser-demolido/",
       "i": "",
@@ -2483,15 +2582,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=viva-porto.pt",
       "n": "Viva Porto",
       "c": "Atualidade"
-    },
-    {
-      "t": "Robbie Williams defende Justin Timberlake após a reação do documentário: “Perdemos a cabeça?”",
-      "l": "https://www.nme.com/news/music/robbie-williams-defends-justin-timberlake-documentary-backlash-lost-our-minds-3980076",
-      "i": "https://www.nme.com/wp-content/uploads/2026/12/Emilee_Chinn_Matt_Winkelmeyer.jpg",
-      "p": "2026-12-31T09:39:36.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
-      "n": "NME",
-      "c": "Música"
     },
     {
       "t": "O vestido com estampado paisley da H&#038;M para fugir ao óbvio em ocasiões especiais",
@@ -2527,24 +2617,6 @@
       "p": "2026-12-31T00:33:49.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.tenhomaisdiscosqueamigos.com",
       "n": "TMDQA",
-      "c": "Música"
-    },
-    {
-      "t": "Resposta e dicas do Wordle de hoje para #2021 em 31 de dezembro",
-      "l": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
-      "i": "https://www.nme.com/wp-content/uploads/2023/10/Wordle-credit-Jakub-PorzyckiNurPhoto-via-Getty@2000x1270.jpg",
-      "p": "2026-12-31T00:01:34.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
-      "n": "NME",
-      "c": "Música"
-    },
-    {
-      "t": "Respostas e dicas de ‘Conexões’ para hoje, 31 de dezembro",
-      "l": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
-      "i": "https://www.nme.com/wp-content/uploads/2023/12/NYT-Connections-answers-and-hints.jpg",
-      "p": "2026-12-31T00:00:27.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
-      "n": "NME",
       "c": "Música"
     },
     {
@@ -2586,7 +2658,7 @@
     {
       "t": "Ethan Slater ainda amaria Ariana Grande após fim em março, diz fonte",
       "l": "https://popnow.com.br/ethan-slater-ainda-amaria-ariana-grande-fim-marco-fonte/",
-      "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/08/los-angeles-nights-one-and-two-%E2%99%A1-%EF%BD%A1%CB%9A-thank-you-for-the-most-loving-extraordinary-time-%E2%80%A6-i-am-mo-e1786560636516.jpg?fit=300%2C225&ssl=1",
+      "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/stove-large.png?fit=300%2C300&ssl=1",
       "p": "2026-12-30T22:21:08.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=popnow.com.br",
       "n": "PopNow",
@@ -2633,15 +2705,6 @@
       "l": "https://www.papelpop.com/2026/12/as-melhores-musicas-de-2026-segundo-o-papelpop/",
       "i": "https://assets.papelpop.com/wp-content/uploads/2026/12/Copi-de-PAPELPOP-FEED-1920-x-1080-px-1-2-400x261.png",
       "p": "2026-12-30T20:13:29.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.papelpop.com",
-      "n": "Papelpop",
-      "c": "Música"
-    },
-    {
-      "t": "Connor Storrie será o grande vilão de “Motoqueiro Fantasma”, diz site",
-      "l": "https://www.papelpop.com/2026/12/connor-storrie-sera-o-grande-vilao-de-motoqueiro-fantasma-diz-site/",
-      "i": "https://assets.papelpop.com/wp-content/uploads/2026/12/shawn-lula-1-3-400x261.png",
-      "p": "2026-12-30T19:49:38.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.papelpop.com",
       "n": "Papelpop",
       "c": "Música"
@@ -2737,15 +2800,6 @@
       "c": "Música"
     },
     {
-      "t": "Igual final de novela: Taylor Swift, Dua Lipa, Juliette e mais famosos que se casaram em 2026",
-      "l": "https://www.papelpop.com/2026/12/igual-final-de-novela-taylor-swift-dua-lipa-juliette-e-mais-famosos-que-se-casaram-em-2026/",
-      "i": "https://assets.papelpop.com/wp-content/uploads/2026/12/Copi-de-PAPELPOP-FEED-1920-x-1080-px-5-400x261.png",
-      "p": "2026-12-30T15:58:26.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.papelpop.com",
-      "n": "Papelpop",
-      "c": "Música"
-    },
-    {
       "t": "10 cenas de filmes que combinam música e cinema perfeitamente",
       "l": "https://www.tenhomaisdiscosqueamigos.com/2026/12/30/cenas-filmes-combinam-musica-cinema-perfeitamente/",
       "i": "https://www.youtube.com/embed/kgcD0XErPZo",
@@ -2789,24 +2843,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=sapo.pt",
       "n": "Cinema e Séries",
       "c": "Cultura"
-    },
-    {
-      "t": "Camarote Paulista prepara Réveillon 2027 all inclusive no Mirante Paulista",
-      "l": "https://popnow.com.br/camarote-paulista-reveillon-2027-mirante-paulista/",
-      "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/Sonic_the_Hedgehog_2_film_poster-1.jpg?fit=220%2C325&ssl=1",
-      "p": "2026-12-30T13:45:13.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=popnow.com.br",
-      "n": "PopNow",
-      "c": "Música"
-    },
-    {
-      "t": "Magic Meryl: mostra gratuita no Rio terá maratona de O Diabo Veste Prada no CCBB",
-      "l": "https://popnow.com.br/magic-meryl-mostra-gratuita-ccbb-rio-o-diabo-veste-prada/",
-      "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/Sonic_the_Hedgehog_2_film_poster-1.jpg?fit=220%2C325&ssl=1",
-      "p": "2026-12-30T13:12:08.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=popnow.com.br",
-      "n": "PopNow",
-      "c": "Música"
     },
     {
       "t": "In Memoriam: 2.026 mortes",
@@ -2935,15 +2971,6 @@
       "c": "Cultura"
     },
     {
-      "t": "Inferno e dérbi de Palhinha: as notas do Benfica",
-      "l": "https://www.abola.pt/noticias/inferno-e-derbi-de-palhinha-as-notas-do-benfica-2026123000455156806",
-      "i": "",
-      "p": "2026-12-30T08:30:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
-      "n": "A Bola",
-      "c": "Desporto"
-    },
-    {
       "t": "Ano do Galo",
       "l": "https://pitchfork.com/reviews/albums/fucked-up-year-of-the-rooster/",
       "i": "https://media.pitchfork.com/photos/6b255f040b097c804baab006/master/pass/Fucked%20up-year%20of%20the%20rooster.jpg",
@@ -2960,15 +2987,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=soulbounce.com",
       "n": "SoulBounce",
       "c": "Música"
-    },
-    {
-      "t": "Â«Não vale a pena estarmos a fazer futurologiaÂ»",
-      "l": "https://www.abola.pt/video/nao-vale-a-pena-estarmos-a-fazer-futurologia-2026122923505095866",
-      "i": "",
-      "p": "2026-12-29T23:58:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
-      "n": "A Bola",
-      "c": "Desporto"
     },
     {
       "t": "Como escolher um piano digital para aprender em casa",
@@ -3781,15 +3799,6 @@
       "c": "Música"
     },
     {
-      "t": "Usher está de bom humor em ‘On Me’",
-      "l": "https://soulbounce.com/2026/12/usher-on-me/",
-      "i": "https://soulbounce.com/wp-content/uploads/2026/12/usher-on-me-youtube-still-1200-800x450.jpg",
-      "p": "2026-12-19T01:00:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=soulbounce.com",
-      "n": "SoulBounce",
-      "c": "Música"
-    },
-    {
       "t": "Anitta aposta em novo lançamento internacional com “El Gato”, música de filme produzido por Alfonso Cuarón",
       "l": "https://inmagazine.ig.com.br/musica/anitta-aposta-novo-lancamento",
       "i": "",
@@ -3970,15 +3979,6 @@
       "c": "Música"
     },
     {
-      "t": "Jawan quer ‘girar’ o bloco com uma nova música",
-      "l": "https://ratedrnb.com/2026/12/jawan-spin/",
-      "i": "",
-      "p": "2026-12-12T01:37:49.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=ratedrnb.com",
-      "n": "Rated R&B",
-      "c": "Música"
-    },
-    {
       "t": "Milhares de velas, um antigo convento do Bairro Alto e clássicos de «A Viagem de Chihiro» e «Totoro»: o Candlelight chega à Academia das Ciências de Lisboa a 4 de dezembro desde 24 €",
       "l": "https://lisboasecreta.co/academia-das-ciencias-lisboa-concerto-joe-hisaishi/",
       "i": "https://offloadmedia.feverup.com/lisboasecreta.co/wp-content/uploads/2024/12/26160134/concertos-candlelight-1024x684.jpg",
@@ -4048,6 +4048,60 @@
       "categoria": "Atualidade",
       "artigos": [
         {
+          "t": "Marcelo lamenta morte de \"um dos maiores cientistas portugueses contemporâneos\"",
+          "l": "https://sicnoticias.pt/pais/2026-12-31-marcelo-lamenta-morte-de-um-dos-maiores-cientistas-portugueses-contemporaneos-a9390112",
+          "i": "https://images.impresa.pt/sicnot/2026-12-31-antonio-damasio-b2696763/1.91x1/mw-1200?outputFormat=jpeg",
+          "p": "2026-12-31T23:34:21.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
+          "n": "SIC Notícias",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Bastonário recorda António Damásio como \"um dos mais brilhantes médicos portugueses\"",
+          "l": "https://sicnoticias.pt/pais/2026-12-31-bastonario-recorda-antonio-damasio-como-um-dos-mais-brilhantes-medicos-portugueses-f594d02a",
+          "i": "https://images.impresa.pt/sicnot/2024-02-14-Antonio-Damasio-59e5ad93-1/1.91x1/mw-1200?outputFormat=jpeg",
+          "p": "2026-12-31T23:29:12.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
+          "n": "SIC Notícias",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Seguro lamenta \"irreparável\" perda de António Damásio, uma das \"figuras mais importantes do século\" na sua área",
+          "l": "https://sicnoticias.pt/pais/2026-12-31-seguro-lamenta-irreparavel-perda-de-antonio-damasio-uma-das-figuras-mais-importantes-do-seculo-na-sua-area-25447ea6",
+          "i": "https://images.impresa.pt/sicnot/2026-12-31-antonio-damasio-a27eee64/1.91x1/mw-1200?outputFormat=jpeg",
+          "p": "2026-12-31T23:05:59.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
+          "n": "SIC Notícias",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Luís Montenegro enaltece António Damásio, \"um dos maiores portugueses contemporâneos\"",
+          "l": "https://sicnoticias.pt/pais/2026-12-31-luis-montenegro-enaltece-antonio-damasio-um-dos-maiores-portugueses-contemporaneos-95813d68",
+          "i": "https://images.impresa.pt/sicnot/2026-12-31-antonio-damasio-d48be0e0/1.91x1/mw-1200?outputFormat=jpeg",
+          "p": "2026-12-31T22:50:26.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
+          "n": "SIC Notícias",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Dois detidos em Estrasburgo depois de gritarem \"Deus é grande\" em igrejas",
+          "l": "https://sicnoticias.pt/pais/2026-12-31-dois-detidos-em-estrasburgo-depois-de-gritarem-deus-e-grande-em-igrejas-ade6038e",
+          "i": "https://images.impresa.pt/sicnot/2026-12-31-catedral-estrasburgo-94818224/1.91x1/mw-1200?outputFormat=jpeg",
+          "p": "2026-12-31T22:41:29.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
+          "n": "SIC Notícias",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Presidente cubano acredita que é possível manter \"diálogo respeitoso\" com EUA",
+          "l": "https://sicnoticias.pt/especiais/ataque-a-cuba/2026-12-31-presidente-cubano-acredita-que-e-possivel-manter-dialogo-respeitoso-com-eua-fdb6c677",
+          "i": "https://images.impresa.pt/sicnot/2026-12-29-miguel-diaz-canel-2cf14e56/1.91x1/mw-1200?outputFormat=jpeg",
+          "p": "2026-12-31T22:28:40.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
+          "n": "SIC Notícias",
+          "c": "Atualidade"
+        },
+        {
           "t": "Pelo menos três mortos em ataques russos que violaram o cessar-fogo",
           "l": "https://sicnoticias.pt/especiais/guerra-russia-ucrania/2026-12-31-ataque-russo-faz-vitimas-mortais-e-viola-cessar-fogo-ba1d4246",
           "i": "https://images.impresa.pt/sicnot/2026-11-20-ataque-russia-ucrania-5bf506e5/1.91x1/mw-1200?outputFormat=jpeg",
@@ -4082,60 +4136,6 @@
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
           "n": "SIC Notícias",
           "c": "Atualidade"
-        },
-        {
-          "t": "O mundo a entrar em 2027: acompanhe os espetáculos de fogo de artifício",
-          "l": "https://sicnoticias.pt/agora",
-          "i": "https://images.impresa.pt/sicnot/2026-12-31-tailandia-fogo-artificio-2027-passagem-ano-185af5ba/1.91x1/mw-1200?outputFormat=jpeg",
-          "p": "2026-12-31T20:08:25.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
-          "n": "SIC Notícias",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Ator processa Rockstar por alegado uso indevido da sua imagem na criação de personagem do GTA VI",
-          "l": "https://sicnoticias.pt/tecnologia/2026-12-31-ator-processa-rockstar-por-alegado-uso-indevido-da-sua-imagem-na-criacao-de-personagem-do-gta-vi-a0606c07",
-          "i": "https://images.impresa.pt/sicnot/2026-12-31-gta-vi-37b6a4e1/1.91x1/mw-1200?outputFormat=jpeg",
-          "p": "2026-12-31T19:58:33.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
-          "n": "SIC Notícias",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Netanyahu convoca novas manifestações contra Governo de Eisenkot",
-          "l": "https://sicnoticias.pt/mundo/medio-oriente/2026-12-31-netanyahu-convoca-novas-manifestacoes-contra-governo-de-eisenkot-d03269a3",
-          "i": "https://images.impresa.pt/sicnot/2026-12-31-netanyahu--858f1d14/1.91x1/mw-1200?outputFormat=jpeg",
-          "p": "2026-12-31T19:57:55.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
-          "n": "SIC Notícias",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Rapper Future acusado de violar e agredir ex-namorada",
-          "l": "https://sicnoticias.pt/cultura/musica/2026-12-31-rapper-future-acusado-de-violar-e-agredir-ex-namorada-2dafb801",
-          "i": "https://images.impresa.pt/sicnot/2026-12-31-rapper-future-866dda05/1.91x1/mw-1200?outputFormat=jpeg",
-          "p": "2026-12-31T19:55:35.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
-          "n": "SIC Notícias",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Papa lamenta que mundo se deixe atrair pelo que é \"poderoso e rico\" e apela ao olhar para quem sofre",
-          "l": "https://sicnoticias.pt/pais/2026-12-31-papa-lamenta-que-mundo-se-deixe-atrair-pelo-que-e-poderoso-e-rico-e-apela-ao-olhar-para-quem-sofre-980f2436",
-          "i": "https://images.impresa.pt/sicnot/2026-12-22-papa-leao-xiv-65176580/1.91x1/mw-1200?outputFormat=jpeg",
-          "p": "2026-12-31T19:54:32.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
-          "n": "SIC Notícias",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Viajar no tempo a bordo de um avião? Estes voos vão aterrar em 2026 depois de descolarem em 2027",
-          "l": "https://sicnoticias.pt/mundo/2026-12-31-viajar-no-tempo-a-bordo-de-um-aviao--estes-voos-vao-aterrar-em-2026-depois-de-descolarem-em-2027-d1578d93",
-          "i": "https://images.impresa.pt/sicnot/2021-03-06-aviao-geral.jpg-6243f918-1/1.91x1/mw-1200?outputFormat=jpeg",
-          "p": "2026-12-31T19:41:15.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
-          "n": "SIC Notícias",
-          "c": "Atualidade"
         }
       ]
     },
@@ -4144,91 +4144,91 @@
       "categoria": "Atualidade",
       "artigos": [
         {
-          "t": "Morreu António Damásio, neurocientista que estudou emoções",
-          "l": "https://observador.pt/2026/12/31/morreu-antonio-damasio-o-neurocientista-que-revolucionou-o-estudo-das-emocoes/",
-          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:3000:1687:nowe:0:156/q:70/plain/https://s3.observador.pt/wp-content/uploads/2025/11/29001956/237a8928.jpg",
-          "p": "2026-12-31T21:31:44.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-          "n": "Observador",
-          "c": "Atualidade"
-        },
-        {
-          "t": "As notícias das 21h",
-          "l": "https://observador.pt/programas/noticiario/as-noticias-das-21h-1862/",
+          "t": "As notícias das 2h",
+          "l": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2515/",
           "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-          "p": "2026-12-31T21:15:40.000Z",
+          "p": "2027-01-01T02:11:39.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
           "n": "Observador",
           "c": "Atualidade"
         },
         {
-          "t": "As notícias das 20h",
-          "l": "https://observador.pt/programas/noticiario/as-noticias-das-20h-2124/",
+          "t": "1h. PR diz que morte de António Damásio é perda irreparável",
+          "l": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2491/",
           "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-          "p": "2026-12-31T20:15:44.000Z",
+          "p": "2027-01-01T01:12:45.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
           "n": "Observador",
           "c": "Atualidade"
         },
         {
-          "t": "Bar gay de Nova Iorque pede desculpa por exibir Harry Potter",
-          "l": "https://observador.pt/2026/12/31/bar-gay-de-nova-iorque-pede-desculpa-por-exibir-harry-potter-funcionarios-foram-ameacados-de-morte/",
-          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2303:nowe:0:214/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/31185741/gettyimages-1252179204-scaled.jpg",
-          "p": "2026-12-31T19:32:29.000Z",
+          "t": "Cuba e os saudosistas de Che Guevara",
+          "l": "https://observador.pt/opiniao/cuba-e-os-saudosistas-de-che-guevara/",
+          "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A1254%3A1254%3Anowe%3A0%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F12%2F31143336%2Feugravata.png",
+          "p": "2027-01-01T00:24:49.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
           "n": "Observador",
           "c": "Atualidade"
         },
         {
-          "t": "Papa lamenta que mundo se deixe atrair pelo que é rico",
-          "l": "https://observador.pt/2026/12/31/papa-lamenta-que-mundo-se-deixe-atrair-pelo-que-e-rico-e-apela-para-olhar-para-quem-sofre/",
-          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:104/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/31191327/48365172.jpg",
-          "p": "2026-12-31T19:21:21.000Z",
+          "t": "Enquanto o pau vai e vem",
+          "l": "https://observador.pt/opiniao/enquanto-o-pau-vai-e-vem/",
+          "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A1067%3A1067%3Anowe%3A0%3A173%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F02%2F09152750%2Fjoao-basto.jpeg",
+          "p": "2027-01-01T00:22:07.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
           "n": "Observador",
           "c": "Atualidade"
         },
         {
-          "t": "Rodolfo Tristão: “Branco para o peixe e tinto para a carn...",
-          "l": "https://observador.pt/programas/convidado-extra/rodolfo-tristao-branco-para-o-peixe-e-tinto-para-a-carne-e-muito-redutor/",
-          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2021/04/13105535/770-podcast-convidado-extra.jpg",
-          "p": "2026-12-31T19:14:53.000Z",
+          "t": "De que servem respostas que ninguém compreende?",
+          "l": "https://observador.pt/opiniao/de-que-servem-respostas-que-ninguem-compreende/",
+          "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A600%3A600%3Anowe%3A0%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2022%2F10%2F27190624%2Fmafalda-pratas-fernandes-467x467-acf-cropped.jpeg",
+          "p": "2027-01-01T00:21:47.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
           "n": "Observador",
           "c": "Atualidade"
         },
         {
-          "t": "Higiene urbana. Sindicatos fazem balanço positivo da greve",
-          "l": "https://observador.pt/2026/12/31/sindicatos-fazem-balanco-positivo-da-greve-da-higiene-urbana-em-lisboa/",
-          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:105/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/30090633/48355859.jpg",
-          "p": "2026-12-31T19:13:33.000Z",
+          "t": "A mitologia do safe space (III)",
+          "l": "https://observador.pt/opiniao/a-mitologia-do-safe-space-o-espirito-da-epoca-e-a-nova-ordem-moral-iii/",
+          "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A635%3A635%3Anowe%3A212%3A65%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2025%2F02%2F06000207%2F2696bedd-5924-43c3-9525-6b39c4c58d0a.jpeg",
+          "p": "2027-01-01T00:20:24.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
           "n": "Observador",
           "c": "Atualidade"
         },
         {
-          "t": "As notícias das 19h",
-          "l": "https://observador.pt/programas/noticiario/as-noticias-das-19h-2264/",
-          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-          "p": "2026-12-31T19:11:20.000Z",
+          "t": "Ana Bárbara e Clara entram num bar… do Grupo Impresa",
+          "l": "https://observador.pt/opiniao/ana-barbara-e-clara-entram-num-bar-do-grupo-impresa/",
+          "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A525%3A525%3Anowe%3A30%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2020%2F11%2F26104954%2Fabeltavares.jpg",
+          "p": "2027-01-01T00:15:05.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
           "n": "Observador",
           "c": "Atualidade"
         },
         {
-          "t": "Demis Hassabis, o Nobel que move peças no xadrez da IA",
-          "l": "https://observador.pt/especiais/demis-hassabis-o-estratega-do-xadrez-vencedor-de-um-nobel-que-ensina-a-ia-da-google-a-pensar/",
-          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1540:866:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/21120027/770deepmind.jpg",
-          "p": "2026-12-31T19:09:50.000Z",
+          "t": "2027: Resolução n.º 1 — Cancelem-se",
+          "l": "https://observador.pt/opiniao/2027-resolucao-n-o-1-cancelem-se-cinco-a-bem-da-pluralidade/",
+          "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A2560%3A2560%3Anowe%3A0%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F12%2F06115156%2FP0.Profile_photo_joao_1-copy-scaled.jpg",
+          "p": "2027-01-01T00:14:44.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
           "n": "Observador",
           "c": "Atualidade"
         },
         {
-          "t": "Especial. 3 indicadores económicos para 2027",
-          "l": "https://observador.pt/programas/boa-moeda-ma-moeda/especial-3-indicadores-economicos-para-2027/",
-          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2021/11/16233301/770-podcast-boa-moeda-ma-moedaainda-bem.jpg",
-          "p": "2026-12-31T19:06:21.000Z",
+          "t": "“Pacto para a Saúde” - No cancro, o que é novo?",
+          "l": "https://observador.pt/opiniao/pacto-para-a-saude-no-cancro-o-que-e-novo-e-o-que-ja-tinhamos-prometido/",
+          "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A467%3A467%3Anowe%3A0%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2017%2F10%2F20120439%2Fcolunista_flcosta_467.png",
+          "p": "2027-01-01T00:12:46.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+          "n": "Observador",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Os invisíveis que ninguém quer ver",
+          "l": "https://observador.pt/opiniao/os-invisiveis-que-ninguem-quer-ver/",
+          "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A835%3A835%3Anowe%3A0%3A35%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F12%2F31014804%2FGFB-2.jpg",
+          "p": "2027-01-01T00:11:44.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
           "n": "Observador",
           "c": "Atualidade"
@@ -4240,9 +4240,63 @@
       "categoria": "Atualidade",
       "artigos": [
         {
+          "t": "\"Perda irreparável\" de uma \"mente brilhante\": Seguro, Montenegro e Marcelo lamentam morte de António Damásio",
+          "l": "https://rr.pt/noticia/pais/2027/01/01/perda-irreparavel-de-uma-mente-brilhante-seguro-montenegro-e-marcelo-lamentam-morte-de-antonio-damasio/499548/?utm_medium=rss",
+          "i": "https://images.rr.pt/antonio-damasio-no-fronteiras-do-pensamento-porto-alegre-201388225e4f_standard.png",
+          "p": "2026-12-31T23:53:30.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+          "n": "Renascença",
+          "c": "Atualidade"
+        },
+        {
+          "t": "António Damásio, “uma das grandes referências do pensamento contemporâneo”",
+          "l": "https://rr.pt/noticia/pais/2026/12/31/antonio-damasio-uma-das-grandes-referencias-do-pensamento-contemporaneo/499547/?utm_medium=rss",
+          "i": "https://images.rr.pt/4836556844130ef3c487_standard.jpg",
+          "p": "2026-12-31T22:47:34.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+          "n": "Renascença",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Presidente da SPA: António Damásio deixa \"um trabalho notável\"",
+          "l": "https://rr.pt/noticia/pais/2026/12/31/presidente-da-spa-antonio-damasio-deixa-um-trabalho-notavel/499546/?utm_medium=rss",
+          "i": "https://images.rr.pt/doc2018032223914613066206176054d6a2_base.jpg",
+          "p": "2026-12-31T22:24:22.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+          "n": "Renascença",
+          "c": "Atualidade"
+        },
+        {
+          "t": "​Macron apela ao voto como “ato de resistência” na sua última mensagem de Ano Novo",
+          "l": "https://rr.pt/noticia/mundo/2026/12/31/macron-apela-ao-voto-como-ato-de-resistencia-na-sua-ultima-mensagem-de-ano-novo/499545/?utm_medium=rss",
+          "i": "https://images.rr.pt/482716531862c6920165_standard.jpg",
+          "p": "2026-12-31T22:21:45.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+          "n": "Renascença",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Júlio Machado Vaz: \"Não há gratidão que chegue\" para agradecer a António Damásio",
+          "l": "https://rr.pt/noticia/pais/2026/12/31/julio-machado-vaz-nao-ha-gratidao-que-chegue-para-agradecer-a-antonio-damasio/499544/?utm_medium=rss",
+          "i": "https://images.rr.pt/4836556844130ef3c487_standard.jpg",
+          "p": "2026-12-31T21:41:11.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+          "n": "Renascença",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Morte de António Damásio. Bastonário dos Médicos diz que Portugal perde \"uma das suas brilhantes mentes\"",
+          "l": "https://rr.pt/noticia/pais/2026/12/31/morte-de-antonio-damasio-bastonario-dos-medicos-diz-que-portugal-perde-uma-das-suas-brilhantes-mentes/499542/?utm_medium=rss",
+          "i": "https://images.rr.pt/doc2018032223914610066206161613860c_base.jpg",
+          "p": "2026-12-31T21:30:25.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+          "n": "Renascença",
+          "c": "Atualidade"
+        },
+        {
           "t": "Morreu o neurologista e neurocientista António Damásio aos 82 anos",
           "l": "https://rr.pt/noticia/pais/2026/12/31/morreu-o-neurologista-e-neurocientista-antonio-damasio-aos-82-anos/499540/?utm_medium=rss",
-          "i": "https://images.rr.pt/doc2018032223914613066206176054d6a2_base.jpg",
+          "i": "https://images.rr.pt/antonio-damasio-no-fronteiras-do-pensamento-porto-alegre-201388225e4f_standard.png",
           "p": "2026-12-31T19:51:07.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
           "n": "Renascença",
@@ -4271,60 +4325,6 @@
           "l": "https://rr.pt/noticia/mundo/2026/12/31/netanyahu-convoca-protesto-de-sabado-contra-governo-de-eisenkot/499535/?utm_medium=rss",
           "i": "https://images.rr.pt/4788728816325987690e_standard.jpg",
           "p": "2026-12-31T19:16:57.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-          "n": "Renascença",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Greve higiene urbana. Sindicatos fazem balanço positivo e lamentam \"serviços máximos\"",
-          "l": "https://rr.pt/noticia/pais/2026/12/31/greve-higiene-urbana-sindicatos-fazem-balanco-positivo-e-lamentam-servicos-maximos/499533/?utm_medium=rss",
-          "i": "https://images.rr.pt/4413876117380daded1b_standard.JPG",
-          "p": "2026-12-31T18:56:33.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-          "n": "Renascença",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Casos de gripe e de Covid-19 aumentaram na semana passada",
-          "l": "https://rr.pt/noticia/pais/2026/12/31/casos-de-gripe-e-de-covid-19-aumentaram-na-semana-passada/499532/?utm_medium=rss",
-          "i": "https://images.rr.pt/doc20200403285729610834032410137929_base.jpg",
-          "p": "2026-12-31T18:46:58.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-          "n": "Renascença",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Combustíveis. O que levou o Governo a aumentar o ISP?",
-          "l": "https://rr.pt/artigo/explicador-renascenca/2026/12/31/combustiveis-o-que-levou-o-governo-a-aumentar-o-isp/499531/?utm_medium=rss",
-          "i": "https://d1gifpnctlcmg5.cloudfront.net/be03b976-08ec-46ac-b8a1-8cd7b89206b0/sources/04ef3bd3-80fb-47f0-b02b-a38a17755ea0.mp3",
-          "p": "2026-12-31T18:35:52.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-          "n": "Renascença",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Chega exige ao Governo que explique decisão de aumentar ISP \"por um único dia\"",
-          "l": "https://rr.pt/noticia/politica/2026/12/31/chega-exige-ao-governo-que-explique-decisao-de-aumentar-isp-por-um-unico-dia/499530/?utm_medium=rss",
-          "i": "https://images.rr.pt/4672431511443158a215_standard.jpg",
-          "p": "2026-12-31T18:14:56.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-          "n": "Renascença",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Leão XIV: \"A Igreja deve converter o seu modo de pensar e de julgar\"",
-          "l": "https://rr.pt/noticia/religiao/2026/12/31/leao-xiv-a-igreja-deve-converter-o-seu-modo-de-pensar-e-de-julgar/499522/?utm_medium=rss",
-          "i": "https://d1gifpnctlcmg5.cloudfront.net/be03b976-08ec-46ac-b8a1-8cd7b89206b0/assets/8cd23da6-b5c6-4d07-aaab-7dc232d156e2/a31a74dc-1e9f-4596-bdd8-120d1dbf001c/hls/index.m3u8",
-          "p": "2026-12-31T17:55:49.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-          "n": "Renascença",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Iniciativa Liberal desafia Governo a devolver o aumento do ISP",
-          "l": "https://rr.pt/noticia/politica/2026/12/31/iniciativa-liberal-desafia-governo-a-devolver-o-aumento-do-isp/499525/?utm_medium=rss",
-          "i": "https://images.rr.pt/friedemann-vogel2034a1eb_standard.jpg",
-          "p": "2026-12-31T17:45:52.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
           "n": "Renascença",
           "c": "Atualidade"
@@ -5508,14 +5508,14 @@
         {
           "t": "Lana Del Rey anuncia novos álbuns Stove and You’ve Got a Friend",
           "l": "https://pitchfork.com/story/lana-del-rey-announces-new-albums-stove-and-youve-got-a-friend/",
-          "i": "https://media.pitchfork.com/photos/6b33fd12e8bb82b1fe7ed4cb/master/pass/GettyImages-2255666843.jpg",
+          "i": "https://media.pitchfork.com/photos/6b36d21b8e9ae2716b3baa28/master/pass/20250111_CG_LDR_ALBUM_COVER_03_0217_edit.jpg",
           "p": "2026-12-31T18:17:27.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=pitchfork.com",
           "n": "Pitchfork",
           "c": "Música"
         },
         {
-          "t": "Liz Harris Surprise do Grouper lança novo mecanismo de álbum",
+          "t": "Liz Harris Surprise do Grouper lança novo motor de álbum",
           "l": "https://pitchfork.com/story/groupers-liz-harris-surprise-releases-new-album-engine/",
           "i": "https://media.pitchfork.com/photos/6b368b1eefece07707008914/master/pass/Grouper,%20photo%20by%20Nina%20Corcoran.png",
           "p": "2026-12-31T17:07:08.000Z",
@@ -5680,6 +5680,33 @@
       "categoria": "Atualidade",
       "artigos": [
         {
+          "t": "2h Presidente da República lamenta perda de António Damásio",
+          "l": "https://www.rtp.pt/noticias/noticiario-antena1/2h-presidente-da-republica-lamenta-perda-de-antonio-damasio_a1_1788835",
+          "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
+          "p": "2027-01-01T02:26:03.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+          "n": "RTP",
+          "c": "Atualidade"
+        },
+        {
+          "t": "22h Morreu o neurocientista António Damásio",
+          "l": "https://www.rtp.pt/noticias/noticiario-antena1/22h-morreu-o-neurocientista-antonio-damasio_a1_1788829",
+          "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
+          "p": "2026-12-31T23:51:02.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+          "n": "RTP",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Morreu o médico e neurologista António Damásio",
+          "l": "https://www.rtp.pt/noticias/pais/morreu-o-medico-e-neurologista-antonio-damasio_n1788827",
+          "i": "https://cdn-images.rtp.pt/icm/noticias/images/fd/fd847e1468e2e669ed62f755898ddfa3.jpg?w=350&q=50&auto=format",
+          "p": "2026-12-31T22:14:40.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+          "n": "RTP",
+          "c": "Atualidade"
+        },
+        {
           "t": "21h João Sacadura Pinhão é o novo presidente da Parpública",
           "l": "https://www.rtp.pt/noticias/noticiario-antena1/21h-joao-sacadura-pinhao-e-o-novo-presidente-da-parpublica_a1_1788826",
           "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
@@ -5698,9 +5725,9 @@
           "c": "Atualidade"
         },
         {
-          "t": "Pão vão ficar mais caro a partir de 1 de janeiro",
-          "l": "https://www.rtp.pt/noticias/economia/pao-vao-ficar-mais-caro-a-partir-de-1-de-janeiro_v1788824",
-          "i": "https://cdn-images.rtp.pt/icm/images/6f/6fcd962ca9c89b40970f16551b5c1c52_N.jpg?",
+          "t": "Pão vai ficar mais caro a partir de 1 de janeiro",
+          "l": "https://www.rtp.pt/noticias/economia/pao-vai-ficar-mais-caro-a-partir-de-1-de-janeiro_v1788824",
+          "i": "https://cdn-images.rtp.pt/icm/noticias/images/b2/b2e1996221cfb9550bda72215c57f043.jpg?w=350&q=50&auto=format",
           "p": "2026-12-31T20:48:50.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
           "n": "RTP",
@@ -5718,7 +5745,7 @@
         {
           "t": "O adeus à ONU. Guterres deixa cargo de secretário-geral",
           "l": "https://www.rtp.pt/noticias/mundo/o-adeus-a-onu-guterres-deixa-cargo-de-secretario-geral_v1788822",
-          "i": "https://cdn-images.rtp.pt/icm/images/13/134488dd83aaf5677b22bddac3696fa4_N.jpg?",
+          "i": "https://cdn-images.rtp.pt/icm/noticias/images/cf/cf6bed5117abdedd3d83344ab1db6c9b.jpg?w=350&q=50&auto=format",
           "p": "2026-12-31T20:45:49.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
           "n": "RTP",
@@ -5738,33 +5765,6 @@
           "l": "https://www.rtp.pt/noticias/noticiario-antena1/20h-clientes-empresariais-do-bpi-sem-acesso-online-as-contas_a1_1788817",
           "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
           "p": "2026-12-31T20:23:02.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-          "n": "RTP",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Chega exige ao Governo que explique decisão de aumentar ISP \"por um único dia\"",
-          "l": "https://www.rtp.pt/noticias/economia/chega-exige-ao-governo-que-explique-decisao-de-aumentar-isp-por-um-unico-dia_n1788814",
-          "i": "https://cdn-images.rtp.pt/icm/noticias/images/40/40faa21b410ae5f8225939a047a690ee.jpg?w=350&q=50&auto=format",
-          "p": "2026-12-31T19:46:20.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-          "n": "RTP",
-          "c": "Atualidade"
-        },
-        {
-          "t": "CNID lamenta atitude do FC Porto para com jornalistas da CMTV/NOW",
-          "l": "https://www.rtp.pt/noticias/futebol-nacional/cnid-lamenta-atitude-do-fc-porto-para-com-jornalistas-da-cmtvnow_d1788798",
-          "i": "https://cdn-images.rtp.pt/noticias/images/rtp-deporto_default.png?w=350&q=50&auto=format",
-          "p": "2026-12-31T19:43:11.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-          "n": "RTP",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Sindicato alerta para \"grave situação\" de falta de anestesiologistas nas urgências em São José",
-          "l": "https://www.rtp.pt/noticias/pais/sindicato-alerta-para-grave-situacao-de-falta-de-anestesiologistas-nas-urgencias-em-sao-jose_n1788799",
-          "i": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format",
-          "p": "2026-12-31T19:42:27.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
           "n": "RTP",
           "c": "Atualidade"
@@ -5848,8 +5848,8 @@
           "c": "Atualidade"
         },
         {
-          "t": "Criança morre em ataque de drone russso em Kharkiv em mais uma violação da trégua acordada com a Rússia",
-          "l": "https://expresso.pt/internacional/2026-12-31-crianca-morre-em-ataque-de-drone-russso-em-kharkiv-em-mais-uma-violacao-da-tregua-acordada-com-a-russia-6a7b2831",
+          "t": "Criança morre em ataque de drone russo em Kharkiv em mais uma violação da trégua acordada com a Rússia",
+          "l": "https://expresso.pt/internacional/2026-12-31-crianca-morre-em-ataque-de-drone-russo-em-kharkiv-em-mais-uma-violacao-da-tregua-acordada-com-a-russia-6a7b2831",
           "i": "https://images.impresa.pt/expresso/2026-02-10-drone-russo-8bfe0c7e/1.91x1/mw-1200?outputFormat=jpeg",
           "p": "2026-12-31T17:35:07.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=expresso.pt",
@@ -5872,27 +5872,27 @@
       "categoria": "Atualidade",
       "artigos": [
         {
+          "t": "Presidente cubano acredita que é possível manter &#34;diálogo respeitoso&#34; com EUA",
+          "l": "https://sapo.pt/artigo/presidente-cubano-acredita-que-e-possivel-manter-dialogo-respeitoso-com-eua-6b36d7648a37cc8e25eb6b54",
+          "i": "https://thumbs.web.sapo.io/?H=630&W=1120&crop=center&delay_optim=1&epic=V2%3AAgXDyfXFixFz8pvtOkyzSwrZCTRTB7KrUTknCBtAyqfPIds1wI%2BtDgEmifjpmx4ExSSmtuzMJUPHWNc9use%2BGZjGmvNNNtjc6Yow0jShwBBg%2Fcy4uoab3Knhnek1qa3e",
+          "p": "2026-12-31T22:45:45.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=mag.sapo.pt",
+          "n": "SAPO Mag",
+          "c": "Atualidade"
+        },
+        {
+          "t": "António Damásio: morreu, aos 82 anos, o neurocientista que encontrou emoções na razão",
+          "l": "https://sapo.pt/artigo/antonio-damasio-1944-2026-morreu-aos-82-anos-o-neurocientista-que-encontrou-emocoes-na-razao-6b36bfdfa27590ca0e6ba3d4",
+          "i": "https://thumbs.web.sapo.io/?H=630&W=1120&crop=center&delay_optim=1&epic=V2%3AKpnOdAJCr8ByI4rQmCMvykbN0%2Ftqb2apS%2Fq3HySTupz0wASoETmkF16Hy9rOYbehj6XUUZZZxygAI5MD3F8bkoPdxHzGw8fXWsuKWnr%2BipuYJxi83Pz8fegOfJEyZI%2B4",
+          "p": "2026-12-31T22:42:08.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=mag.sapo.pt",
+          "n": "SAPO Mag",
+          "c": "Atualidade"
+        },
+        {
           "t": "Depressão Eric traz chuva intensa e rajadas até 70 km/h no primeiro fim de semana de 2027: as regiões mais afetadas",
           "l": "https://sapo.pt/artigo/depressao-eric-traz-chuva-intensa-e-rajadas-ate-70-km-h-no-primeiro-fim-de-semana-de-2027-as-regioes-mais-afetadas-6b36a900425707e5ab60407e",
           "i": "https://thumbs.web.sapo.io/?H=720&W=1280&crop=center&delay_optim=1&epic=V2%3AiTmobvQ56IlnHK0ptA%2FH3J6Daxl82sFX3WiqkpYQR2ayCZoCA%2FKtpw0qh47b6HJ9OfTCapYXWbrYoD0bF8Qusumj%2F3I0%2F9nWkpIDjr400IlghQZt2CHLHrbIIL%2Brdn5I",
-          "p": "2026-12-31T20:23:57.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=mag.sapo.pt",
-          "n": "SAPO Mag",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Cuba encara ano novo após ataque dos EUA enquanto nega negociar com Washington",
-          "l": "https://sapo.pt/artigo/cuba-encara-ano-novo-apos-ataque-dos-eua-enquanto-nega-negociar-com-washington-6b36aad28a37cc8e25e8a47e",
-          "i": "https://thumbs.web.sapo.io/?H=675&W=1200&crop=center&delay_optim=1&epic=V2%3AKHrnKrGrIDONU8Rgn%2FYKMisUu6U6yEA3bl0c0qTHJCNE%2Bik30vq6WwhJOR%2B5PHK1ffkTwv1FEv4LPSkT4mADdO%2FIMk6BPRx2AlWCz7AkUZ9W2D9bXkzNiuq6r1P8F7KF",
-          "p": "2026-12-31T20:23:57.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=mag.sapo.pt",
-          "n": "SAPO Mag",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Hong Kong recebe 2027 com o maior e mais longo fogo de artifício de sempre",
-          "l": "https://sapo.pt/artigo/hong-kong-recebe-2027-com-o-maior-e-mais-longo-fogo-de-artificio-de-sempre-6b36b5bca27590ca0e6afd71",
-          "i": "https://thumbs.web.sapo.io/?H=675&W=1200&crop=center&delay_optim=1&epic=V2%3AxfjVMJIFXgla7rMTb%2FnP9k9mCgTFRIc2QZc%2BTgcVANrIMs%2FfMjMPwtNK8odH8NThDGdjnQ6%2B0fjvF9aZzralqWKn90N7nR9YBGMLt4ugtO4iNiYdqW4%2BZc8BuNHsXpC4",
           "p": "2026-12-31T20:23:57.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=mag.sapo.pt",
           "n": "SAPO Mag",
@@ -5967,6 +5967,15 @@
       "nome": "Público",
       "categoria": "Atualidade",
       "artigos": [
+        {
+          "t": "Morreu António Damásio, um dos neurocientistas mais relevantes do mundo",
+          "l": "https://www.publico.pt/2026/12/31/ciencia/noticia/morreu-antonio-damasio-neurocientistas-relevantes-mundo-2199929",
+          "i": "",
+          "p": "2026-12-31T21:55:27.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+          "n": "Público",
+          "c": "Atualidade"
+        },
         {
           "t": "BPI detecta acesso não autorizado ao seu serviço de empresas",
           "l": "https://www.publico.pt/2026/12/31/economia/noticia/bpi-detecta-acesso-nao-autorizado-servico-empresas-2199928",
@@ -6047,15 +6056,6 @@
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
           "n": "Público",
           "c": "Atualidade"
-        },
-        {
-          "t": "Homem mata menina cigana de nove anos na Hungria",
-          "l": "https://www.publico.pt/2026/12/31/mundo/noticia/homem-mata-menina-cigana-nove-anos-hungria-2199925",
-          "i": "",
-          "p": "2026-12-31T16:06:11.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-          "n": "Público",
-          "c": "Atualidade"
         }
       ]
     },
@@ -6063,6 +6063,15 @@
       "nome": "ZeroZero",
       "categoria": "Desporto",
       "artigos": [
+        {
+          "t": "10 curiosidades sobre a Liga Portuguesa em 2026",
+          "l": "https://www.zerozero.pt/noticias/10-curiosidades-sobre-a-liga-portuguesa-em-2026/1298847",
+          "i": "https://www.zerozero.pt/img/noticias/847/imgS620I1298847T20261231101808.jpg",
+          "p": "2026-12-31T22:00:03.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
+          "n": "ZeroZero",
+          "c": "Desporto"
+        },
         {
           "t": "Qual é o melhor onze de sempre da Taça da Liga? A escolha é sua!",
           "l": "https://www.zerozero.pt/noticias/qual-e-o-melhor-onze-de-sempre-da-taca-da-liga-a-escolha-e-sua/1299130",
@@ -6143,15 +6152,6 @@
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
           "n": "ZeroZero",
           "c": "Desporto"
-        },
-        {
-          "t": "Real Madrid chega a acordo por JJ Gabriel",
-          "l": "https://www.zerozero.pt/noticias/real-madrid-chega-a-acordo-por-jj-gabriel/1299181",
-          "i": "https://www.zerozero.pt/img/noticias/181/imgS620I1299181T20261231172725.jpg",
-          "p": "2026-12-31T17:31:21.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
-          "n": "ZeroZero",
-          "c": "Desporto"
         }
       ]
     },
@@ -6169,37 +6169,55 @@
           "c": "Desporto"
         },
         {
-          "t": "Avançado riscado pelo SC Braga 'brinca' com ausência de momentos altos em 2026",
-          "l": "https://www.abola.pt/noticias/avancado-riscado-pelo-sc-braga-brinca-com-ausencia-de-momentos-altos-em-2026-2026123118192882480",
+          "t": "Baixa prolongada no Real Madrid preocupa Mourinho... e Amorim",
+          "l": "https://www.abola.pt/noticias/baixa-prolongada-no-real-madrid-preocupa-mourinho-e-amorim-2026123117503877066",
           "i": "",
-          "p": "2026-12-31T18:19:28.000Z",
+          "p": "2026-12-31T17:45:00.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
           "n": "A Bola",
           "c": "Desporto"
         },
         {
-          "t": "Gil Vicente sonha com o Jamor: Â«Podemos atingir esse objetivoÂ»",
-          "l": "https://www.abola.pt/noticias/gil-vicente-sonha-com-o-jamor-podemos-atingir-esse-objetivo-2026123117134748468",
+          "t": "Mercado oficial: Nápoles 'antecipa' saída de De Bruyne no Brasil",
+          "l": "https://www.abola.pt/noticias/mercado-oficial-napoles-antecipa-saida-de-de-bruyne-no-brasil-2026123116385253384",
           "i": "",
-          "p": "2026-12-31T17:23:00.000Z",
+          "p": "2026-12-31T16:58:00.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
           "n": "A Bola",
           "c": "Desporto"
         },
         {
-          "t": "Oficial: JJ Gabriel no Real Madrid, após acordo com o Manchester United",
-          "l": "https://www.abola.pt/noticias/oficial-jj-gabriel-no-real-madrid-apos-acordo-com-o-manchester-united-2026123117115349410",
+          "t": "Â«Não há melhor maneira de acabar o anoÂ»: Cristiano Ronaldo celebra Dolores Aveiro",
+          "l": "https://www.abola.pt/noticias/nao-ha-melhor-maneira-de-acabar-o-ano-cristiano-ronaldo-celebra-dolores-aveiro-2026123116343419910",
           "i": "",
-          "p": "2026-12-31T17:11:53.000Z",
+          "p": "2026-12-31T16:42:00.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
           "n": "A Bola",
           "c": "Desporto"
         },
         {
-          "t": "Â«Ganhar no mínimo a liga e a ChampionsÂ»",
-          "l": "https://www.abola.pt/noticias/ganhar-no-minimo-a-liga-e-a-champions-2026123116184469286",
+          "t": "Mainoo revela impacto de mudanças de Pochettino no United",
+          "l": "https://www.abola.pt/noticias/mainoo-revela-impacto-de-mudancas-de-pochettino-no-united-2026123115452252890",
           "i": "",
-          "p": "2026-12-31T16:23:00.000Z",
+          "p": "2026-12-31T16:11:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
+          "n": "A Bola",
+          "c": "Desporto"
+        },
+        {
+          "t": "10 estádios que ficaram ao 'abandono' (fotos)",
+          "l": "https://www.abola.pt/noticias/10-estadios-que-ficaram-ao-abandono-fotogaleria-2025071113372303766",
+          "i": "",
+          "p": "2026-12-31T16:00:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
+          "n": "A Bola",
+          "c": "Desporto"
+        },
+        {
+          "t": "Lotaria Popular: já há número a valer 100 mil euros",
+          "l": "https://www.abola.pt/noticias/lotaria-popular-ja-ha-numero-a-valer-100-mil-euros-2026123115575781610",
+          "i": "",
+          "p": "2026-12-31T15:47:00.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
           "n": "A Bola",
           "c": "Desporto"
@@ -6214,37 +6232,19 @@
           "c": "Desporto"
         },
         {
-          "t": "Pedro Miguel antecipa: Â«Sporting será para desfrutarÂ»",
-          "l": "https://www.abola.pt/noticias/pedro-miguel-antecipa-sporting-sera-para-desfrutar-2026123114385766536",
+          "t": "Premier League admite que o Manchester United foi beneficiado contra o Arsenal",
+          "l": "https://www.abola.pt/noticias/premier-league-admite-que-o-manchester-united-foi-beneficiado-contra-o-arsenal-2026123113372911150",
           "i": "",
-          "p": "2026-12-31T14:43:00.000Z",
+          "p": "2026-12-31T13:48:00.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
           "n": "A Bola",
           "c": "Desporto"
         },
         {
-          "t": "Arsenal 'agarra' prodígio de 17 anos que não se cansa de bater recordes",
-          "l": "https://www.abola.pt/noticias/arsenal-agarra-prodigio-de-17-anos-que-nao-se-cansa-de-bater-recordes-2026123114041164791",
+          "t": "Taça: Felgueiras solta o espumante, elimina E. Amadora e chega mais longe que nunca",
+          "l": "https://www.abola.pt/noticias/taca-felgueiras-solta-o-espumante-e-elimina-e-amadora-2026123113025320754",
           "i": "",
-          "p": "2026-12-31T14:11:00.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
-          "n": "A Bola",
-          "c": "Desporto"
-        },
-        {
-          "t": "Inferno e dérbi de Palhinha: as notas do Benfica",
-          "l": "https://www.abola.pt/noticias/inferno-e-derbi-de-palhinha-as-notas-do-benfica-2026123000455156806",
-          "i": "",
-          "p": "2026-12-30T08:30:00.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
-          "n": "A Bola",
-          "c": "Desporto"
-        },
-        {
-          "t": "Â«Não vale a pena estarmos a fazer futurologiaÂ»",
-          "l": "https://www.abola.pt/video/nao-vale-a-pena-estarmos-a-fazer-futurologia-2026122923505095866",
-          "i": "",
-          "p": "2026-12-29T23:58:00.000Z",
+          "p": "2026-12-31T13:02:53.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
           "n": "A Bola",
           "c": "Desporto"
@@ -6448,91 +6448,91 @@
       "categoria": "Música",
       "artigos": [
         {
+          "t": "Lainey Wilson anuncia novo álbum ‘Golden West’ e single ‘Ride All Night’ antes da apresentação na véspera de Ano Novo",
+          "l": "https://www.billboard.com/music/country/lainey-wilson-ride-all-night-golden-west-album-release-date-1236415841/",
+          "i": "https://www.billboard.com/wp-content/uploads/2026/12/How-to-Watch-Dick-Clarks-New-Years-Rockin-Eve-for-Free-Online.png?w=237&#038;h=147&#038;crop=1",
+          "p": "2027-01-01T02:11:01.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
+          "n": "Billboard",
+          "c": "Música"
+        },
+        {
+          "t": "Veja onde assistir ‘A Toast to 2026!’ Ao vivo on-line de graça",
+          "l": "https://www.billboard.com/culture/product-recommendations/a-toast-to-2026-new-years-eve-watch-nbc-live-online-free-1236411858/",
+          "i": "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&#038;h=512&#038;crop=1",
+          "p": "2027-01-01T01:30:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
+          "n": "Billboard",
+          "c": "Música"
+        },
+        {
+          "t": "Chappell Roan reflete sobre ‘Pior ano da minha vida’ e fornece atualizações promissoras sobre o novo álbum",
+          "l": "https://www.billboard.com/music/music-news/chappell-roan-new-album-update-new-years-letter-1236415810/",
+          "i": "https://www.billboard.com/wp-content/uploads/2026/10/olivia-rodrigo-chappell-roan-expectations-Phoenix-Johnson-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
+          "p": "2027-01-01T00:26:34.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
+          "n": "Billboard",
+          "c": "Música"
+        },
+        {
+          "t": "Como assistir ‘Dick Clark’s New Year’s Rockin’ Eve’ gratuitamente on-line para ver Lainey Wilson, RAYE, Ne-Yo e mais",
+          "l": "https://www.billboard.com/culture/product-recommendations/dick-clarks-new-years-rockin-eve-how-to-watch-online-free-2-1236414217/",
+          "i": "https://www.billboard.com/wp-content/uploads/2026/11/Get-DirecTV-free-trial-2.png?w=512&#038;h=512&#038;crop=1",
+          "p": "2027-01-01T00:00:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
+          "n": "Billboard",
+          "c": "Música"
+        },
+        {
+          "t": "Como assistir ‘New Year’s Eve Live: Nashville’s Big Bash’ gratuitamente on-line para ver Ella Langley, Keith Urban e mais",
+          "l": "https://www.billboard.com/culture/product-recommendations/how-to-watch-nashville-new-years-eve-2026-2027-free-online-1236414631/",
+          "i": "https://www.billboard.com/wp-content/uploads/2026/11/Get-DirecTV-free-trial-2.png?w=512&h=512&crop=1",
+          "p": "2027-01-01T00:00:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
+          "n": "Billboard",
+          "c": "Música"
+        },
+        {
+          "t": "Rosetta Stone está com 20% de desconto: aproveite a oferta e aprenda um novo idioma para cantar junto com seus sucessos favoritos em latim e K-Pop",
+          "l": "https://www.billboard.com/culture/product-recommendations/learn-new-language-international-music-shop-lessons-here-1236415731/",
+          "i": "https://www.billboard.com/wp-content/uploads/2026/12/Shop-Rosetta-Stone-Sales-on-Subscriptions-Online.png?w=512&h=512&crop=1",
+          "p": "2026-12-31T23:36:09.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
+          "n": "Billboard",
+          "c": "Música"
+        },
+        {
+          "t": "‘New Year’s Eve Live with Anderson Cooper and Andy Cohen’ 2026: veja como assistir ao vivo online gratuitamente",
+          "l": "https://www.billboard.com/culture/product-recommendations/new-years-eve-live-anderson-cooper-andy-cohen-watch-free-1236411932/",
+          "i": "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&h=512&crop=1",
+          "p": "2026-12-31T23:00:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
+          "n": "Billboard",
+          "c": "Música"
+        },
+        {
+          "t": "Shakira, Thalia, Chayanne e mais artistas latinos compartilham seus desejos para 2027",
+          "l": "https://www.billboard.com/music/latin/shakira-thalia-chayanne-latin-artists-new-years-wishes-1236415757/",
+          "i": "https://www.billboard.com/wp-content/uploads/2026/06/Danna-The-Roxy-1800.jpg?w=237&#038;h=147&#038;crop=1",
+          "p": "2026-12-31T22:55:40.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
+          "n": "Billboard",
+          "c": "Música"
+        },
+        {
+          "t": "Como assistir ‘NBC 100: The Countdown’ gratuitamente on-line para ver os melhores momentos da rede nos últimos 100 anos",
+          "l": "https://www.billboard.com/culture/product-recommendations/nbc-100-the-countdown-how-to-watch-special-free-online-1236414814/",
+          "i": "https://www.billboard.com/wp-content/uploads/2026/11/Get-DirecTV-free-trial-2.png?w=512&#038;h=512&#038;crop=1",
+          "p": "2026-12-31T22:00:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
+          "n": "Billboard",
+          "c": "Música"
+        },
+        {
           "t": "Executivos musicais e outros atores dos bastidores que perdemos em 2026",
           "l": "https://www.billboard.com/lists/music-industry-deaths-2026-executives-songwriters-lost/",
           "i": "https://www.billboard.com/wp-content/uploads/2026/08/dolly-parton-1974-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
           "p": "2026-12-31T21:22:28.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
-          "n": "Billboard",
-          "c": "Música"
-        },
-        {
-          "t": "NHL Winter Classic 2026: aqui é onde assistir Colorado Avalanche x Utah Mammoth ao vivo online grátis",
-          "l": "https://www.billboard.com/culture/product-recommendations/nhl-winter-classic-2026-colorado-utah-watch-live-online-1236412473/",
-          "i": "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&#038;h=512&#038;crop=1",
-          "p": "2026-12-31T21:00:00.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
-          "n": "Billboard",
-          "c": "Música"
-        },
-        {
-          "t": "Lana Del Rey anuncia novos álbuns ‘Stove’ e ‘You’ve Got a Friend’: veja as tracklists",
-          "l": "https://www.billboard.com/music/music-news/lana-del-rey-stove-youve-got-a-friend-albums-tracklists-1236415708/",
-          "i": "https://www.billboard.com/wp-content/uploads/2026/12/lana-del-rey-feb-2026-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
-          "p": "2026-12-31T20:54:43.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
-          "n": "Billboard",
-          "c": "Música"
-        },
-        {
-          "t": "O 5º Element Festival 2027 foi cancelado: ‘Avançar neste momento comprometeria a experiência que imaginamos’",
-          "l": "https://www.billboard.com/music/music-news/the-5th-element-festival-canceled-puerto-rico-dance-music-1236415672/",
-          "i": "https://www.billboard.com/wp-content/uploads/2026/12/Billboard_The_5th-Element.jpeg?w=237&#038;h=147&#038;crop=1",
-          "p": "2026-12-31T20:23:19.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
-          "n": "Billboard",
-          "c": "Música"
-        },
-        {
-          "t": "ADÉLA Surprise lança música que ela ‘Used to Hate’ junto com videoclipe inspirado em Beyoncé: Assistir",
-          "l": "https://www.billboard.com/music/music-news/adela-new-song-nasty-dirty-gross-beyonce-inspired-video-1236415616/",
-          "i": "https://www.billboard.com/wp-content/uploads/2026/10/06-adela-fonda-theatre-cr-christopher-polk-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
-          "p": "2026-12-31T19:34:16.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
-          "n": "Billboard",
-          "c": "Música"
-        },
-        {
-          "t": "A nova fase do boom do catálogo K-Pop: estagnação além da venda de música e do impulso de investimento fracionário",
-          "l": "https://www.billboard.com/pro/k-pop-catalog-boom-beyond-music-stalled-sale-investment/",
-          "i": "https://www.billboard.com/wp-content/uploads/2025/09/jinwoo-jo-press-credit-Eui-seok-Jeong-2025-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
-          "p": "2026-12-31T19:03:58.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
-          "n": "Billboard",
-          "c": "Música"
-        },
-        {
-          "t": "Madonna reflete sobre a era ‘Confessions II’ em uma recapitulação de fim de ano repleta de estrelas: ‘I Burned 2026 to the Ground!’",
-          "l": "https://www.billboard.com/music/pop/madonna-confessions-ii-2026-year-end-recap-post-1236415589/",
-          "i": "https://www.billboard.com/wp-content/uploads/2026/07/02-madonna-2026-Credit-Rafael-Pavarotti-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
-          "p": "2026-12-31T19:02:10.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
-          "n": "Billboard",
-          "c": "Música"
-        },
-        {
-          "t": "Zara Larsson aborda rumores de brigas de rua depois que o vídeo se torna viral",
-          "l": "https://www.billboard.com/music/music-news/zara-larsson-debunks-viral-street-fight-video-not-me-1236415481/",
-          "i": "https://www.billboard.com/wp-content/uploads/2026/11/zara-larsson-sesame-street-cr-richard-termine-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
-          "p": "2026-12-31T18:06:53.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
-          "n": "Billboard",
-          "c": "Música"
-        },
-        {
-          "t": "Calendário de eventos da indústria musical da Billboard",
-          "l": "https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/",
-          "i": "https://www.billboard.com/wp-content/uploads/2021/09/London-Skyline-2020-billboard-1548-1631033399.jpg?w=237&#038;h=147&#038;crop=1",
-          "p": "2026-12-31T17:46:00.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
-          "n": "Billboard",
-          "c": "Música"
-        },
-        {
-          "t": "7 coisas para saber sobre ‘The End of the World’, o clássico Heartbreak de 1962 que Sienna Spiro trouxe de volta ao Hot 100",
-          "l": "https://www.billboard.com/lists/the-end-of-the-world-skeeter-davis-1962-song/",
-          "i": "",
-          "p": "2026-12-31T17:38:07.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
           "n": "Billboard",
           "c": "Música"
@@ -7024,9 +7024,27 @@
       "categoria": "Música",
       "artigos": [
         {
+          "t": "Harry Potter: terceiro episódio da série da HBO será o mais curto até agora",
+          "l": "https://popnow.com.br/harry-potter-terceiro-episodio-da-serie-da-hbo-sera-o-mais-curto-ate-agora/",
+          "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/IMG_0977.webp?resize=150%2C150&ssl=1",
+          "p": "2027-01-01T01:40:55.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=popnow.com.br",
+          "n": "PopNow",
+          "c": "Música"
+        },
+        {
+          "t": "Lana Del Rey anuncia dois álbuns para o mesmo dia em 2027; veja capas e tracklists de “Stove” e “You’ve Got a Friend”",
+          "l": "https://popnow.com.br/lana-del-rey-dois-albuns-stove-youve-got-a-friend-2027/",
+          "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/stove-large.png?resize=150%2C150&ssl=1",
+          "p": "2027-01-01T01:37:41.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=popnow.com.br",
+          "n": "PopNow",
+          "c": "Música"
+        },
+        {
           "t": "Netflix hoje: ‘Rick and Morty’ e ‘Sonic 2’ entre as estreias",
           "l": "https://popnow.com.br/netflix-hoje-rick-and-morty-sonic-2-estreias/",
-          "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/Seyi_Vibez.jpg?fit=199%2C300&ssl=1",
+          "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/stove-large.png?fit=300%2C300&ssl=1",
           "p": "2026-12-31T14:51:41.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=popnow.com.br",
           "n": "PopNow",
@@ -7035,7 +7053,7 @@
         {
           "t": "Seyi Vibez é detido na Nigéria após mortes em show em Lagos",
           "l": "https://popnow.com.br/seyi-vibez-detido-nigeria-mortes-show-lagos/",
-          "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/Seyi_Vibez.jpg?fit=199%2C300&ssl=1",
+          "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/stove-large.png?fit=300%2C300&ssl=1",
           "p": "2026-12-31T14:50:14.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=popnow.com.br",
           "n": "PopNow",
@@ -7044,7 +7062,7 @@
         {
           "t": "‘Resenha das Amigas’ reúne 18 cantoras em projeto inédito",
           "l": "https://popnow.com.br/resenha-das-amigas-18-cantoras-projeto/",
-          "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/Seyi_Vibez.jpg?fit=199%2C300&ssl=1",
+          "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/stove-large.png?fit=300%2C300&ssl=1",
           "p": "2026-12-31T14:47:23.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=popnow.com.br",
           "n": "PopNow",
@@ -7053,7 +7071,7 @@
         {
           "t": "Harry Styles lança ‘Berlin, Berlin’, filme com bastidores do novo álbum",
           "l": "https://popnow.com.br/harry-styles-berlin-berlin-filme-bastidores/",
-          "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/Seyi_Vibez.jpg?fit=199%2C300&ssl=1",
+          "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/stove-large.png?fit=300%2C300&ssl=1",
           "p": "2026-12-31T14:45:26.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=popnow.com.br",
           "n": "PopNow",
@@ -7080,7 +7098,7 @@
         {
           "t": "Ethan Slater ainda amaria Ariana Grande após fim em março, diz fonte",
           "l": "https://popnow.com.br/ethan-slater-ainda-amaria-ariana-grande-fim-marco-fonte/",
-          "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/08/los-angeles-nights-one-and-two-%E2%99%A1-%EF%BD%A1%CB%9A-thank-you-for-the-most-loving-extraordinary-time-%E2%80%A6-i-am-mo-e1786560636516.jpg?fit=300%2C225&ssl=1",
+          "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/stove-large.png?fit=300%2C300&ssl=1",
           "p": "2026-12-30T22:21:08.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=popnow.com.br",
           "n": "PopNow",
@@ -7094,24 +7112,6 @@
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=popnow.com.br",
           "n": "PopNow",
           "c": "Música"
-        },
-        {
-          "t": "Camarote Paulista prepara Réveillon 2027 all inclusive no Mirante Paulista",
-          "l": "https://popnow.com.br/camarote-paulista-reveillon-2027-mirante-paulista/",
-          "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/Sonic_the_Hedgehog_2_film_poster-1.jpg?fit=220%2C325&ssl=1",
-          "p": "2026-12-30T13:45:13.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=popnow.com.br",
-          "n": "PopNow",
-          "c": "Música"
-        },
-        {
-          "t": "Magic Meryl: mostra gratuita no Rio terá maratona de O Diabo Veste Prada no CCBB",
-          "l": "https://popnow.com.br/magic-meryl-mostra-gratuita-ccbb-rio-o-diabo-veste-prada/",
-          "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/Sonic_the_Hedgehog_2_film_poster-1.jpg?fit=220%2C325&ssl=1",
-          "p": "2026-12-30T13:12:08.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=popnow.com.br",
-          "n": "PopNow",
-          "c": "Música"
         }
       ]
     },
@@ -7119,6 +7119,51 @@
       "nome": "Rolling Stone",
       "categoria": "Música",
       "artigos": [
+        {
+          "t": "Kiefer Sutherland acusado de agressão e agressão por suposto incidente no Uber",
+          "l": "https://www.rollingstone.com/tv-movies/tv-movie-news/kiefer-sutherland-charged-misdemeanor-assault-battery-uber-1235685980/",
+          "i": "",
+          "p": "2026-12-31T23:01:52.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
+          "n": "Rolling Stone",
+          "c": "Música"
+        },
+        {
+          "t": "A coleção Viral Core de Parke está finalmente de volta em 2027. Veja como comprar o Drop",
+          "l": "https://www.rollingstone.com/product-recommendations/style/parke-core-collection-drop-2027-where-when-to-buy-online-1235685382/",
+          "i": "",
+          "p": "2026-12-31T23:00:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
+          "n": "Rolling Stone",
+          "c": "Música"
+        },
+        {
+          "t": "Onde assistir ‘Dick Clark’s New Year’s Rockin Eve’ online gratuitamente",
+          "l": "https://www.rollingstone.com/tv-movies/tv-movie-news/watch-dick-clark-new-years-rockin-eve-2026-2027-free-stream-1235685275/",
+          "i": "",
+          "p": "2026-12-31T22:08:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
+          "n": "Rolling Stone",
+          "c": "Música"
+        },
+        {
+          "t": "Onde assistir o especial de ano novo da CNN com Anderson Cooper e Andy Cohen",
+          "l": "https://www.rollingstone.com/tv-movies/tv-movie-news/watch-cnn-new-years-eve-anderson-cooper-andy-cohen-2026-2027-1235684898/",
+          "i": "",
+          "p": "2026-12-31T22:00:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
+          "n": "Rolling Stone",
+          "c": "Música"
+        },
+        {
+          "t": "Como assistir online gratuitamente à transmissão da véspera de Ano Novo de 2026 da NBC",
+          "l": "https://www.rollingstone.com/tv-movies/tv-movie-news/watch-nbc-new-years-eve-special-2026-2027-online-free-stream-1235685303/",
+          "i": "",
+          "p": "2026-12-31T22:00:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
+          "n": "Rolling Stone",
+          "c": "Música"
+        },
         {
           "t": "Lana Del Rey detalha o novo single ‘You’ve Got a Friend’ e por que é seu ‘favorito pessoal’",
           "l": "https://www.rollingstone.com/music/music-news/lana-del-rey-stove-details-youve-got-a-friend-single-1235685943/",
@@ -7163,51 +7208,6 @@
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
           "n": "Rolling Stone",
           "c": "Música"
-        },
-        {
-          "t": "Trump pondera mais ataques no Irã para começar o ano novo com mais mortes",
-          "l": "https://www.rollingstone.com/politics/politics-news/trump-iran-considers-strikes-new-years-1235685891/",
-          "i": "",
-          "p": "2026-12-31T19:14:27.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
-          "n": "Rolling Stone",
-          "c": "Música"
-        },
-        {
-          "t": "O baixista do Nirvana, Krist Novoselic, chama o socialismo de “coisa hipster”",
-          "l": "https://www.rollingstone.com/music/music-news/nirvana-bassist-krist-novoselic-socialism-hipster-thing-1235685870/",
-          "i": "",
-          "p": "2026-12-31T19:11:30.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
-          "n": "Rolling Stone",
-          "c": "Música"
-        },
-        {
-          "t": "CNN Livestream: como assistir online sem cabo",
-          "l": "https://www.rollingstone.com/product-recommendations/lifestyle/how-to-watch-cnn-online-free-1234930832/",
-          "i": "",
-          "p": "2026-12-31T18:41:01.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
-          "n": "Rolling Stone",
-          "c": "Música"
-        },
-        {
-          "t": "Underscores entra na zona final no vídeo ‘Innuendo (I Get U)’",
-          "l": "https://www.rollingstone.com/music/music-news/underscores-innuendo-i-get-u-music-video-1235685489/",
-          "i": "",
-          "p": "2026-12-31T18:22:59.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
-          "n": "Rolling Stone",
-          "c": "Música"
-        },
-        {
-          "t": "GloRilla indiciada por crime de tráfico de drogas depois que policiais foram chamados para capturar ladrões focados em maconha",
-          "l": "https://www.rollingstone.com/music/music-news/glorilla-indicted-felony-drug-charge-burglary-marijuana-1235685812/",
-          "i": "",
-          "p": "2026-12-31T17:49:00.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
-          "n": "Rolling Stone",
-          "c": "Música"
         }
       ]
     },
@@ -7215,6 +7215,42 @@
       "nome": "NME",
       "categoria": "Música",
       "artigos": [
+        {
+          "t": "Resposta e dicas do Wordle de hoje para #2022 em 1º de janeiro",
+          "l": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
+          "i": "https://www.nme.com/wp-content/uploads/2023/10/Wordle-credit-Jakub-PorzyckiNurPhoto-via-Getty@2000x1270.jpg",
+          "p": "2027-01-01T00:01:34.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
+          "n": "NME",
+          "c": "Música"
+        },
+        {
+          "t": "Respostas e dicas de ‘Conexões’ para hoje, 1º de janeiro",
+          "l": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
+          "i": "https://www.nme.com/wp-content/uploads/2023/12/NYT-Connections-answers-and-hints.jpg",
+          "p": "2027-01-01T00:00:27.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
+          "n": "NME",
+          "c": "Música"
+        },
+        {
+          "t": "Resposta Globle hoje – aqui está a resposta e dicas para 1º de janeiro",
+          "l": "https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991",
+          "i": "https://www.nme.com/wp-content/uploads/2024/01/globle@2000x1270.jpg",
+          "p": "2027-01-01T00:00:17.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
+          "n": "NME",
+          "c": "Música"
+        },
+        {
+          "t": "Resposta estruturada hoje – aqui está a solução para 1º de janeiro",
+          "l": "https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186",
+          "i": "https://www.nme.com/wp-content/uploads/2022/03/Framed-header-1.jpg",
+          "p": "2027-01-01T00:00:09.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
+          "n": "NME",
+          "c": "Música"
+        },
         {
           "t": "Krist Novoselic, do Nirvana, fala contra o socialismo: “Eles simplesmente não se lembram da União Soviética”",
           "l": "https://www.nme.com/news/music/nirvana-krist-novoselic-speaks-out-against-socialism-they-dont-remember-soviet-3980104",
@@ -7265,42 +7301,6 @@
           "l": "https://www.nme.com/news/music/goldie-wallace-gromit-nick-park-recognised-new-year-honours-2027-3980084",
           "i": "https://www.nme.com/wp-content/uploads/2026/12/Matt_Crossick_Ian_West.jpg",
           "p": "2026-12-31T10:47:34.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
-          "n": "NME",
-          "c": "Música"
-        },
-        {
-          "t": "Veja Tinashe documentar a produção de ‘Popstar’ em novo curta-metragem",
-          "l": "https://www.nme.com/news/music/watch-tinashe-document-the-making-of-popstar-in-new-short-film-3980080",
-          "i": "https://www.nme.com/wp-content/uploads/2026/12/tinashe_photo_2026.jpg",
-          "p": "2026-12-31T10:13:30.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
-          "n": "NME",
-          "c": "Música"
-        },
-        {
-          "t": "Robbie Williams defende Justin Timberlake após a reação do documentário: “Perdemos a cabeça?”",
-          "l": "https://www.nme.com/news/music/robbie-williams-defends-justin-timberlake-documentary-backlash-lost-our-minds-3980076",
-          "i": "https://www.nme.com/wp-content/uploads/2026/12/Emilee_Chinn_Matt_Winkelmeyer.jpg",
-          "p": "2026-12-31T09:39:36.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
-          "n": "NME",
-          "c": "Música"
-        },
-        {
-          "t": "Resposta e dicas do Wordle de hoje para #2021 em 31 de dezembro",
-          "l": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
-          "i": "https://www.nme.com/wp-content/uploads/2023/10/Wordle-credit-Jakub-PorzyckiNurPhoto-via-Getty@2000x1270.jpg",
-          "p": "2026-12-31T00:01:34.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
-          "n": "NME",
-          "c": "Música"
-        },
-        {
-          "t": "Respostas e dicas de ‘Conexões’ para hoje, 31 de dezembro",
-          "l": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
-          "i": "https://www.nme.com/wp-content/uploads/2023/12/NYT-Connections-answers-and-hints.jpg",
-          "p": "2026-12-31T00:00:27.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
           "n": "NME",
           "c": "Música"
@@ -7408,6 +7408,15 @@
       "categoria": "Música",
       "artigos": [
         {
+          "t": "25 melhores álbuns de R&B de 2026",
+          "l": "https://ratedrnb.com/2026/12/25-best-rb-albums-2026/",
+          "i": "",
+          "p": "2027-01-01T01:46:39.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=ratedrnb.com",
+          "n": "Rated R&B",
+          "c": "Música"
+        },
+        {
           "t": "Stephanie Mills e Jeffrey Osborne anunciam datas da turnê de 2027",
           "l": "https://ratedrnb.com/2026/12/stephanie-mills-jeffrey-osborne-rhythm-love-laughter-tour-2027/",
           "i": "",
@@ -7451,15 +7460,6 @@
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=ratedrnb.com",
           "n": "Rated R&B",
           "c": "Música"
-        },
-        {
-          "t": "Jawan quer ‘girar’ o bloco com uma nova música",
-          "l": "https://ratedrnb.com/2026/12/jawan-spin/",
-          "i": "",
-          "p": "2026-12-12T01:37:49.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=ratedrnb.com",
-          "n": "Rated R&B",
-          "c": "Música"
         }
       ]
     },
@@ -7467,6 +7467,15 @@
       "nome": "SoulBounce",
       "categoria": "Música",
       "artigos": [
+        {
+          "t": "SZA fica ‘baixa’ e se incomoda com ‘Scorsese Baby Daddy’ enquanto se despede de sua era ‘SOS’",
+          "l": "https://soulbounce.com/2026/12/sza-low-and-scorsese-baby-daddy-videos/",
+          "i": "https://soulbounce.com/wp-content/uploads/2026/12/SZA-Low-Still-Hero-800x450.jpg",
+          "p": "2026-12-31T22:00:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=soulbounce.com",
+          "n": "SoulBounce",
+          "c": "Música"
+        },
         {
           "t": "Frank Ocean sai da reclusão para lançar uma nova música sem título",
           "l": "https://soulbounce.com/2026/12/frank-ocean-untitled-new-song/",
@@ -7544,15 +7553,6 @@
           "l": "https://soulbounce.com/2026/12/frankie-valli-1934-2026/",
           "i": "https://soulbounce.com/wp-content/uploads/2026/12/frankie-valli-blue-suit-holding-mic-1200-800x450.jpg",
           "p": "2026-12-21T15:00:00.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=soulbounce.com",
-          "n": "SoulBounce",
-          "c": "Música"
-        },
-        {
-          "t": "Usher está de bom humor em ‘On Me’",
-          "l": "https://soulbounce.com/2026/12/usher-on-me/",
-          "i": "https://soulbounce.com/wp-content/uploads/2026/12/usher-on-me-youtube-still-1200-800x450.jpg",
-          "p": "2026-12-19T01:00:00.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=soulbounce.com",
           "n": "SoulBounce",
           "c": "Música"
@@ -7747,6 +7747,24 @@
       "categoria": "Música",
       "artigos": [
         {
+          "t": "Filme de “Game of Thrones” sobre Aegon Targaryen começa a escalar elenco em 2027",
+          "l": "https://www.papelpop.com/2026/12/filme-de-game-of-thrones-sobre-aegon-targaryen-comeca-a-escalar-elenco-em-2027/",
+          "i": "https://assets.papelpop.com/wp-content/uploads/2024/02/got-400x261.png",
+          "p": "2026-12-31T21:54:22.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.papelpop.com",
+          "n": "Papelpop",
+          "c": "Música"
+        },
+        {
+          "t": "Lana Del Rey anuncia álbuns &#8220;Stove&#8221; e &#8220;You&#8217;ve Got a Friend&#8221;para abril de 2027",
+          "l": "https://www.papelpop.com/2026/12/lana-del-rey-anuncia-albuns-stove-e-youve-got-a-friendpara-abril-de-2027/",
+          "i": "https://assets.papelpop.com/wp-content/uploads/2026/12/Ha5bFgxXadKW_-e1798753928930-400x261.jpeg",
+          "p": "2026-12-31T21:53:07.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.papelpop.com",
+          "n": "Papelpop",
+          "c": "Música"
+        },
+        {
           "t": "10 apresentações que marcaram o primeiro ano do Tiny Desk no Brasil",
           "l": "https://www.papelpop.com/2026/12/10-apresentacoes-que-marcaram-o-primeiro-ano-do-tiny-desk-no-brasil/",
           "i": "https://assets.papelpop.com/wp-content/uploads/2026/12/shawn-lula-400x261.png",
@@ -7772,24 +7790,6 @@
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.papelpop.com",
           "n": "Papelpop",
           "c": "Música"
-        },
-        {
-          "t": "Connor Storrie será o grande vilão de “Motoqueiro Fantasma”, diz site",
-          "l": "https://www.papelpop.com/2026/12/connor-storrie-sera-o-grande-vilao-de-motoqueiro-fantasma-diz-site/",
-          "i": "https://assets.papelpop.com/wp-content/uploads/2026/12/shawn-lula-1-3-400x261.png",
-          "p": "2026-12-30T19:49:38.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.papelpop.com",
-          "n": "Papelpop",
-          "c": "Música"
-        },
-        {
-          "t": "Igual final de novela: Taylor Swift, Dua Lipa, Juliette e mais famosos que se casaram em 2026",
-          "l": "https://www.papelpop.com/2026/12/igual-final-de-novela-taylor-swift-dua-lipa-juliette-e-mais-famosos-que-se-casaram-em-2026/",
-          "i": "https://assets.papelpop.com/wp-content/uploads/2026/12/Copi-de-PAPELPOP-FEED-1920-x-1080-px-5-400x261.png",
-          "p": "2026-12-30T15:58:26.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.papelpop.com",
-          "n": "Papelpop",
-          "c": "Música"
         }
       ]
     },
@@ -7797,6 +7797,24 @@
       "nome": "NiT",
       "categoria": "Cultura",
       "artigos": [
+        {
+          "t": "O regresso de “Baywatch” e as outras estreias desta semana no streaming",
+          "l": "https://www.nit.pt/cultura/televisao/o-regresso-de-baywatch-e-as-outras-estreias-desta-semana-no-streaming",
+          "i": "",
+          "p": "2027-01-01T01:45:49.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
+          "n": "NiT",
+          "c": "Cultura"
+        },
+        {
+          "t": "Loucura coletiva: este vestido de malha da Mango custa menos de 5€",
+          "l": "https://www.nit.pt/compras/lojas-e-marcas/loucura-coletiva-este-vestido-de-malha-da-mango-custa-menos-de-5e",
+          "i": "https://www.nit.pt/wp-content/uploads/2026/12/e282a36eac76637f458412dea532d672.jpg",
+          "p": "2027-01-01T01:45:43.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
+          "n": "NiT",
+          "c": "Cultura"
+        },
         {
           "t": "Pouco stress e marijuana. Os segredos de Willie Nelson para chegar aos 93 anos",
           "l": "https://www.nit.pt/fit/saude/pouco-stress-e-marijuana-os-segredos-de-willie-nelson-para-chegar-aos-93-anos",
@@ -7865,24 +7883,6 @@
           "l": "https://www.nit.pt/compras/lojas-e-marcas/era-enfermeira-mas-os-filhos-inspiraram-na-a-ter-uma-marca-de-acessorios-para-bebes",
           "i": "https://www.nit.pt/wp-content/uploads/2026/12/ecdfa58d854e1bbb8c15124275084ec6.jpeg",
           "p": "2026-12-31T15:47:10.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
-          "n": "NiT",
-          "c": "Cultura"
-        },
-        {
-          "t": "Bruno Nogueira revela momentos inéditos das gravações de “Ruído”",
-          "l": "https://www.nit.pt/cultura/televisao/bruno-nogueira-revela-momentos-ineditos-das-gravacoes-de-ruido",
-          "i": "",
-          "p": "2026-12-31T15:17:24.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
-          "n": "NiT",
-          "c": "Cultura"
-        },
-        {
-          "t": "Médicos lançam novo alerta para os riscos de comer algumas partes do camarão",
-          "l": "https://www.nit.pt/fit/saude/medicos-lancam-novo-alerta-para-os-riscos-de-comer-algumas-partes-do-camarao",
-          "i": "",
-          "p": "2026-12-31T14:57:06.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
           "n": "NiT",
           "c": "Cultura"
