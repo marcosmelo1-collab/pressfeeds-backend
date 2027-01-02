@@ -1,5 +1,5 @@
 {
-  "ultimasAtualizacao": "2027-01-02T00:02:40.647Z",
+  "ultimasAtualizacao": "2027-01-02T05:45:53.335Z",
   "fontesAtivas": [
     {
       "n": "SIC Notícias",
@@ -262,12 +262,525 @@
   ],
   "todosArtigosPlanos": [
     {
-      "t": "EUA e Israel retomam ataques contra o Irão",
-      "l": "https://www.rtp.pt/noticias/mundo/eua-e-israel-retomam-ataques-contra-o-irao_e1788973",
-      "i": "https://cdn-images.rtp.pt/icm/noticias/images/13/13e6c72eb2d49dcee471446c613be066.jpg?w=350&q=50&auto=format",
-      "p": "2027-01-01T23:57:04.000Z",
+      "t": "&lt;![CDATA[ Bah e Aursnes integrados no treino de Ano Novo ]]&gt;",
+      "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/bah-e-aursnes-integrados-no-treino-de-ano-novo",
+      "i": "https://cdn.record.pt/images/2027-01/img_220x220uu2027-01-01-21-09-04-2485338.jpg",
+      "p": "2027-01-02T05:38:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+      "n": "Record",
+      "c": "Desporto"
+    },
+    {
+      "t": "O vestido camiseiro para usar na próxima Feira da Golegã está em saldos na Natura",
+      "l": "https://www.nit.pt/compras/lojas-e-marcas/o-vestido-camiseiro-para-usar-na-proxima-feira-da-golega-esta-em-saldos-na-natura",
+      "i": "https://www.nit.pt/wp-content/uploads/2026/12/a83b78bfde97724554169214a226cb01.jpg",
+      "p": "2027-01-02T05:09:24.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
+      "n": "NiT",
+      "c": "Cultura"
+    },
+    {
+      "t": "A Polícia que o Estado desperdiça: Reserva Funcional Policial",
+      "l": "https://www.publico.pt/2027/01/02/opiniao/opiniao/policia-estado-desperdica-reserva-funcional-policial-2199768",
+      "i": "",
+      "p": "2027-01-02T05:05:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+      "n": "Público",
+      "c": "Atualidade"
+    },
+    {
+      "t": "&lt;![CDATA[ Susana Godinho Santos bateu recorde nacional na Maratona: «Los Angeles'1984 é inspiração e motivação» ]]&gt;",
+      "l": "https://www.record.pt/modalidades/atletismo/detalhe/susana-godinho-santos-bateu-recorde-nacional-na-maratona-los-angeles-1984-e-inspiracao-e-motivacao",
+      "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-16-18-11-58-2482206.jpg",
+      "p": "2027-01-02T05:00:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+      "n": "Record",
+      "c": "Desporto"
+    },
+    {
+      "t": "Cartas ao director",
+      "l": "https://www.publico.pt/2027/01/02/opiniao/opiniao/cartas-director-2199943",
+      "i": "",
+      "p": "2027-01-02T04:48:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+      "n": "Público",
+      "c": "Atualidade"
+    },
+    {
+      "t": "&lt;![CDATA[ Maxi Araújo pronto para jogar: uruguaio pode dizer adeus a Alvalade na receção ao Santa Clara ]]&gt;",
+      "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/maxi-araujo-pronto-para-jogar-uruguaio-pode-dizer-adeus-a-alvalade-na-rececao-ao-santa-clara",
+      "i": "https://cdn.record.pt/images/2027-01/img_220x220uu2027-01-01-19-02-30-2485306.jpg",
+      "p": "2027-01-02T04:43:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+      "n": "Record",
+      "c": "Desporto"
+    },
+    {
+      "t": "Mais intensa e ainda sem fim. Trump retoma guerra do Irão",
+      "l": "https://observador.pt/especiais/mais-intensa-e-sem-fim-a-vista-trump-e-eisenkot-retomam-guerra-do-irao-e-tentaram-matar-lider-supremo/",
+      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2300:nowe:0:333/q:70/plain/https://s3.observador.pt/wp-content/uploads/2027/01/02034952/gettyimages-2311928636-scaled.jpg",
+      "p": "2027-01-02T04:33:35.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "4h Irão considera que EUA são a principal ameaça à paz mundial",
+      "l": "https://www.rtp.pt/noticias/noticiario-antena1/4h-irao-considera-que-eua-sao-a-principal-ameaca-a-paz-mundial_a1_1789020",
+      "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
+      "p": "2027-01-02T04:27:02.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
       "n": "RTP",
+      "c": "Atualidade"
+    },
+    {
+      "t": "&lt;![CDATA[ Óscar Aranda pronto a ferir o Sporting ]]&gt;",
+      "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/famalicao/detalhe/oscar-aranda-pronto-a-ferir-o-sporting",
+      "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-21-23-45-00-2483410.jpg",
+      "p": "2027-01-02T04:11:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+      "n": "Record",
+      "c": "Desporto"
+    },
+    {
+      "t": "O que vai dar hoje na TV? Está aqui a lista do que pode ver",
+      "l": "https://www.zerozero.pt/noticias/o-que-vai-dar-hoje-na-tv-esta-aqui-a-lista-do-que-pode-ver/517405",
+      "i": "https://www.zerozero.pt/img/noticias/405/imgS620I517405T20230914080002.png",
+      "p": "2027-01-02T04:05:02.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
+      "n": "ZeroZero",
+      "c": "Desporto"
+    },
+    {
+      "t": "Emirates suspende check-in no Dubai e pede a passageiros que não vão para o aeroporto",
+      "l": "https://expresso.pt/medio-oriente/conflito/2027-01-02-emirates-suspende-check-in-no-dubai-e-pede-a-passageiros-que-nao-vao-para-o-aeroporto-01425918",
+      "i": "https://images.impresa.pt/expresso/2026-02-27-fox_aeroporto_000154.jpg-22adecc0/1.91x1/mw-1200?outputFormat=jpeg",
+      "p": "2027-01-02T03:44:29.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=expresso.pt",
+      "n": "Expresso",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Poupe 820€: ASICS tem uma versão low cost das sapatilhas de luxo da Balenciaga",
+      "l": "https://www.nit.pt/fit/ginasios-e-outdoor/poupe-820e-asics-tem-uma-versao-low-cost-das-sapatilhas-de-luxo-da-balenciaga",
+      "i": "https://www.nit.pt/wp-content/uploads/2026/12/28919d62f6ee1b6f12474c5adf25ad5d-scaled.jpg",
+      "p": "2027-01-02T03:34:10.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
+      "n": "NiT",
+      "c": "Cultura"
+    },
+    {
+      "t": "&lt;![CDATA[ Leandro Antonetti na agenda do Benfica: águias fizeram contactos pelo jogador do E. Amadora ]]&gt;",
+      "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/leandro-antonetti-na-agenda-aguias-perguntaram-por-jogador-do-est-amadora",
+      "i": "https://cdn.record.pt/images/2027-01/img_220x220uu2027-01-01-17-40-02-2485256.jpg",
+      "p": "2027-01-02T03:30:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+      "n": "Record",
+      "c": "Desporto"
+    },
+    {
+      "t": "Trump vê \"50-50, talvez 70-30\" de hipóteses de o líder supremo do Irão ter morrido",
+      "l": "https://expresso.pt/medio-oriente/conflito/2027-01-02-trump-ve-50-50-talvez-70-30-de-hipoteses-de-o-lider-supremo-do-irao-ter-morrido-f97494c5",
+      "i": "https://images.impresa.pt/expresso/2026-12-07-gettyimages-2238077308.jpg-2d0adf61/1.91x1/mw-1200?outputFormat=jpeg",
+      "p": "2027-01-02T03:25:17.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=expresso.pt",
+      "n": "Expresso",
+      "c": "Atualidade"
+    },
+    {
+      "t": "3h Médio Oriente: Foi morto um antigo negociador nuclear do Irão",
+      "l": "https://www.rtp.pt/noticias/noticiario-antena1/3h-medio-oriente-foi-morto-um-antigo-negociador-nuclear-do-irao_a1_1789015",
+      "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
+      "p": "2027-01-02T03:25:03.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+      "n": "RTP",
+      "c": "Atualidade"
+    },
+    {
+      "t": "&lt;![CDATA[ Revolução no ataque: Paulo Fonseca altera todo o quarteto para defrontar Santa Clara ]]&gt;",
+      "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/revolucao-no-ataque-paulo-fonseca-altera-todo-o-quarteto-para-defrontar-santa-clara",
+      "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-27-18-19-51-2484241.jpg",
+      "p": "2027-01-02T03:00:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+      "n": "Record",
+      "c": "Desporto"
+    },
+    {
+      "t": "EUA lançaram a \"mãe de todas as bombas\" numa ilha do Irão. Que arma é esta?",
+      "l": "https://expresso.pt/medio-oriente/conflito/2027-01-02-eua-lancaram-a-mae-de-todas-as-bombas-numa-ilha-do-irao.-que-arma-e-esta--7b4f8e08",
+      "i": "https://images.impresa.pt/expresso/2027-01-02-mae-todas-bombas-irao-7ed4c597/1.91x1/mw-1200?outputFormat=jpeg",
+      "p": "2027-01-02T02:50:46.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=expresso.pt",
+      "n": "Expresso",
+      "c": "Atualidade"
+    },
+    {
+      "t": "2h Estados Unidos e Israel voltam a atacar e o Irão retalia",
+      "l": "https://www.rtp.pt/noticias/noticiario-antena1/2h-estados-unidos-e-israel-voltam-a-atacar-e-o-irao-retalia_a1_1789012",
+      "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
+      "p": "2027-01-02T02:37:02.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+      "n": "RTP",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Saeed Jalili, conselheiro de Khamenei e ex-negociador nuclear, morto em ataque ao Irão",
+      "l": "https://expresso.pt/medio-oriente/conflito/2027-01-02-saeed-jalili-conselheiro-de-khamenei-e-ex-negociador-nuclear-morto-em-ataque-ao-irao-9636c3a8",
+      "i": "https://images.impresa.pt/expresso/2027-01-02-irao-saeed-jalili-morto-57d2d066/1.91x1/mw-1200?outputFormat=jpeg",
+      "p": "2027-01-02T02:27:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=expresso.pt",
+      "n": "Expresso",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Ninajirachi Cancels U.S. Tour Due to Visa Issues",
+      "l": "https://pitchfork.com/story/ninajirachi-cancels-us-tour-due-to-visa-issues/",
+      "i": "https://media.pitchfork.com/photos/6b385e7ed437dbe6f509ab5b/master/pass/GettyImages-2272024458.jpg",
+      "p": "2027-01-02T02:21:22.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=pitchfork.com",
+      "n": "Pitchfork",
+      "c": "Música"
+    },
+    {
+      "t": "&lt;![CDATA[ Dupla belga do Casa Pia voltou aos golos e já valeu quatro pontos ]]&gt;",
+      "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/casa-pia/detalhe/dupla-belga-do-casa-pia-voltou-aos-golos-e-ja-valeu-quatro-pontos",
+      "i": "https://cdn.record.pt/images/2027-01/img_220x220uu2027-01-01-18-08-36-2485276.jpg",
+      "p": "2027-01-02T02:13:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+      "n": "Record",
+      "c": "Desporto"
+    },
+    {
+      "t": "1h. Irão. Eisenkot quer \"nova realidade\" no Médio Oriente",
+      "l": "https://observador.pt/programas/noticiario/1h-irao-eisenkot-quer-nova-realidade-no-medio-oriente/",
+      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "p": "2027-01-02T01:54:30.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "EUA e Israel retomam ataques contra o Irão. Teerão aciona \"resposta esmagadora e decisiva\"",
+      "l": "https://www.rtp.pt/noticias/mundo/eua-e-israel-retomam-ataques-contra-o-irao-teerao-aciona-resposta-esmagadora-e-decisiva_e1788973",
+      "i": "https://cdn-images.rtp.pt/icm/noticias/images/89/89a4c664154615cc7fe4ab88841e3360.jpg?w=350&q=50&auto=format",
+      "p": "2027-01-02T01:53:32.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+      "n": "RTP",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Tão amigos que eles são. Toyota fornece híbridos à Nissan",
+      "l": "https://observador.pt/2027/01/02/tao-amigos-que-eles-sao-toyota-fornece-hibridos-a-nissan/",
+      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2048:1151:nowe:0:192/q:70/plain/https://s3.observador.pt/wp-content/uploads/2027/01/02013207/nissan-quasqai-e-power.webp",
+      "p": "2027-01-02T01:43:47.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "&lt;![CDATA[ Com os fios todos ligados ]]&gt;",
+      "l": "https://www.record.pt/opiniao/cronistas/rita-pedroso/detalhe/com-os-fios-todos-ligados",
+      "i": "",
+      "p": "2027-01-02T01:35:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+      "n": "Record",
+      "c": "Desporto"
+    },
+    {
+      "t": "Eisenkot diz que operação militar no Irão \"pode ser longa\"",
+      "l": "https://observador.pt/2027/01/02/eisenkot-diz-que-irao-estava-a-acelerar-capacidades-nucleares-e-que-operacao-militar-pode-ser-longa/",
+      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:211/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/26195455/48324917.jpg",
+      "p": "2027-01-02T01:26:13.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "01h Irão retalia, ataca Israel e alvos americanos na região",
+      "l": "https://www.rtp.pt/noticias/noticiario-antena1/01h-irao-retalia-ataca-israel-e-alvos-americanos-na-regiao_a1_1788996",
+      "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
+      "p": "2027-01-02T01:18:03.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+      "n": "RTP",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Riade e assessores tentaram demover Trump, Londres pediu alternativas. O ataque ao Irão avançou na mesma",
+      "l": "https://expresso.pt/medio-oriente/conflito/2027-01-02-riade-e-assessores-tentaram-demover-trump-londres-pediu-alternativas.-o-ataque-ao-irao-avancou-na-mesma-dcfc3de8",
+      "i": "https://images.impresa.pt/expresso/2026-12-23-pag-23.jpg-3f14064a/1.91x1/mw-1200?outputFormat=jpeg",
+      "p": "2027-01-02T01:17:04.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=expresso.pt",
+      "n": "Expresso",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Ministério dos Negócios Estrangeiros em contacto com embaixadas para \"acompanhar cidadãos portugueses\"",
+      "l": "https://sicnoticias.pt/mundo/2027-01-02-ministerio-dos-negocios-estrangeiros-em-contacto-com-embaixadas-para-acompanhar-cidadaos-portugueses-87919f27",
+      "i": "https://images.impresa.pt/sicnot/2027-01-02-intersecao-de-misseis-no-conflito-entre-o-irao-e-os-eua-israel-7311a3d6/1.91x1/mw-1200?outputFormat=jpeg",
+      "p": "2027-01-02T01:12:23.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
+      "n": "SIC Notícias",
+      "c": "Atualidade"
+    },
+    {
+      "t": "IL acusa Seguro de falar dos problemas do país, mas sem apresentar soluções",
+      "l": "https://rr.pt/noticia/politica/2027/01/02/il-acusa-seguro-de-falar-dos-problemas-do-pais-mas-sem-apresentar-solucoes/499624/?utm_medium=rss",
+      "i": "https://images.rr.pt/mariana-leitao-presidente-do-iniciativa-liberal-22-outubro-de-2026-foto-ricardo-fortunato-renascenca-116346b94_standard.jpg",
+      "p": "2027-01-02T01:10:46.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+      "n": "Renascença",
+      "c": "Atualidade"
+    },
+    {
+      "t": "CDS salienta referência de Seguro à estabilidade e critica PS e Chega por \"coligação negativa\"",
+      "l": "https://rr.pt/noticia/politica/2027/01/02/cds-salienta-referencia-de-seguro-a-estabilidade-e-critica-ps-e-chega-por-coligacao-negativa/499622/?utm_medium=rss",
+      "i": "https://images.rr.pt/vasco-becker-weinberg-jurista-e-antigo-eurodeputado-do-cds-pp-foto-ricardo-fortunato-rr-48782bd77_standard.jpg",
+      "p": "2027-01-02T01:06:40.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+      "n": "Renascença",
+      "c": "Atualidade"
+    },
+    {
+      "t": "BE lamenta silêncio de Seguro sobre Governo que \"tira o tapete\" aos portugueses",
+      "l": "https://rr.pt/noticia/politica/2027/01/02/be-lamenta-silencio-de-seguro-sobre-governo-que-tira-o-tapete-aos-portugueses/499623/?utm_medium=rss",
+      "i": "https://images.rr.pt/4636480516320948de3a_standard.JPG",
+      "p": "2027-01-02T01:01:36.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+      "n": "Renascença",
+      "c": "Atualidade"
+    },
+    {
+      "t": "&lt;![CDATA[ Margem para crescer em conjunto ]]&gt;",
+      "l": "https://www.record.pt/opiniao/detalhe/margem-para-crescer-em-conjunto",
+      "i": "",
+      "p": "2027-01-02T01:00:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+      "n": "Record",
+      "c": "Desporto"
+    },
+    {
+      "t": "&lt;![CDATA[ Elimbi ataca regresso à competição ]]&gt;",
+      "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/gil-vicente/detalhe/elimbi-ataca-regresso-a-competicao",
+      "i": "https://cdn.record.pt/images/2027-01/img_220x220uu2027-01-01-23-09-27-2485348.jpg",
+      "p": "2027-01-02T00:58:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+      "n": "Record",
+      "c": "Desporto"
+    },
+    {
+      "t": "A incrível cascata em Arouca com passadiços para visitar no início do ano",
+      "l": "https://www.nit.pt/fora-de-casa/na-cidade/a-incrivel-cascata-em-arouca-com-passadicos-para-visitar-no-inicio-do-ano",
+      "i": "",
+      "p": "2027-01-02T00:57:40.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
+      "n": "NiT",
+      "c": "Cultura"
+    },
+    {
+      "t": "Como Trump justificou o ataque ao Irão",
+      "l": "https://observador.pt/2027/01/02/trump-ataca-irao-como-raramente-se-viu-na-era-militar-moderna-tinha-o-dever-absoluto-de-agir-justifica-presidente-dos-eua/",
+      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1570:881:nowe:144:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/11/16182624/48139769.jpg",
+      "p": "2027-01-02T00:56:27.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Livre saúda Seguro por referência à Constituição perante risco de revisão à direita",
+      "l": "https://sicnoticias.pt/pais/2027-01-02-livre-sauda-seguro-por-referencia-a-constituicao-perante-risco-de-revisao-a-direita-6cbe51e7",
+      "i": "https://images.impresa.pt/sicnot/2026-10-27-isabel-mendes-lopes-1342bdb9/1.91x1/mw-1200?outputFormat=jpeg",
+      "p": "2027-01-02T00:55:42.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
+      "n": "SIC Notícias",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Ventura acusa Seguro de \"contínua incapacidade\" de apresentar soluções",
+      "l": "https://sicnoticias.pt/pais/2027-01-02-ventura-acusa-seguro-de-continua-incapacidade-de-apresentar-solucoes-e4f46030",
+      "i": "https://images.impresa.pt/sicnot/2026-12-29-andre-ventura-chega-4b1e3da0/1.91x1/mw-1200?outputFormat=jpeg",
+      "p": "2027-01-02T00:53:55.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
+      "n": "SIC Notícias",
+      "c": "Atualidade"
+    },
+    {
+      "t": "BE lamenta silêncio de Seguro sobre Governo que \"tira o tapete\" aos portugueses",
+      "l": "https://sicnoticias.pt/pais/2027-01-02-be-lamenta-silencio-de-seguro-sobre-governo-que-tira-o-tapete-aos-portugueses-97006683",
+      "i": "https://images.impresa.pt/sicnot/2026-12-28-catarina-martins-bloco-de-esquerda-ab729869/1.91x1/mw-1200?outputFormat=jpeg",
+      "p": "2027-01-02T00:51:38.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
+      "n": "SIC Notícias",
+      "c": "Atualidade"
+    },
+    {
+      "t": "EUA usam a \"Mãe de todas as bombas\" contra o Irão",
+      "l": "https://rr.pt/noticia/mundo/2027/01/02/eua-usam-a-mae-de-todas-as-bombas-contra-o-irao/499621/?utm_medium=rss",
+      "i": "https://images.rr.pt/gbu-43-b-moab7856bea0_standard.jpg",
+      "p": "2027-01-02T00:44:34.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+      "n": "Renascença",
+      "c": "Atualidade"
+    },
+    {
+      "t": "De Miguel Falabella a Ana Guiomar: 14 peças de teatro para ver em Lisboa em janeiro",
+      "l": "https://www.nit.pt/cultura/teatro-e-exposicoes/de-miguel-falabella-a-ana-guiomar-14-pecas-de-teatro-para-ver-em-lisboa-em-janeiro",
+      "i": "",
+      "p": "2027-01-02T00:38:38.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
+      "n": "NiT",
+      "c": "Cultura"
+    },
+    {
+      "t": "00h. Irão. Líder supremo terá sido um dos alvos dos ataques",
+      "l": "https://observador.pt/programas/noticiario/00h-irao-lider-supremo-tera-sido-um-dos-alvos-dos-ataques/",
+      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "p": "2027-01-02T00:30:28.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Para que serve a História?",
+      "l": "https://www.publico.pt/2027/01/02/opiniao/opiniao/serve-historia-2199527",
+      "i": "",
+      "p": "2027-01-02T00:30:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+      "n": "Público",
+      "c": "Atualidade"
+    },
+    {
+      "t": "23h. Estados Unidos e Israel atacam Irão",
+      "l": "https://observador.pt/programas/noticiario/23h-estados-unidos-e-israel-atacam-irao/",
+      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "p": "2027-01-02T00:27:58.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Primeiro-ministro britânico tentou demover Trump de uma ação militar contra Irão",
+      "l": "https://sicnoticias.pt/mundo/2027-01-02-primeiro-ministro-britanico-tentou-demover-trump-de-uma-acao-militar-contra-irao-83a676ff",
+      "i": "https://images.impresa.pt/sicnot/2026-10-12-andy-burnham-96b64124/1.91x1/mw-1200?outputFormat=jpeg",
+      "p": "2027-01-02T00:27:06.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
+      "n": "SIC Notícias",
+      "c": "Atualidade"
+    },
+    {
+      "t": "22h. Mensagem Ano Novo PR. PSD admite \"desafios importantes\"",
+      "l": "https://observador.pt/programas/noticiario/22h-mensagem-ano-novo-pr-psd-admite-desafios-importantes/",
+      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "p": "2027-01-02T00:25:55.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "O Woke 1 foi de loucos. O Woke 2 está a ser de birutas",
+      "l": "https://observador.pt/opiniao/o-woke-1-foi-de-loucos-o-woke-2-esta-a-ser-de-birutas/",
+      "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A2124%3A2124%3Anowe%3A955%3A75%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F04%2F23151538%2Fjporfirio-retratos-redacao-2026-01-81-scaled.jpg",
+      "p": "2027-01-02T00:25:24.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "21h. Mensagem de Ano Novo do Presidente da República",
+      "l": "https://observador.pt/programas/noticiario/21h-mensagem-de-ano-novo-do-presidente-da-republica/",
+      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "p": "2027-01-02T00:24:58.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+      "n": "Observador",
+      "c": "Atualidade"
+    },
+    {
+      "t": "MNE acompanha situação dos portugueses no Irão e em Israel",
+      "l": "https://rr.pt/noticia/mundo/2027/01/02/mne-acompanha-situacao-dos-portugueses-no-irao-e-em-israel/499620/?utm_medium=rss",
+      "i": "https://images.rr.pt/482610822060aeb8723f_standard.JPG",
+      "p": "2027-01-02T00:24:01.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+      "n": "Renascença",
+      "c": "Atualidade"
+    },
+    {
+      "t": "00h EUA e Israel voltam a atacar o Irão",
+      "l": "https://www.rtp.pt/noticias/noticiario-antena1/00h-eua-e-israel-voltam-a-atacar-o-irao_a1_1788982",
+      "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
+      "p": "2027-01-02T00:18:03.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+      "n": "RTP",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Novo ataque ao Irão “pode ser longo”, diz primeiro-ministro israelita. Teerão retalia contra Israel e vizinhos",
+      "l": "https://www.publico.pt/2027/01/02/mundo/noticia/novo-ataque-irao-arrastarse-varios-dias-2199971",
+      "i": "",
+      "p": "2027-01-02T00:15:57.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+      "n": "Público",
+      "c": "Atualidade"
+    },
+    {
+      "t": "​Aiatolá Mojtaba Khamenei terá sido alvo de ataque dos EUA e de Israel",
+      "l": "https://rr.pt/noticia/mundo/2027/01/02/aiatola-mojtaba-khamenei-tera-sido-alvo-de-ataque-dos-eua-e-de-israel/499619/?utm_medium=rss",
+      "i": "https://images.rr.pt/rede-x64460820_standard.jpeg",
+      "p": "2027-01-02T00:04:08.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+      "n": "Renascença",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Resposta e dicas do Wordle de hoje para #2023 em 02 de janeiro",
+      "l": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
+      "i": "https://www.nme.com/wp-content/uploads/2023/10/Wordle-credit-Jakub-PorzyckiNurPhoto-via-Getty@2000x1270.jpg",
+      "p": "2027-01-02T00:01:34.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
+      "n": "NME",
+      "c": "Música"
+    },
+    {
+      "t": "Respostas e dicas de ‘Conexões’ para hoje, 02 de janeiro",
+      "l": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
+      "i": "https://www.nme.com/wp-content/uploads/2023/12/NYT-Connections-answers-and-hints.jpg",
+      "p": "2027-01-02T00:00:27.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
+      "n": "NME",
+      "c": "Música"
+    },
+    {
+      "t": "Resposta Globle hoje – aqui está a resposta e dicas para 02 de janeiro",
+      "l": "https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991",
+      "i": "https://www.nme.com/wp-content/uploads/2024/01/globle@2000x1270.jpg",
+      "p": "2027-01-02T00:00:17.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
+      "n": "NME",
+      "c": "Música"
+    },
+    {
+      "t": "Resposta estruturada hoje – aqui está a solução para 02 de janeiro",
+      "l": "https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186",
+      "i": "https://www.nme.com/wp-content/uploads/2022/03/Framed-header-1.jpg",
+      "p": "2027-01-02T00:00:09.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
+      "n": "NME",
+      "c": "Música"
+    },
+    {
+      "t": "Fernando Pimenta, Figura do Ano 2026",
+      "l": "https://www.abola.pt/noticias/fernando-pimenta-figura-do-ano-2026-2026121109542542954",
+      "i": "",
+      "p": "2027-01-02T00:00:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
+      "n": "A Bola",
+      "c": "Desporto"
+    },
+    {
+      "t": "Democratas prometem travar guerra de Trump contra o Irão",
+      "l": "https://rr.pt/noticia/mundo/2027/01/02/democratas-prometem-travar-guerra-de-trump-contra-o-irao/499618/?utm_medium=rss",
+      "i": "https://images.rr.pt/482425641518824bed10_standard.jpg",
+      "p": "2027-01-01T23:57:52.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+      "n": "Renascença",
       "c": "Atualidade"
     },
     {
@@ -280,7 +793,16 @@
       "c": "Música"
     },
     {
-      "t": "Irão retalia com mísseis após ataque dos EUA e Israel",
+      "t": "Israel preparado para \"esforço prolongado\" contra o Irão",
+      "l": "https://rr.pt/noticia/mundo/2027/01/02/israel-preparado-para-esforco-prolongado-contra-o-irao/499617/?utm_medium=rss",
+      "i": "https://images.rr.pt/483249282077862085cf_standard.jpg",
+      "p": "2027-01-01T23:51:47.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+      "n": "Renascença",
+      "c": "Atualidade"
+    },
+    {
+      "t": "Irão retalia: Várias explosões ouvidas em Telavive e Jerusalém com a interceção de mísseis",
       "l": "https://sicnoticias.pt/especiais/tensao-eua-irao/2027-01-01-irao-retalia-com-misseis-apos-ataque-dos-eua-e-israel-1c15686c",
       "i": "https://images.impresa.pt/sicnot/2027-01-01-ataque-contra-jerusalem-7d65a31b/1.91x1/mw-1200?outputFormat=jpeg",
       "p": "2027-01-01T23:41:45.000Z",
@@ -298,82 +820,10 @@
       "c": "Tek"
     },
     {
-      "t": "As pensões vão subir em janeiro e a maioria dos reformados tem direito ao maior aumento",
-      "l": "https://www.leak.pt/pensoes-aumento-janeiro-2027-escaloes/",
-      "i": "https://www.leak.pt/wp-content/uploads/2026/09/apoio3.jpg",
-      "p": "2027-01-01T23:39:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
-      "n": "Leak",
-      "c": "Tek"
-    },
-    {
-      "t": "Aumento das pensões em 2027: 90% dos reformados vão receber mais e já há contas",
-      "l": "https://www.leak.pt/aumento-pensoes-2027-reformados/",
-      "i": "https://www.leak.pt/wp-content/uploads/2026/12/iva-zero-2027.jpg",
-      "p": "2027-01-01T23:38:55.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
-      "n": "Leak",
-      "c": "Tek"
-    },
-    {
       "t": "Aumento das pensões: quando é que recebes o valor mais alto em 2027",
       "l": "https://www.leak.pt/aumento-pensoes-2027-pagamento-janeiro/",
       "i": "https://www.leak.pt/wp-content/uploads/2026/12/pensoes-2027-dinheiro.jpg",
       "p": "2027-01-01T23:38:38.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
-      "n": "Leak",
-      "c": "Tek"
-    },
-    {
-      "t": "Pensão 2027: faz já a conta ao teu aumento",
-      "l": "https://www.leak.pt/pensao-2027-faz-a-conta-ao-teu-aumento/",
-      "i": "https://www.leak.pt/wp-content/uploads/2026/09/apoio3.jpg",
-      "p": "2027-01-01T23:38:21.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
-      "n": "Leak",
-      "c": "Tek"
-    },
-    {
-      "t": "Complemento solidário para idosos: vai subir para 720 euros",
-      "l": "https://www.leak.pt/complemento-solidario-idosos-720-euros-2027/",
-      "i": "https://www.leak.pt/wp-content/uploads/2026/10/irsdinheiro.avif",
-      "p": "2027-01-01T23:37:56.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
-      "n": "Leak",
-      "c": "Tek"
-    },
-    {
-      "t": "Pensão de 1000 euros em 2027: quanto passas a receber",
-      "l": "https://www.leak.pt/pensao-de-1000-euros-em-2027-quanto-passas-a-receber/",
-      "i": "https://www.leak.pt/wp-content/uploads/2026/09/apoio3.jpg",
-      "p": "2027-01-01T23:37:33.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
-      "n": "Leak",
-      "c": "Tek"
-    },
-    {
-      "t": "Pensão mínima em 2027: estes são os valores que vais receber por anos de descontos",
-      "l": "https://www.leak.pt/pensao-minima-2027/",
-      "i": "https://www.leak.pt/wp-content/uploads/2023/10/dinheiro.jpg",
-      "p": "2027-01-01T23:37:06.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
-      "n": "Leak",
-      "c": "Tek"
-    },
-    {
-      "t": "O IAS vai subir em 2027 e isso mexe com muito mais apoios do que imaginas",
-      "l": "https://www.leak.pt/ias-2027-aumento-apoios-sociais/",
-      "i": "https://www.leak.pt/wp-content/uploads/2025/09/notas-no-multibanco.jpg",
-      "p": "2027-01-01T23:37:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
-      "n": "Leak",
-      "c": "Tek"
-    },
-    {
-      "t": "Nunca descontaste (ou descontaste pouco)? Há uma pensão a que podes ter direito",
-      "l": "https://www.leak.pt/pensao-social-velhice-2026/",
-      "i": "https://www.leak.pt/wp-content/uploads/2026/09/apoio3.jpg",
-      "p": "2027-01-01T23:36:48.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
       "n": "Leak",
       "c": "Tek"
@@ -415,6 +865,15 @@
       "c": "Atualidade"
     },
     {
+      "t": "O IVA zero nos alimentos ainda não chegou ao supermercado e pode nem chegar",
+      "l": "https://www.leak.pt/iva-zero-alimentos-2027-regressa/",
+      "i": "https://www.leak.pt/wp-content/uploads/2026/12/iva-zero-2027.jpg",
+      "p": "2027-01-01T23:34:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
+      "n": "Leak",
+      "c": "Tek"
+    },
+    {
       "t": "Primeira olhada no documentário do Def Leppard ‘Long Live Def Leppard’ chega",
       "l": "https://www.billboard.com/music/rock/def-leppard-documentary-trailer-release-date-long-live-1236415938/",
       "i": "https://www.billboard.com/wp-content/uploads/2026/10/P102JODE-e1791469429925.jpg?w=237&#038;h=147&#038;crop=1",
@@ -451,15 +910,6 @@
       "c": "Atualidade"
     },
     {
-      "t": "&lt;![CDATA[ O desespero do guerreiro ]]&gt;",
-      "l": "https://www.record.pt/opiniao/cronistas/vitor-pinto/detalhe/o-desespero-do-guerreiro",
-      "i": "",
-      "p": "2027-01-01T23:19:53.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-      "n": "Record",
-      "c": "Desporto"
-    },
-    {
       "t": "EUA e Israel voltam a atacar o Irão e terão como alvo o líder supremo",
       "l": "https://expresso.pt/medio-oriente/conflito/2027-01-01-eua-e-israel-voltam-a-atacar-o-irao-e-terao-como-alvo-o-lider-supremo-33ef27a4",
       "i": "https://images.impresa.pt/expresso/2027-01-01-teerao-c584ce55/1.91x1/mw-1200?outputFormat=jpeg",
@@ -478,22 +928,13 @@
       "c": "Atualidade"
     },
     {
-      "t": "&lt;![CDATA[ «Jaden Umeh é um fenómeno que fui acompanhando com algum cuidado e o nível em que se situa é o do Club Brugge» ]]&gt;",
-      "l": "https://www.record.pt/multimedia/videos/detalhe/jaden-umeh-e-um-fenomeno-que-fui-acompanhando-com-algum-cuidado-e-o-nivel-em-que-se-situa-e-o-do-club-brugge",
-      "i": "https://cdn.record.pt/images/2027-01/img_220x220uu2027-01-01-21-16-56-2485339.jpg",
-      "p": "2027-01-01T23:00:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-      "n": "Record",
-      "c": "Desporto"
-    },
-    {
-      "t": "&lt;![CDATA[ A estabilidade também é um ativo ]]&gt;",
-      "l": "https://www.record.pt/opiniao/detalhe/a-estabilidade-tambem-e-um-ativo",
-      "i": "",
-      "p": "2027-01-01T22:59:52.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-      "n": "Record",
-      "c": "Desporto"
+      "t": "Treinador do Sporting critica transmissão da BTV, Benfica \"repudia\"",
+      "l": "https://rr.pt/bola-branca/noticia/benfica/2027/01/01/treinador-do-sporting-critica-transmissao-da-btv-benfica-repudia/499616/?utm_medium=rss",
+      "i": "https://images.rr.pt/483581451986fd8bae89_standard.jpg",
+      "p": "2027-01-01T22:59:48.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+      "n": "Renascença",
+      "c": "Atualidade"
     },
     {
       "t": "River Plate adianta-se ao Sporting na corrida por Álvaro Montoro: Argentinos apresentaram a primeira proposta",
@@ -532,7 +973,7 @@
       "c": "Atualidade"
     },
     {
-      "t": "Explosões ouvidas em várias cidades iranianas. Imprensa norte-americana diz que Trump deu luz verde a ataque",
+      "t": "Trump confirma ataque ao Irão de “dimensão raramente vista na era militar moderna”",
       "l": "https://www.publico.pt/2027/01/01/mundo/noticia/explosoes-ouvidas-teerao-mashhad-nao-sao-conhecidas-causas-2199970",
       "i": "",
       "p": "2027-01-01T22:48:01.000Z",
@@ -557,15 +998,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
       "n": "Público",
       "c": "Atualidade"
-    },
-    {
-      "t": "&lt;![CDATA[ Pavlidis volta a ser o rei das medalhas de ouro de Record ]]&gt;",
-      "l": "https://www.record.pt/iniciativas/detalhe/pavlidis-volta-a-ser-o-rei-das-medalhas-de-ouro-de-record",
-      "i": "https://cdn.record.pt/images/2027-01/img_220x220uu2027-01-01-18-48-40-2485293.jpg",
-      "p": "2027-01-01T22:44:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-      "n": "Record",
-      "c": "Desporto"
     },
     {
       "t": "Treinador do Espanyol afasta rumores e garante: «Roberto Fernández quer ficar»",
@@ -595,13 +1027,22 @@
       "c": "Atualidade"
     },
     {
-      "t": "EUA lançam ataque com mísseis, aviões e drones contra Irão",
+      "t": "Ataque conjunto dos EUA e Israel contra Irão causou pelo menos dois mortos e dezenas de feridos",
       "l": "https://sicnoticias.pt/mundo/2027-01-01-tres-explosoes-ouvidas-em-mashhad-no-irao-8112ce43",
       "i": "https://images.impresa.pt/sicnot/2027-01-01-ataque-contra-o-irao-3fe1373a/1.91x1/mw-1200?outputFormat=jpeg",
       "p": "2027-01-01T22:36:04.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
       "n": "SIC Notícias",
       "c": "Atualidade"
+    },
+    {
+      "t": "Celebrou frente ao ex-clube e explica: Â«Recebi ameaças de morteÂ»",
+      "l": "https://www.abola.pt/noticias/celebrou-frente-ao-ex-clube-e-explica-recebi-ameacas-de-morte-2027010122293106208",
+      "i": "",
+      "p": "2027-01-01T22:32:05.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
+      "n": "A Bola",
+      "c": "Desporto"
     },
     {
       "t": "Sporting x Santa Clara: antevisão, ausências e onzes prováveis",
@@ -622,24 +1063,6 @@
       "c": "Desporto"
     },
     {
-      "t": "22h PR: inaceitável trabalhar e ser pobre",
-      "l": "https://www.rtp.pt/noticias/noticiario-antena1/22h-pr-inaceitavel-trabalhar-e-ser-pobre_a1_1788954",
-      "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
-      "p": "2027-01-01T22:21:04.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-      "n": "RTP",
-      "c": "Atualidade"
-    },
-    {
-      "t": "A primeira mensagem de Ano Novo de Seguro nas entrelinhas",
-      "l": "https://observador.pt/especiais/os-consensos-duradouros-a-estabilidade-e-o-retrato-do-pais-que-tem-limites-a-primeira-mensagem-de-ano-novo-de-seguro-nas-entrelinhas/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:3000:1684:nowe:0:88/q:70/plain/https://s3.observador.pt/wp-content/uploads/2027/01/01191743/261230-prajs-arn-0190-09023.jpg",
-      "p": "2027-01-01T22:13:07.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
-      "c": "Atualidade"
-    },
-    {
       "t": "Leeds United prolonga crise do Everton e salta provisoriamente para o top-4 da Premier League",
       "l": "https://bolanarede.pt/internacional/liga-inglesa/leeds-united-prolonga-crise-do-everton-e-salta-provisoriamente-para-o-top-4-da-premier-league/",
       "i": "https://s.w.org/images/core/emoji/17.0.2/72x72/2b06.png",
@@ -658,39 +1081,12 @@
       "c": "Atualidade"
     },
     {
-      "t": "Estabilidade política deve-se \"única e simplesmente\" ao PS",
-      "l": "https://rr.pt/noticia/politica/2027/01/01/estabilidade-politica-deve-se-unica-e-simplesmente-ao-ps/499614/?utm_medium=rss",
-      "i": "https://images.rr.pt/468412511438d96748df_standard.jpg",
-      "p": "2027-01-01T22:07:10.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-      "n": "Renascença",
-      "c": "Atualidade"
-    },
-    {
-      "t": "&lt;![CDATA[ A mensagem de Ano Novo de António José Seguro aos portugueses ]]&gt;",
-      "l": "https://www.record.pt/multimedia/videos/detalhe/a-mensagem-de-ano-novo-de-antonio-jose-seguro-aos-portugueses",
-      "i": "https://cdn.record.pt/images/2027-01/img_220x220uu2027-01-01-21-35-55-2485340.jpg",
-      "p": "2027-01-01T22:04:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-      "n": "Record",
-      "c": "Desporto"
-    },
-    {
       "t": "Sobe para 72 o número de mortos em avalanches na Caxemira indiana",
       "l": "https://www.publico.pt/2027/01/01/mundo/noticia/sobe-72-numero-mortos-avalanches-caxemira-indiana-2199967",
       "i": "",
       "p": "2027-01-01T22:03:37.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
       "n": "Público",
-      "c": "Atualidade"
-    },
-    {
-      "t": "Trump confirma ataques ao Irão e ameaça destruir infraestruturas energéticas iranianas",
-      "l": "https://rr.pt/noticia/mundo/2027/01/01/trump-confirma-ataques-ao-irao-e-ameaca-destruir-infraestruturas-energeticas-iranianas/499611/?utm_medium=rss",
-      "i": "https://images.rr.pt/46863496237978c28658_standard.jpg",
-      "p": "2027-01-01T22:02:19.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-      "n": "Renascença",
       "c": "Atualidade"
     },
     {
@@ -703,24 +1099,6 @@
       "c": "Música"
     },
     {
-      "t": "Habitação em chamas deixa três desalojados em Évora",
-      "l": "https://sicnoticias.pt/pais/2027-01-01-habitacao-em-chamas-deixa-tres-desalojados-em-evora-5166b9e5",
-      "i": "https://images.impresa.pt/sicnot/2023-05-20-Carro-bombeiros.jpg-c669ed43/1.91x1/mw-1200?outputFormat=jpeg",
-      "p": "2027-01-01T21:54:53.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
-      "n": "SIC Notícias",
-      "c": "Atualidade"
-    },
-    {
-      "t": "&lt;![CDATA[ Leeds vence na receção ao Everton e continua percurso notável na Premier League ]]&gt;",
-      "l": "https://www.record.pt/internacional/paises/inglaterra/detalhe/leeds-vence-na-rececao-ao-everton-e-continua-percurso-notavel-na-premier-league",
-      "i": "https://cdn.record.pt/images/2027-01/img_220x220uu2027-01-01-21-52-39-2485341.jpg",
-      "p": "2027-01-01T21:54:44.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-      "n": "Record",
-      "c": "Desporto"
-    },
-    {
       "t": "Benfica vai voltar ao rosa: Adidas prepara equipamento retro para 2027/28",
       "l": "https://bolanarede.pt/nacional/benfica/benfica-vai-voltar-ao-rosa-adidas-prepara-equipamento-retro-para-2027-28/",
       "i": "https://binny-bolanarede.b-cdn.net/wp-content/uploads/2027/01/Camisola-Rosa-Benfica.jpg",
@@ -728,15 +1106,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=bolanarede.pt",
       "n": "Bola na Rede",
       "c": "Desporto"
-    },
-    {
-      "t": "Ventura acusa Seguro de \"contínua incapacidade\" de apresentar soluções concretas",
-      "l": "https://rr.pt/noticia/politica/2027/01/01/ventura-acusa-seguro-de-continua-incapacidade-de-apresentar-solucoes-concretas/499610/?utm_medium=rss",
-      "i": "https://images.rr.pt/480772918319ceaf699c_standard.jpg",
-      "p": "2027-01-01T21:44:47.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-      "n": "Renascença",
-      "c": "Atualidade"
     },
     {
       "t": "&#34;Não é aceitável trabalhar e ser pobre&#34;: o raio-x de Seguro e as preocupações na mensagem de Ano Novo",
@@ -766,30 +1135,12 @@
       "c": "Desporto"
     },
     {
-      "t": "21h PR: Saúde e Habitação não podem esperar",
-      "l": "https://www.rtp.pt/noticias/noticiario-antena1/21h-pr-saude-e-habitacao-nao-podem-esperar_a1_1788948",
-      "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
-      "p": "2027-01-01T21:41:03.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-      "n": "RTP",
-      "c": "Atualidade"
-    },
-    {
       "t": "Os humanos em 2026",
       "l": "https://www.publico.pt/2027/01/01/sociedade/opiniao/humanos-2026-2199579",
       "i": "",
       "p": "2027-01-01T21:37:00.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
       "n": "Público",
-      "c": "Atualidade"
-    },
-    {
-      "t": "Livre saúda referência de Seguro à Constituição perante risco de revisão à direita",
-      "l": "https://rr.pt/noticia/politica/2027/01/01/livre-sauda-referencia-de-seguro-a-constituicao-perante-risco-de-revisao-a-direita/499609/?utm_medium=rss",
-      "i": "https://images.rr.pt/20260708-sao-bento-a-sexta-isabel-mendes-lopes-foto-goncalo-costa-renascenca-315915fe0_standard.jpg",
-      "p": "2027-01-01T21:36:08.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-      "n": "Renascença",
       "c": "Atualidade"
     },
     {
@@ -802,15 +1153,6 @@
       "c": "Desporto"
     },
     {
-      "t": "Paulo Fonseca critica a arbitragem do Benfica-Sporting",
-      "l": "https://www.rtp.pt/noticias/desporto/paulo-fonseca-critica-a-arbitragem-do-benfica-sporting_v1788947",
-      "i": "https://cdn-images.rtp.pt/icm/noticias/images/99/99076e31b181f7b396359191089c3e42.jpg?w=350&q=50&auto=format",
-      "p": "2027-01-01T21:32:49.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-      "n": "RTP",
-      "c": "Atualidade"
-    },
-    {
       "t": "Por que Alicia Keys comandará o Grammy 2027?",
       "l": "https://popnow.com.br/por-que-alicia-keys-comandara-grammy-2027/",
       "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2027/01/184507_1838_v4-1-scaled-1-edited-1.jpg?resize=150%2C150&ssl=1",
@@ -818,15 +1160,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=popnow.com.br",
       "n": "PopNow",
       "c": "Música"
-    },
-    {
-      "t": "Kiev reporta seis mortos durante as tréguas de Ano Novo",
-      "l": "https://www.rtp.pt/noticias/mundo/kiev-reporta-seis-mortos-durante-as-treguas-de-ano-novo_v1788946",
-      "i": "https://cdn-images.rtp.pt/icm/images/af/afa6ee056171f33b7700fdbb86e13fe2_N.jpg?",
-      "p": "2027-01-01T21:31:48.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-      "n": "RTP",
-      "c": "Atualidade"
     },
     {
       "t": "Sem eleições ou sem crises",
@@ -856,66 +1189,12 @@
       "c": "Tek"
     },
     {
-      "t": "&lt;![CDATA[ Vítor Pinto e o regresso de Ivanovic ao Benfica: «Jhon Durán começa a dar sinais de alguma frustração» ]]&gt;",
-      "l": "https://www.record.pt/multimedia/videos/detalhe/vitor-pinto-e-o-regresso-de-ivanovic-ao-benfica-jhon-duran-comeca-a-dar-sinais-de-alguma-frustracao",
-      "i": "https://cdn.record.pt/images/2027-01/img_220x220uu2027-01-01-20-50-38-2485336.jpg",
-      "p": "2027-01-01T21:30:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-      "n": "Record",
-      "c": "Desporto"
-    },
-    {
-      "t": "Lei da nacionalidade e telemóveis nas escolas. O que muda em 2027?",
-      "l": "https://www.rtp.pt/noticias/pais/lei-da-nacionalidade-e-telemoveis-nas-escolas-o-que-muda-em-2027_v1788944",
-      "i": "https://cdn-images.rtp.pt/icm/images/fd/fd435645db820314fd05baf9934cba4b_N.jpg?",
-      "p": "2027-01-01T21:29:49.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-      "n": "RTP",
-      "c": "Atualidade"
-    },
-    {
-      "t": "PSD considera mensagem de Ano Novo do Presidente da República \"agregadora\" e \"exigente\"",
-      "l": "https://rr.pt/noticia/politica/2027/01/01/psd-considera-mensagem-de-ano-novo-do-presidente-da-republica-agregadora-e-exigente/499608/?utm_medium=rss",
-      "i": "https://images.rr.pt/4613909513682bc31d83_standard.JPG",
-      "p": "2027-01-01T21:27:21.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-      "n": "Renascença",
-      "c": "Atualidade"
-    },
-    {
-      "t": "&lt;![CDATA[ Ivan Baptista alerta para o V. Guimarães: «Não está na posição que tem capacidade para alcançar» ]]&gt;",
-      "l": "https://www.record.pt/futebol/futebol-feminino/detalhe/ivan-baptista-alerta-para-o-v-guimaraes-nao-esta-na-posicao-que-tem-capacidade-para-alcancar",
-      "i": "https://cdn.record.pt/images/2026-07/img_220x220uu2026-07-26-20-57-16-2453748.jpg",
-      "p": "2027-01-01T21:26:40.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-      "n": "Record",
-      "c": "Desporto"
-    },
-    {
       "t": "Internacional brasileira comenta a saída de Gaby Vanelli do Benfica: «Estranho como mais uma brasileira não se aguenta aí&#8230;»",
       "l": "https://bolanarede.pt/modalidades/futsal/internacional-brasileira-comenta-a-saida-de-gaby-vanelli-do-benfica-estranho-como-mais-uma-brasileira-nao-se-aguenta-ai/",
       "i": "https://binny-bolanarede.b-cdn.net/wp-content/uploads/2027/01/Comentario-Diana-Santos-1024x183.png",
       "p": "2027-01-01T21:22:53.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=bolanarede.pt",
       "n": "Bola na Rede",
-      "c": "Desporto"
-    },
-    {
-      "t": "&lt;![CDATA[ A crónica do Al Nassr-Al Hilal, 0-1: título fica mais longe ]]&gt;",
-      "l": "https://www.record.pt/internacional/paises/arabia-saudita/detalhe/a-cronica-do-al-nassr-al-hilal-0-1-titulo-fica-mais-longe",
-      "i": "https://cdn.record.pt/images/2027-01/img_220x220uu2027-01-01-17-24-00-2485251.jpg",
-      "p": "2027-01-01T21:22:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-      "n": "Record",
-      "c": "Desporto"
-    },
-    {
-      "t": "&lt;![CDATA[ Vasco Botelho da Costa: «Queremos dar alegrias aos nossos adeptos, a começar já no domingo» ]]&gt;",
-      "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/moreirense/detalhe/vasco-botelho-da-costa-queremos-dar-alegrias-aos-nossos-adeptos-a-comecar-ja-no-domingo",
-      "i": "https://cdn.record.pt/images/2027-01/img_220x220uu2027-01-01-20-01-25-2485325.jpg",
-      "p": "2027-01-01T21:17:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-      "n": "Record",
       "c": "Desporto"
     },
     {
@@ -935,33 +1214,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.magazine-hd.com",
       "n": "Magazine HD",
       "c": "Cultura"
-    },
-    {
-      "t": "Incendiados 821 carros em França durante a passagem de ano e 552 pessoas foram detidas",
-      "l": "https://rr.pt/noticia/mundo/2027/01/01/incendiados-821-carros-em-franca-durante-a-passagem-de-ano-e-552-pessoas-foram-detidas/499607/?utm_medium=rss",
-      "i": "https://images.rr.pt/4836604238784b98278e_standard.jpg",
-      "p": "2027-01-01T21:14:59.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-      "n": "Renascença",
-      "c": "Atualidade"
-    },
-    {
-      "t": "Seguro pressiona compromissos na habitação e saúde e nega estar a extravasar poderes",
-      "l": "https://www.publico.pt/2027/01/01/politica/noticia/seguro-pressiona-compromissos-habitacao-saude-nega-estar-extravasar-poderes-2199959",
-      "i": "",
-      "p": "2027-01-01T21:12:36.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-      "n": "Público",
-      "c": "Atualidade"
-    },
-    {
-      "t": "Seguro dá estabilidade, mas exige \"compromissos duradouros\"",
-      "l": "https://observador.pt/2027/01/01/seguro-garante-estabilidade-mas-faz-retrato-critico-do-pais-e-exige-compromissos-duradouros/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:3000:1683:nowe:0:144/q:70/plain/https://s3.observador.pt/wp-content/uploads/2027/01/01191741/261230-prajs-arn-0071-08904.jpg",
-      "p": "2027-01-01T21:10:03.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
-      "c": "Atualidade"
     },
     {
       "t": "Seguro pede compromissos sobre habitação e salários: “Não é aceitável trabalhar e ser pobre”",
@@ -989,33 +1241,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=bolanarede.pt",
       "n": "Bola na Rede",
       "c": "Desporto"
-    },
-    {
-      "t": "PCP diz que é preciso romper com consensos de direita após mensagem de Seguro",
-      "l": "https://rr.pt/noticia/politica/2027/01/01/pcp-diz-que-e-preciso-romper-com-consensos-de-direita-apos-mensagem-de-seguro/499606/?utm_medium=rss",
-      "i": "https://images.rr.pt/bandeira-cdu-foto-ricardo-fortunato-rr14091a46_standard.jpg",
-      "p": "2027-01-01T21:04:38.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-      "n": "Renascença",
-      "c": "Atualidade"
-    },
-    {
-      "t": "\"Não é aceitável trabalhar e ser pobre\": o raio-x de Seguro e as preocupações na mensagem de Ano Novo",
-      "l": "https://sicnoticias.pt/pais/2027-01-01-antonio-jose-seguro-defende-que-portugal-nao-pode-continuar-a-adiar-respostas-da19b168",
-      "i": "https://images.impresa.pt/sicnot/2026-12-23-antonio-jose-seguro-750d8496/1.91x1/mw-1200?outputFormat=jpeg",
-      "p": "2027-01-01T21:03:22.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
-      "n": "SIC Notícias",
-      "c": "Atualidade"
-    },
-    {
-      "t": "Avalanches em Caxemira mataram pelo menos 72 pessoas",
-      "l": "https://expresso.pt/asia/2027-01-01-avalanches-em-caxemira-mataram-pelo-menos-72-pessoas-4bf0f786",
-      "i": "https://images.impresa.pt/expresso/2027-01-01-vale-do-gurez-onde-ocorreram-as-avalanches-a8a5a70f/1.91x1/mw-1200?outputFormat=jpeg",
-      "p": "2027-01-01T21:02:31.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=expresso.pt",
-      "n": "Expresso",
-      "c": "Atualidade"
     },
     {
       "t": "Os Reis Magos vão passar por duas cidades no mesmo dia: pode vê-los de manhã no Algarve e Ã tarde em Espanha",
@@ -1054,22 +1279,13 @@
       "c": "Cultura"
     },
     {
-      "t": "Velhos tombam por dentro ou para fora",
-      "l": "https://www.publico.pt/2027/01/01/p3/cronica/velhos-tombam-dentro-2199851",
-      "i": "",
+      "t": "Ter Netflix e companhia vai pesar na carteira em 2027 e convém fazeres já as contas",
+      "l": "https://www.leak.pt/streaming-precos-2027-netflix-poupar/",
+      "i": "https://www.leak.pt/wp-content/uploads/2026/08/streaming.jpg",
       "p": "2027-01-01T21:00:00.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-      "n": "Público",
-      "c": "Atualidade"
-    },
-    {
-      "t": "Supremo recusa pedido de governador da Califórnia para tirar 549 pessoas do corredor da morte",
-      "l": "https://www.publico.pt/2027/01/01/mundo/noticia/supremo-recusa-pedido-governador-california-tirar-549-pessoas-corredor-morte-2199962",
-      "i": "",
-      "p": "2027-01-01T20:56:22.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-      "n": "Público",
-      "c": "Atualidade"
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
+      "n": "Leak",
+      "c": "Tek"
     },
     {
       "t": "Estes são os 3 melhores filmes nórdicos para ver na Netflix",
@@ -1088,15 +1304,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=sapo.pt",
       "n": "Cinema e Séries",
       "c": "Cultura"
-    },
-    {
-      "t": "O regresso do Macartismo? Trump recupera lei da Guerra Fria e a esquerda norte-americana teme perseguição política",
-      "l": "https://expresso.pt/eua/2027-01-01-o-regresso-do-macartismo--trump-recupera-lei-da-guerra-fria-e-a-esquerda-norte-americana-teme-perseguicao-politica-8fe89d97",
-      "i": "https://images.impresa.pt/expresso/2027-01-01-donald-trump-quer-recuperar-lei-de-anticomunismo-que-data-da-decada-de-1950-118df27d/1.91x1/mw-1200?outputFormat=jpeg",
-      "p": "2027-01-01T20:53:40.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=expresso.pt",
-      "n": "Expresso",
-      "c": "Atualidade"
     },
     {
       "t": "Alicia Keys comandará o Grammy 2027 na ABC/Disney",
@@ -1126,15 +1333,6 @@
       "c": "Música"
     },
     {
-      "t": "Ucrânia: Trégua de Ano Novo chega ao fim e Kiev entra novamente em alerta",
-      "l": "https://rr.pt/noticia/mundo/2027/01/01/ucrania-tregua-de-ano-novo-chega-ao-fim-e-kiev-entra-novamente-em-alerta/499603/?utm_medium=rss",
-      "i": "https://images.rr.pt/48222377206670b6d26b_standard.jpg",
-      "p": "2027-01-01T20:37:09.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-      "n": "Renascença",
-      "c": "Atualidade"
-    },
-    {
       "t": "Copacabana: 2,6 milhões e drones de Harry Potter",
       "l": "https://popnow.com.br/copacabana-26-milhoes-drones-harry-potter-virada-2027/",
       "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2027/01/2560x1440-1.webp?fit=300%2C169&ssl=1",
@@ -1151,15 +1349,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
       "n": "Rolling Stone",
       "c": "Música"
-    },
-    {
-      "t": "Euromilhões: veja a chave desta sexta-feira",
-      "l": "https://rr.pt/noticia/vida/2027/01/01/euromilhoes-veja-a-chave-desta-sexta-feira/499601/?utm_medium=rss",
-      "i": "https://images.rr.pt/ae8a959110068fa4_standard.jpg",
-      "p": "2027-01-01T20:19:46.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-      "n": "Renascença",
-      "c": "Atualidade"
     },
     {
       "t": "Depressão Eric deixa 550 mil sem luz em França e traz chuva para Portugal",
@@ -1198,24 +1387,6 @@
       "c": "Cultura"
     },
     {
-      "t": "Gil Mendes da Costa: “Um rei Viking morreu mordido por um...",
-      "l": "https://observador.pt/programas/convidado-extra/gil-mendes-da-costa-um-rei-viking-morreu-mordido-por-uma-cabeca-que-decapitara/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2021/04/13105535/770-podcast-convidado-extra.jpg",
-      "p": "2027-01-01T20:13:41.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
-      "c": "Atualidade"
-    },
-    {
-      "t": "20h. França. Depressão Éric deixa 550 mil pessoas sem luz",
-      "l": "https://observador.pt/programas/noticiario/as-noticias-das-20h-2125/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-      "p": "2027-01-01T20:12:16.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
-      "c": "Atualidade"
-    },
-    {
       "t": "Ganso despede-se do Fluminense e regresso ao Santos ganha força",
       "l": "https://www.zerozero.pt/noticias/ganso-despede-se-do-fluminense-e-regresso-ao-santos-ganha-forca/1300104",
       "i": "https://www.zerozero.pt/img/noticias/104/imgS620I1300104T20270101164406.jpg",
@@ -1225,15 +1396,6 @@
       "c": "Desporto"
     },
     {
-      "t": "Dois mil militares da GNR com autorização de promoção",
-      "l": "https://www.publico.pt/2027/01/01/sociedade/noticia/dois-mil-militares-gnr-autorizacao-promocao-2199963",
-      "i": "",
-      "p": "2027-01-01T20:08:09.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-      "n": "Público",
-      "c": "Atualidade"
-    },
-    {
       "t": "Adéla critica fãs invasivos após desconhecidos aparecerem na casa de sua família",
       "l": "https://rollingstone.com.br/musica/adela-critica-fas-invasivos-apos-desconhecidos-aparecerem-na-casa-de-sua-familia/",
       "i": "https://rollingstone.com.br/wp-content/uploads/2026/09/GettyImages-2288828397-scaled-e1788543575374-406x228.jpg",
@@ -1241,6 +1403,15 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
       "n": "Rolling Stone Brasil",
       "c": "Música"
+    },
+    {
+      "t": "Finalmente boas notícias para o mundo da tecnologia!",
+      "l": "https://www.leak.pt/finalmente-boas-noticias-para-o-mundo-da-tecnologia/",
+      "i": "https://www.leak.pt/wp-content/uploads/2021/07/ram-ddr5-samsung.jpg",
+      "p": "2027-01-01T20:00:37.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
+      "n": "Leak",
+      "c": "Tek"
     },
     {
       "t": "Os Homicídios de Åre: Final explicado da série nórdica no Top das mais vistas da Netflix",
@@ -1259,15 +1430,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=4gnews.pt",
       "n": "4gnews",
       "c": "Tek"
-    },
-    {
-      "t": "2026 foi incrível e 2027 vai ser ainda melhor",
-      "l": "https://observador.pt/newsletters/observadores-premium/2026-foi-incrivel-e-2027-vai-ser-ainda-melhor-os-numeros-do-nosso-ano/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1540:866:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2021/06/25121013/obs-16x9-1.png",
-      "p": "2027-01-01T19:51:17.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
-      "c": "Atualidade"
     },
     {
       "t": "Cambridge Analytica: Meta aceita pagar 142 milhões de euros",
@@ -1297,31 +1459,13 @@
       "c": "Desporto"
     },
     {
-      "t": "Tainy Releasing New Album Bestia Next Week",
+      "t": "Tainy lançará novo álbum Bestia na próxima semana",
       "l": "https://pitchfork.com/story/tainy-releasing-new-album-bestia-next-week/",
       "i": "https://media.pitchfork.com/photos/6b38013f468fe81a92520f95/master/pass/tainy-new-album.jpg",
       "p": "2027-01-01T19:42:22.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=pitchfork.com",
       "n": "Pitchfork",
       "c": "Música"
-    },
-    {
-      "t": "Michelin vítima de ciberataque que pode afetar serviços",
-      "l": "https://observador.pt/2027/01/01/michelin-vitima-de-ciberataque-que-pode-afetar-servicos/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:158/q:70/plain/https://s3.observador.pt/wp-content/uploads/2022/06/28104756/27455154.jpg",
-      "p": "2027-01-01T19:42:19.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
-      "c": "Atualidade"
-    },
-    {
-      "t": "Efeito Verstappen gera corrida histórica aos bilhetes para as 24 Horas de Daytona",
-      "l": "https://www.abola.pt/noticias/efeito-verstappen-gera-corrida-historica-aos-bilhetes-para-as-24-horas-de-daytona-2027010119350386132",
-      "i": "",
-      "p": "2027-01-01T19:39:29.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
-      "n": "A Bola",
-      "c": "Desporto"
     },
     {
       "t": "As 4 melhores séries para ver este fim de semana na Netflix e Disney+ (2 – 3 janeiro)",
@@ -1331,6 +1475,15 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.magazine-hd.com",
       "n": "Magazine HD",
       "c": "Cultura"
+    },
+    {
+      "t": "Afinal, não vais poder trocar a bateria do telemóvel em casa!",
+      "l": "https://www.leak.pt/afinal-nao-vais-poder-trocar-a-bateria-do-telemovel-em-casa/",
+      "i": "https://www.leak.pt/wp-content/uploads/2026/12/google-pixel-11-smartphone-sentido-1.jpg",
+      "p": "2027-01-01T19:30:25.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
+      "n": "Leak",
+      "c": "Tek"
     },
     {
       "t": "Hackers põem dados de clientes da Crypto.com em risco",
@@ -1369,31 +1522,13 @@
       "c": "Cultura"
     },
     {
-      "t": "Chappell Roan compartilha seus 10 melhores looks de 2026: ‘Meu ano de perucas! ",
+      "t": "Chappell Roan compartilha seus 10 melhores looks de 2026: ‘Meu ano das perucas! ",
       "l": "https://www.billboard.com/music/pop/chappell-roan-top-10-looks-2026-post-1236415918/",
       "i": "https://www.billboard.com/wp-content/uploads/2026/12/chappell-roan-oct-2026-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
       "p": "2027-01-01T19:15:22.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.billboard.com",
       "n": "Billboard",
       "c": "Música"
-    },
-    {
-      "t": "Manteigas alerta para Â«armadilhasÂ» do FC Porto e diz que luta do Benfica Â«não se pode ficar pelo campoÂ»",
-      "l": "https://www.abola.pt/noticias/manteigas-alerta-para-armadilhas-do-fc-porto-e-diz-que-luta-do-benfica-nao-se-pode-ficar-pelo-campo-2027010119145971866",
-      "i": "",
-      "p": "2027-01-01T19:14:59.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
-      "n": "A Bola",
-      "c": "Desporto"
-    },
-    {
-      "t": "19h. Donald Trump falou com Eisenkot sobre o Irão",
-      "l": "https://observador.pt/programas/noticiario/as-noticias-das-19h-2265/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-      "p": "2027-01-01T19:13:51.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
-      "c": "Atualidade"
     },
     {
       "t": "Sabia que há pessoas que não conseguem imaginar? Eis o que é o fenómeno de &#34;afantasia&#34;",
@@ -1432,42 +1567,6 @@
       "c": "Cultura"
     },
     {
-      "t": "Avalanches nos Himalaias matam pelo menos 72 pessoas",
-      "l": "https://observador.pt/2027/01/01/avalanche-em-aldeias-nos-himalaias-matou-pelo-menos-78-pessoas-danos-a-rede-de-comunicacao-e-estradas-impediram-contacto-com-as-autoridades/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1200:673:nowe:0:91/q:70/plain/https://s3.observador.pt/wp-content/uploads/2027/01/01185215/48367611.jpg",
-      "p": "2027-01-01T19:10:26.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
-      "c": "Atualidade"
-    },
-    {
-      "t": "Homem detido em Bragança por agredir outro com arma branca na passagem de ano",
-      "l": "https://sicnoticias.pt/pais/2027-01-01-homem-detido-em-braganca-por-agredir-outro-com-arma-branca-na-passagem-de-ano-53c2fd41",
-      "i": "https://images.impresa.pt/sicnot/2024-04-23-algemas-af22f033/1.91x1/mw-1200?outputFormat=jpeg",
-      "p": "2027-01-01T19:09:02.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
-      "n": "SIC Notícias",
-      "c": "Atualidade"
-    },
-    {
-      "t": "Musiala, o jogador do futuro que se tornou refém do presente",
-      "l": "https://observador.pt/especiais/recordes-brexit-e-uma-disfuncao-neurologica-que-colocou-tudo-em-xeque-quem-e-musiala-o-jogador-do-futuro-que-se-tornou-refem-do-presente/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1500:842:nowe:0:133/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/18160709/musiala-1.jpg",
-      "p": "2027-01-01T19:03:58.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
-      "c": "Atualidade"
-    },
-    {
-      "t": "Novo ano, novos valores: tudo o que muda nos apoios sociais em Portugal",
-      "l": "https://sicnoticias.pt/economia/2027-01-01-novo-ano-novos-valores-tudo-o-que-muda-nos-apoios-sociais-em-portugal-509f4605",
-      "i": "https://images.impresa.pt/sicnot/2026-12-07-seguranca-social.jpg-9e56556f-1/1.91x1/mw-1200?outputFormat=jpeg",
-      "p": "2027-01-01T19:00:48.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
-      "n": "SIC Notícias",
-      "c": "Atualidade"
-    },
-    {
       "t": "Não perca de vista estas dez equipas em 2027",
       "l": "https://www.zerozero.pt/noticias/nao-perca-de-vista-estas-dez-equipas-em-2027/1271917",
       "i": "https://www.zerozero.pt/img/noticias/917/imgS620I1271917T20261228163645.jpg",
@@ -1486,13 +1585,13 @@
       "c": "Cultura"
     },
     {
-      "t": "Michelin alvo de ciberataque que pode afetar serviços",
-      "l": "https://sicnoticias.pt/tecnologia/2027-01-01-michelin-alvo-de-ciberataque-que-pode-afetar-servicos-cdd70d28",
-      "i": "https://images.impresa.pt/sicnot/2021-01-06-RTS32EPB.JPG/1.91x1/mw-1200?outputFormat=jpeg",
-      "p": "2027-01-01T18:59:01.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
-      "n": "SIC Notícias",
-      "c": "Atualidade"
+      "t": "O grelhador elétrico de 2000W do Continente deixa os grelhados no ponto em qualquer altura do ano",
+      "l": "https://www.leak.pt/grelhador-eletrico-2000w-continente-bazarao/",
+      "i": "https://www.leak.pt/wp-content/uploads/2026/11/continente-ja-te-faz-as-compras-no-chatgpt-ate-com-uma-foto-ao-frigorifico-1.jpg",
+      "p": "2027-01-01T19:00:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
+      "n": "Leak",
+      "c": "Tek"
     },
     {
       "t": "Chips DDR5 caem quase 10%: a RAM vai ficar mais barata?",
@@ -1520,15 +1619,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
       "n": "ZeroZero",
       "c": "Desporto"
-    },
-    {
-      "t": "Trump faz escalar conflito comercial com Canadá: os norte-americanos também poderão pagar a fatura",
-      "l": "https://expresso.pt/internacional/america-do-norte/2027-01-01-trump-faz-escalar-conflito-comercial-com-canada-os-norte-americanos-tambem-poderao-pagar-a-fatura-d4e46354",
-      "i": "https://images.impresa.pt/expresso/2027-01-01-mark-carney-primeiro-ministro-do-canada-9965a981/1.91x1/mw-1200?outputFormat=jpeg",
-      "p": "2027-01-01T18:52:22.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=expresso.pt",
-      "n": "Expresso",
-      "c": "Atualidade"
     },
     {
       "t": "Anne Hathaway diz que está “tão disposta” em colaborar com Taylor Swift",
@@ -1567,15 +1657,6 @@
       "c": "Atualidade"
     },
     {
-      "t": "María Corina Machado apela a manifestações na Venezuela",
-      "l": "https://observador.pt/2027/01/01/maria-corina-machado-apela-a-manifestacoes-na-venezuela-para-exigir-eleicoes-em-2027/",
-      "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:104/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/28214028/48307008.jpg",
-      "p": "2027-01-01T18:47:20.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-      "n": "Observador",
-      "c": "Atualidade"
-    },
-    {
       "t": "Luz vai falhar de domingo a terça-feira em Portugal: Estas são as zonas do país mais afetadas",
       "l": "https://www.magazine-hd.com/apps/wp/luz-vai-falhar-domingo-terca-feira-portugal-zonas-pais-mais-afetadas/",
       "i": "",
@@ -1594,24 +1675,6 @@
       "c": "Desporto"
     },
     {
-      "t": "Gattuso explica saída da Fiorentina: «Contrataram o Nico González sem me dizerem nada»",
-      "l": "https://www.zerozero.pt/noticias/gattuso-explica-saida-da-fiorentina-contrataram-o-nico-gonzalez-sem-me-dizerem-nada/1299972",
-      "i": "https://www.zerozero.pt/img/noticias/972/imgS620I1299972T20270101174059.jpg",
-      "p": "2027-01-01T18:40:02.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
-      "n": "ZeroZero",
-      "c": "Desporto"
-    },
-    {
-      "t": "Ataques israelitas causam 19 mortos em Gaza: é o número mais alto desde a mudança de Governo em Israel",
-      "l": "https://expresso.pt/medio-oriente/2027-01-01-ataques-israelitas-causam-19-mortos-em-gaza-e-o-numero-mais-alto-desde-a-mudanca-de-governo-em-israel-740ce431",
-      "i": "https://images.impresa.pt/expresso/2027-01-01-edificios-destruidos-em-gaza-dd446fe2/1.91x1/mw-1200?outputFormat=jpeg",
-      "p": "2027-01-01T18:37:04.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=expresso.pt",
-      "n": "Expresso",
-      "c": "Atualidade"
-    },
-    {
       "t": "Vasco Botelho da Costa projeta ano de Â«alegrias e vitóriasÂ» para o Moreirense",
       "l": "https://www.abola.pt/noticias/vasco-botelho-da-costa-projeta-ano-de-alegrias-e-vitorias-para-o-moreirense-2027010118324826148",
       "i": "",
@@ -1619,6 +1682,15 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
       "n": "A Bola",
       "c": "Desporto"
+    },
+    {
+      "t": "IPTV: pagas? utilizadores começaram a fazer as próprias apps!",
+      "l": "https://www.leak.pt/iptv-pagas-utilizadores-comecaram-a-fazer-as-proprias-apps/",
+      "i": "https://www.leak.pt/wp-content/uploads/2026/09/iptv-scaled.jpg",
+      "p": "2027-01-01T18:30:09.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
+      "n": "Leak",
+      "c": "Tek"
     },
     {
       "t": "Filme de Ralph Fiennes (Harry Potter) vencedor dos Óscares já no Top dos Mais Vistos na HBO Max",
@@ -1657,6 +1729,15 @@
       "c": "Música"
     },
     {
+      "t": "A série não aprendeu com os filmes. Dumbledore tem 81 anos?",
+      "l": "https://www.leak.pt/a-serie-nao-aprendeu-com-os-filmes-dumbledore-tem-81-anos/",
+      "i": "https://www.leak.pt/wp-content/uploads/2026/03/harry-potterhbo.jpg",
+      "p": "2027-01-01T18:00:24.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
+      "n": "Leak",
+      "c": "Tek"
+    },
+    {
       "t": "Google aumenta preço do Pixel 11 Pro até 320 € em Portugal",
       "l": "https://www.maistecnologia.com/google-aumenta-preco-do-pixel-11-pro-ate-320-e-em-portugal/",
       "i": "",
@@ -1684,15 +1765,6 @@
       "c": "Desporto"
     },
     {
-      "t": "Abraços, sorrisos... e corredor da praxe: Benfica mostra regresso de Ivanovic",
-      "l": "https://www.abola.pt/video/abracos-sorrisos-e-corredor-da-praxe-benfica-mostra-regresso-de-ivanovic-2027010117374494220",
-      "i": "",
-      "p": "2027-01-01T17:39:24.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
-      "n": "A Bola",
-      "c": "Desporto"
-    },
-    {
       "t": "Os melhores e mais ultrajantes momentos do NYE de Andy Cohen e Anderson Cooper",
       "l": "https://www.rollingstone.com/tv-movies/tv-movie-news/andy-cohen-anderson-cooper-nye-best-outrageous-moments-1235687357/",
       "i": "",
@@ -1700,6 +1772,15 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=rollingstone.com",
       "n": "Rolling Stone",
       "c": "Música"
+    },
+    {
+      "t": "Via Láctea tem um novo mapa e revelou milhões de surpresas escondidas na nossa galáxia",
+      "l": "https://www.leak.pt/via-lactea-novo-mapa-gaia-esa/",
+      "i": "https://www.leak.pt/wp-content/uploads/2027/01/via-lactea-novo-mapa-revelou-3.jpg",
+      "p": "2027-01-01T17:15:00.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
+      "n": "Leak",
+      "c": "Tek"
     },
     {
       "t": "Transmissão ao vivo do Peach Bowl: como assistir ao jogo BYU x Georgia gratuitamente online",
@@ -1747,15 +1828,6 @@
       "c": "Música"
     },
     {
-      "t": "Mais um idoso com ordem de despejo em Lisboa: Bloco de Esquerda pede intervenção urgente de Moedas",
-      "l": "https://expresso.pt/poder-local/2027-01-01-mais-um-idoso-com-ordem-de-despejo-em-lisboa-bloco-de-esquerda-pede-intervencao-urgente-de-moedas-1d16c7d0",
-      "i": "https://images.impresa.pt/expresso/2027-01-01-patricia-robalo-veradora-do-livre-em-substituicao-e-carolina-serrao-vereadora-do-bloco-de-esquerda-927ab436/1.91x1/mw-1200?outputFormat=jpeg",
-      "p": "2027-01-01T16:53:24.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=expresso.pt",
-      "n": "Expresso",
-      "c": "Atualidade"
-    },
-    {
       "t": "De Sydney a Copacabana: as queimas de fogos mais lindas da virada para 2027",
       "l": "https://popnow.com.br/de-sydney-a-copacabana-queimas-de-fogos-virada-2027/",
       "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2027/01/sydney-1.jpg?resize=740%2C494&#038;ssl=1",
@@ -1774,25 +1846,7 @@
       "c": "Tek"
     },
     {
-      "t": "FC Porto: novidades nos convocados para o estágio de Tróia",
-      "l": "https://www.abola.pt/noticias/fc-porto-novidades-nos-convocados-para-o-estagio-de-troia-2027010116401410185",
-      "i": "",
-      "p": "2027-01-01T16:40:14.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
-      "n": "A Bola",
-      "c": "Desporto"
-    },
-    {
-      "t": "Griekspoor arrepende-se de romance falhado com tenista russa",
-      "l": "https://www.abola.pt/noticias/griekspoor-arrepende-se-de-romance-falhado-com-tenista-russa-2027010116205361544",
-      "i": "",
-      "p": "2027-01-01T16:34:18.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
-      "n": "A Bola",
-      "c": "Desporto"
-    },
-    {
-      "t": "Show de Réveillon de Londres presta homenagem a Dolly Parton e Bonnie Tyler",
+      "t": "Show de Ano Novo em Londres presta homenagem a Dolly Parton e Bonnie Tyler",
       "l": "https://www.rollingstone.com/music/music-news/london-new-years-eve-dolly-parton-bonnie-tyler-tribute-1235687344/",
       "i": "",
       "p": "2027-01-01T16:32:54.000Z",
@@ -1828,6 +1882,15 @@
       "c": "Música"
     },
     {
+      "t": "Â«Varandas voltou a cantar de galo e a mostrar aquela soberbaÂ»",
+      "l": "https://www.abola.pt/noticias/varandas-voltou-a-cantar-de-galo-e-a-mostrar-aquela-soberba-2027010115545753709",
+      "i": "",
+      "p": "2027-01-01T15:58:36.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
+      "n": "A Bola",
+      "c": "Desporto"
+    },
+    {
       "t": "A piada homofóbica de Dave Chappelle sobre o noivado de Andy Cohen fracassa",
       "l": "https://www.rollingstone.com/tv-movies/tv-movie-news/dave-chappelle-andy-cohen-engagement-joke-new-years-eve-1235687339/",
       "i": "",
@@ -1855,6 +1918,15 @@
       "c": "Música"
     },
     {
+      "t": "Cazaques voltam Ã carga por Zicky Té em plena fase decisiva da recuperação",
+      "l": "https://www.abola.pt/noticias/cazaques-voltam-a-carga-por-zicky-te-em-plena-fase-decisiva-da-recuperacao-2027010115335596071",
+      "i": "",
+      "p": "2027-01-01T15:41:05.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
+      "n": "A Bola",
+      "c": "Desporto"
+    },
+    {
       "t": "Estes jogos para a PS5 custam mais de 50€, mas estão a menos de 15 na Action",
       "l": "https://4gnews.pt/estes-jogos-para-a-ps5-custam-mais-de-50-mas-estao-a-menos-de-15-na-action/",
       "i": "https://cdn.4gnews.pt/imagens/estes-jogos-para-a-playstation-5-custam-mais-de-50-euros-mas-estao-a-menos-de-15-na-action-og.jpg",
@@ -1862,6 +1934,15 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=4gnews.pt",
       "n": "4gnews",
       "c": "Tek"
+    },
+    {
+      "t": "Villas-Boas sobre o futebol português: Â«De obstáculos, passámos a tentáculosÂ»",
+      "l": "https://www.abola.pt/noticias/villas-boas-sobre-o-futebol-portugues-de-obstaculos-passamos-a-tentaculos-2027010115183903822",
+      "i": "",
+      "p": "2027-01-01T15:27:23.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
+      "n": "A Bola",
+      "c": "Desporto"
     },
     {
       "t": "Louis Pérez, compositor e multiinstrumentista vencedor do Grammy de Los Lobos, morto aos 73 anos",
@@ -1981,6 +2062,15 @@
       "c": "Cultura"
     },
     {
+      "t": "Toni Borevkovic dá boas-vindas a 2027 e antecipa Â«jogo especialÂ»",
+      "l": "https://www.abola.pt/noticias/toni-borevkovic-da-boas-vindas-a-2027-e-antecipa-jogo-especial-2027010114425428292",
+      "i": "",
+      "p": "2027-01-01T14:53:09.000Z",
+      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
+      "n": "A Bola",
+      "c": "Desporto"
+    },
+    {
       "t": "Grécia proíbe redes sociais a menores de 15 anos",
       "l": "https://www.maistecnologia.com/grecia-proibe-redes-sociais-a-menores-de-15-anos/",
       "i": "",
@@ -2051,15 +2141,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=tek.sapo.pt",
       "n": "Tek Sapo",
       "c": "Tek"
-    },
-    {
-      "t": "Benfica emite comunicado depois das palavras de Paulo Fonseca sobre BTV",
-      "l": "https://www.abola.pt/noticias/benfica-emite-comunicado-depois-das-palavras-de-paulo-fonseca-sobre-btv-2027010114075063720",
-      "i": "",
-      "p": "2027-01-01T14:07:50.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
-      "n": "A Bola",
-      "c": "Desporto"
     },
     {
       "t": "Não há telemóveis nesta lista dos meus gadgets favoritos de 2026",
@@ -2152,15 +2233,6 @@
       "c": "Desporto"
     },
     {
-      "t": "As botas em verniz da Zilian que combinam com tudo estão a metade do preço",
-      "l": "https://www.nit.pt/compras/lojas-e-marcas/as-botas-em-verniz-da-zilian-que-combinam-com-tudo-estao-a-metade-do-preco",
-      "i": "https://zilian.com/cdn/shop/files/601375_902_2.jpg?v=1794923856&width=1400",
-      "p": "2027-01-01T12:24:35.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
-      "n": "NiT",
-      "c": "Cultura"
-    },
-    {
       "t": "Este armário acabou com a confusão no meu escritório: Flexispot Tulip CB10",
       "l": "https://4gnews.pt/flexispot-tulip-cb10-movel-home-office-opiniao/",
       "i": "https://cdn.4gnews.pt/imagens/flexispot-tulip-cb10-movel-home-office-opiniao-og.jpg",
@@ -2177,24 +2249,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
       "n": "NME",
       "c": "Música"
-    },
-    {
-      "t": "&#8220;Harry Potter&#8221; e 12 minutos de espetáculo. As imagens do Ano Novo no Rio de Janeiro",
-      "l": "https://www.nit.pt/fora-de-casa/viagens/harry-potter-e-12-minutos-de-espetaculo-as-imagens-do-ano-novo-no-rio-de-janeiro",
-      "i": "",
-      "p": "2027-01-01T11:10:22.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
-      "n": "NiT",
-      "c": "Cultura"
-    },
-    {
-      "t": "Os amigos de infância que abriram um refúgio mesmo ao lado dos Passadiços do Mondego",
-      "l": "https://www.nit.pt/fora-de-casa/turismos-rurais-e-hoteis/os-amigos-de-infancia-que-abriram-um-refugio-guilherme-mesmo-ao-lado-dos-passadicos-do-mondego",
-      "i": "",
-      "p": "2027-01-01T11:00:59.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
-      "n": "NiT",
-      "c": "Cultura"
     },
     {
       "t": "Os 32 melhores jogos grátis para PC em 2027",
@@ -2222,15 +2276,6 @@
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
       "n": "RTP Desporto",
       "c": "Desporto"
-    },
-    {
-      "t": "O grande espetáculo de fogo de artifício que iluminou o Funchal durante 8 minutos",
-      "l": "https://www.nit.pt/fora-de-casa/na-cidade/o-grande-espetaculo-de-fogo-de-artificio-que-iluminou-o-funchal-durante-8-minutos",
-      "i": "",
-      "p": "2027-01-01T10:22:28.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
-      "n": "NiT",
-      "c": "Cultura"
     },
     {
       "t": "Novo regulamento da Lei da Nacionalidade entra em vigor com regras mais apertadas",
@@ -2325,7 +2370,7 @@
     {
       "t": "Harry Potter: terceiro episódio da série da HBO será o mais curto até agora",
       "l": "https://popnow.com.br/harry-potter-terceiro-episodio-da-serie-da-hbo-sera-o-mais-curto-ate-agora/",
-      "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/IMG_0977.webp?resize=150%2C150&ssl=1",
+      "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/capa-3-1.jpg?resize=150%2C150&ssl=1",
       "p": "2027-01-01T01:40:55.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=popnow.com.br",
       "n": "PopNow",
@@ -2338,42 +2383,6 @@
       "p": "2027-01-01T01:37:41.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=popnow.com.br",
       "n": "PopNow",
-      "c": "Música"
-    },
-    {
-      "t": "Resposta e dicas do Wordle de hoje para #2022 em 1º de janeiro",
-      "l": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
-      "i": "https://www.nme.com/wp-content/uploads/2023/10/Wordle-credit-Jakub-PorzyckiNurPhoto-via-Getty@2000x1270.jpg",
-      "p": "2027-01-01T00:01:34.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
-      "n": "NME",
-      "c": "Música"
-    },
-    {
-      "t": "Respostas e dicas de ‘Conexões’ para hoje, 1º de janeiro",
-      "l": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
-      "i": "https://www.nme.com/wp-content/uploads/2023/12/NYT-Connections-answers-and-hints.jpg",
-      "p": "2027-01-01T00:00:27.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
-      "n": "NME",
-      "c": "Música"
-    },
-    {
-      "t": "Resposta Globle hoje – aqui está a resposta e dicas para 1º de janeiro",
-      "l": "https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991",
-      "i": "https://www.nme.com/wp-content/uploads/2024/01/globle@2000x1270.jpg",
-      "p": "2027-01-01T00:00:17.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
-      "n": "NME",
-      "c": "Música"
-    },
-    {
-      "t": "Resposta estruturada hoje – aqui está a solução para 1º de janeiro",
-      "l": "https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186",
-      "i": "https://www.nme.com/wp-content/uploads/2022/03/Framed-header-1.jpg",
-      "p": "2027-01-01T00:00:09.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
-      "n": "NME",
       "c": "Música"
     },
     {
@@ -2860,15 +2869,6 @@
       "p": "2026-12-30T23:30:59.000Z",
       "fav": "https://www.google.com/s2/favicons?sz=128&domain=news.theurbanmusicscene.com",
       "n": "The Urban Music Scene",
-      "c": "Música"
-    },
-    {
-      "t": "Assista Tinashe Make Popstar em novo minidocumentário",
-      "l": "https://pitchfork.com/story/watch-tinashe-make-popstar-in-new-mini-documentary/",
-      "i": "https://media.pitchfork.com/photos/6b357184d0f1a84f5ab56628/master/pass/tinashemakingvideo.png",
-      "p": "2026-12-30T21:27:25.000Z",
-      "fav": "https://www.google.com/s2/favicons?sz=128&domain=pitchfork.com",
-      "n": "Pitchfork",
       "c": "Música"
     },
     {
@@ -3979,7 +3979,7 @@
       "c": "Música"
     },
     {
-      "t": "Muni Long junta-se a Bien em ‘I’ll Be Okay (Pt. 2)’",
+      "t": "Muni Long se junta a Bien em ‘I’ll Be Okay (Pt. 2)’",
       "l": "https://ratedrnb.com/2026/12/bien-muni-long-ill-be-okay-pt-2/",
       "i": "",
       "p": "2026-12-14T22:29:15.000Z",
@@ -4048,7 +4048,52 @@
       "categoria": "Atualidade",
       "artigos": [
         {
-          "t": "Irão retalia com mísseis após ataque dos EUA e Israel",
+          "t": "Ministério dos Negócios Estrangeiros em contacto com embaixadas para \"acompanhar cidadãos portugueses\"",
+          "l": "https://sicnoticias.pt/mundo/2027-01-02-ministerio-dos-negocios-estrangeiros-em-contacto-com-embaixadas-para-acompanhar-cidadaos-portugueses-87919f27",
+          "i": "https://images.impresa.pt/sicnot/2027-01-02-intersecao-de-misseis-no-conflito-entre-o-irao-e-os-eua-israel-7311a3d6/1.91x1/mw-1200?outputFormat=jpeg",
+          "p": "2027-01-02T01:12:23.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
+          "n": "SIC Notícias",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Livre saúda Seguro por referência à Constituição perante risco de revisão à direita",
+          "l": "https://sicnoticias.pt/pais/2027-01-02-livre-sauda-seguro-por-referencia-a-constituicao-perante-risco-de-revisao-a-direita-6cbe51e7",
+          "i": "https://images.impresa.pt/sicnot/2026-10-27-isabel-mendes-lopes-1342bdb9/1.91x1/mw-1200?outputFormat=jpeg",
+          "p": "2027-01-02T00:55:42.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
+          "n": "SIC Notícias",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Ventura acusa Seguro de \"contínua incapacidade\" de apresentar soluções",
+          "l": "https://sicnoticias.pt/pais/2027-01-02-ventura-acusa-seguro-de-continua-incapacidade-de-apresentar-solucoes-e4f46030",
+          "i": "https://images.impresa.pt/sicnot/2026-12-29-andre-ventura-chega-4b1e3da0/1.91x1/mw-1200?outputFormat=jpeg",
+          "p": "2027-01-02T00:53:55.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
+          "n": "SIC Notícias",
+          "c": "Atualidade"
+        },
+        {
+          "t": "BE lamenta silêncio de Seguro sobre Governo que \"tira o tapete\" aos portugueses",
+          "l": "https://sicnoticias.pt/pais/2027-01-02-be-lamenta-silencio-de-seguro-sobre-governo-que-tira-o-tapete-aos-portugueses-97006683",
+          "i": "https://images.impresa.pt/sicnot/2026-12-28-catarina-martins-bloco-de-esquerda-ab729869/1.91x1/mw-1200?outputFormat=jpeg",
+          "p": "2027-01-02T00:51:38.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
+          "n": "SIC Notícias",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Primeiro-ministro britânico tentou demover Trump de uma ação militar contra Irão",
+          "l": "https://sicnoticias.pt/mundo/2027-01-02-primeiro-ministro-britanico-tentou-demover-trump-de-uma-acao-militar-contra-irao-83a676ff",
+          "i": "https://images.impresa.pt/sicnot/2026-10-12-andy-burnham-96b64124/1.91x1/mw-1200?outputFormat=jpeg",
+          "p": "2027-01-02T00:27:06.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
+          "n": "SIC Notícias",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Irão retalia: Várias explosões ouvidas em Telavive e Jerusalém com a interceção de mísseis",
           "l": "https://sicnoticias.pt/especiais/tensao-eua-irao/2027-01-01-irao-retalia-com-misseis-apos-ataque-dos-eua-e-israel-1c15686c",
           "i": "https://images.impresa.pt/sicnot/2027-01-01-ataque-contra-jerusalem-7d65a31b/1.91x1/mw-1200?outputFormat=jpeg",
           "p": "2027-01-01T23:41:45.000Z",
@@ -4084,55 +4129,10 @@
           "c": "Atualidade"
         },
         {
-          "t": "EUA lançam ataque com mísseis, aviões e drones contra Irão",
+          "t": "Ataque conjunto dos EUA e Israel contra Irão causou pelo menos dois mortos e dezenas de feridos",
           "l": "https://sicnoticias.pt/mundo/2027-01-01-tres-explosoes-ouvidas-em-mashhad-no-irao-8112ce43",
           "i": "https://images.impresa.pt/sicnot/2027-01-01-ataque-contra-o-irao-3fe1373a/1.91x1/mw-1200?outputFormat=jpeg",
           "p": "2027-01-01T22:36:04.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
-          "n": "SIC Notícias",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Habitação em chamas deixa três desalojados em Évora",
-          "l": "https://sicnoticias.pt/pais/2027-01-01-habitacao-em-chamas-deixa-tres-desalojados-em-evora-5166b9e5",
-          "i": "https://images.impresa.pt/sicnot/2023-05-20-Carro-bombeiros.jpg-c669ed43/1.91x1/mw-1200?outputFormat=jpeg",
-          "p": "2027-01-01T21:54:53.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
-          "n": "SIC Notícias",
-          "c": "Atualidade"
-        },
-        {
-          "t": "\"Não é aceitável trabalhar e ser pobre\": o raio-x de Seguro e as preocupações na mensagem de Ano Novo",
-          "l": "https://sicnoticias.pt/pais/2027-01-01-antonio-jose-seguro-defende-que-portugal-nao-pode-continuar-a-adiar-respostas-da19b168",
-          "i": "https://images.impresa.pt/sicnot/2026-12-23-antonio-jose-seguro-750d8496/1.91x1/mw-1200?outputFormat=jpeg",
-          "p": "2027-01-01T21:03:22.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
-          "n": "SIC Notícias",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Homem detido em Bragança por agredir outro com arma branca na passagem de ano",
-          "l": "https://sicnoticias.pt/pais/2027-01-01-homem-detido-em-braganca-por-agredir-outro-com-arma-branca-na-passagem-de-ano-53c2fd41",
-          "i": "https://images.impresa.pt/sicnot/2024-04-23-algemas-af22f033/1.91x1/mw-1200?outputFormat=jpeg",
-          "p": "2027-01-01T19:09:02.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
-          "n": "SIC Notícias",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Novo ano, novos valores: tudo o que muda nos apoios sociais em Portugal",
-          "l": "https://sicnoticias.pt/economia/2027-01-01-novo-ano-novos-valores-tudo-o-que-muda-nos-apoios-sociais-em-portugal-509f4605",
-          "i": "https://images.impresa.pt/sicnot/2026-12-07-seguranca-social.jpg-9e56556f-1/1.91x1/mw-1200?outputFormat=jpeg",
-          "p": "2027-01-01T19:00:48.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
-          "n": "SIC Notícias",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Michelin alvo de ciberataque que pode afetar serviços",
-          "l": "https://sicnoticias.pt/tecnologia/2027-01-01-michelin-alvo-de-ciberataque-que-pode-afetar-servicos-cdd70d28",
-          "i": "https://images.impresa.pt/sicnot/2021-01-06-RTS32EPB.JPG/1.91x1/mw-1200?outputFormat=jpeg",
-          "p": "2027-01-01T18:59:01.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=sicnoticias.pt",
           "n": "SIC Notícias",
           "c": "Atualidade"
@@ -4144,91 +4144,91 @@
       "categoria": "Atualidade",
       "artigos": [
         {
-          "t": "A primeira mensagem de Ano Novo de Seguro nas entrelinhas",
-          "l": "https://observador.pt/especiais/os-consensos-duradouros-a-estabilidade-e-o-retrato-do-pais-que-tem-limites-a-primeira-mensagem-de-ano-novo-de-seguro-nas-entrelinhas/",
-          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:3000:1684:nowe:0:88/q:70/plain/https://s3.observador.pt/wp-content/uploads/2027/01/01191743/261230-prajs-arn-0190-09023.jpg",
-          "p": "2027-01-01T22:13:07.000Z",
+          "t": "Mais intensa e ainda sem fim. Trump retoma guerra do Irão",
+          "l": "https://observador.pt/especiais/mais-intensa-e-sem-fim-a-vista-trump-e-eisenkot-retomam-guerra-do-irao-e-tentaram-matar-lider-supremo/",
+          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2300:nowe:0:333/q:70/plain/https://s3.observador.pt/wp-content/uploads/2027/01/02034952/gettyimages-2311928636-scaled.jpg",
+          "p": "2027-01-02T04:33:35.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
           "n": "Observador",
           "c": "Atualidade"
         },
         {
-          "t": "Seguro dá estabilidade, mas exige \"compromissos duradouros\"",
-          "l": "https://observador.pt/2027/01/01/seguro-garante-estabilidade-mas-faz-retrato-critico-do-pais-e-exige-compromissos-duradouros/",
-          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:3000:1683:nowe:0:144/q:70/plain/https://s3.observador.pt/wp-content/uploads/2027/01/01191741/261230-prajs-arn-0071-08904.jpg",
-          "p": "2027-01-01T21:10:03.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-          "n": "Observador",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Gil Mendes da Costa: “Um rei Viking morreu mordido por um...",
-          "l": "https://observador.pt/programas/convidado-extra/gil-mendes-da-costa-um-rei-viking-morreu-mordido-por-uma-cabeca-que-decapitara/",
-          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2021/04/13105535/770-podcast-convidado-extra.jpg",
-          "p": "2027-01-01T20:13:41.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
-          "n": "Observador",
-          "c": "Atualidade"
-        },
-        {
-          "t": "20h. França. Depressão Éric deixa 550 mil pessoas sem luz",
-          "l": "https://observador.pt/programas/noticiario/as-noticias-das-20h-2125/",
+          "t": "1h. Irão. Eisenkot quer \"nova realidade\" no Médio Oriente",
+          "l": "https://observador.pt/programas/noticiario/1h-irao-eisenkot-quer-nova-realidade-no-medio-oriente/",
           "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-          "p": "2027-01-01T20:12:16.000Z",
+          "p": "2027-01-02T01:54:30.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
           "n": "Observador",
           "c": "Atualidade"
         },
         {
-          "t": "2026 foi incrível e 2027 vai ser ainda melhor",
-          "l": "https://observador.pt/newsletters/observadores-premium/2026-foi-incrivel-e-2027-vai-ser-ainda-melhor-os-numeros-do-nosso-ano/",
-          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1540:866:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2021/06/25121013/obs-16x9-1.png",
-          "p": "2027-01-01T19:51:17.000Z",
+          "t": "Tão amigos que eles são. Toyota fornece híbridos à Nissan",
+          "l": "https://observador.pt/2027/01/02/tao-amigos-que-eles-sao-toyota-fornece-hibridos-a-nissan/",
+          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2048:1151:nowe:0:192/q:70/plain/https://s3.observador.pt/wp-content/uploads/2027/01/02013207/nissan-quasqai-e-power.webp",
+          "p": "2027-01-02T01:43:47.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
           "n": "Observador",
           "c": "Atualidade"
         },
         {
-          "t": "Michelin vítima de ciberataque que pode afetar serviços",
-          "l": "https://observador.pt/2027/01/01/michelin-vitima-de-ciberataque-que-pode-afetar-servicos/",
-          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:158/q:70/plain/https://s3.observador.pt/wp-content/uploads/2022/06/28104756/27455154.jpg",
-          "p": "2027-01-01T19:42:19.000Z",
+          "t": "Eisenkot diz que operação militar no Irão \"pode ser longa\"",
+          "l": "https://observador.pt/2027/01/02/eisenkot-diz-que-irao-estava-a-acelerar-capacidades-nucleares-e-que-operacao-militar-pode-ser-longa/",
+          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:211/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/26195455/48324917.jpg",
+          "p": "2027-01-02T01:26:13.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
           "n": "Observador",
           "c": "Atualidade"
         },
         {
-          "t": "19h. Donald Trump falou com Eisenkot sobre o Irão",
-          "l": "https://observador.pt/programas/noticiario/as-noticias-das-19h-2265/",
+          "t": "Como Trump justificou o ataque ao Irão",
+          "l": "https://observador.pt/2027/01/02/trump-ataca-irao-como-raramente-se-viu-na-era-militar-moderna-tinha-o-dever-absoluto-de-agir-justifica-presidente-dos-eua/",
+          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1570:881:nowe:144:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/11/16182624/48139769.jpg",
+          "p": "2027-01-02T00:56:27.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+          "n": "Observador",
+          "c": "Atualidade"
+        },
+        {
+          "t": "00h. Irão. Líder supremo terá sido um dos alvos dos ataques",
+          "l": "https://observador.pt/programas/noticiario/00h-irao-lider-supremo-tera-sido-um-dos-alvos-dos-ataques/",
           "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-          "p": "2027-01-01T19:13:51.000Z",
+          "p": "2027-01-02T00:30:28.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
           "n": "Observador",
           "c": "Atualidade"
         },
         {
-          "t": "Avalanches nos Himalaias matam pelo menos 72 pessoas",
-          "l": "https://observador.pt/2027/01/01/avalanche-em-aldeias-nos-himalaias-matou-pelo-menos-78-pessoas-danos-a-rede-de-comunicacao-e-estradas-impediram-contacto-com-as-autoridades/",
-          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1200:673:nowe:0:91/q:70/plain/https://s3.observador.pt/wp-content/uploads/2027/01/01185215/48367611.jpg",
-          "p": "2027-01-01T19:10:26.000Z",
+          "t": "23h. Estados Unidos e Israel atacam Irão",
+          "l": "https://observador.pt/programas/noticiario/23h-estados-unidos-e-israel-atacam-irao/",
+          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+          "p": "2027-01-02T00:27:58.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
           "n": "Observador",
           "c": "Atualidade"
         },
         {
-          "t": "Musiala, o jogador do futuro que se tornou refém do presente",
-          "l": "https://observador.pt/especiais/recordes-brexit-e-uma-disfuncao-neurologica-que-colocou-tudo-em-xeque-quem-e-musiala-o-jogador-do-futuro-que-se-tornou-refem-do-presente/",
-          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1500:842:nowe:0:133/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/18160709/musiala-1.jpg",
-          "p": "2027-01-01T19:03:58.000Z",
+          "t": "22h. Mensagem Ano Novo PR. PSD admite \"desafios importantes\"",
+          "l": "https://observador.pt/programas/noticiario/22h-mensagem-ano-novo-pr-psd-admite-desafios-importantes/",
+          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+          "p": "2027-01-02T00:25:55.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
           "n": "Observador",
           "c": "Atualidade"
         },
         {
-          "t": "María Corina Machado apela a manifestações na Venezuela",
-          "l": "https://observador.pt/2027/01/01/maria-corina-machado-apela-a-manifestacoes-na-venezuela-para-exigir-eleicoes-em-2027/",
-          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:104/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/28214028/48307008.jpg",
-          "p": "2027-01-01T18:47:20.000Z",
+          "t": "O Woke 1 foi de loucos. O Woke 2 está a ser de birutas",
+          "l": "https://observador.pt/opiniao/o-woke-1-foi-de-loucos-o-woke-2-esta-a-ser-de-birutas/",
+          "i": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A2124%3A2124%3Anowe%3A955%3A75%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F04%2F23151538%2Fjporfirio-retratos-redacao-2026-01-81-scaled.jpg",
+          "p": "2027-01-02T00:25:24.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
+          "n": "Observador",
+          "c": "Atualidade"
+        },
+        {
+          "t": "21h. Mensagem de Ano Novo do Presidente da República",
+          "l": "https://observador.pt/programas/noticiario/21h-mensagem-de-ano-novo-do-presidente-da-republica/",
+          "i": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+          "p": "2027-01-02T00:24:58.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=observador.pt",
           "n": "Observador",
           "c": "Atualidade"
@@ -4240,91 +4240,91 @@
       "categoria": "Atualidade",
       "artigos": [
         {
+          "t": "IL acusa Seguro de falar dos problemas do país, mas sem apresentar soluções",
+          "l": "https://rr.pt/noticia/politica/2027/01/02/il-acusa-seguro-de-falar-dos-problemas-do-pais-mas-sem-apresentar-solucoes/499624/?utm_medium=rss",
+          "i": "https://images.rr.pt/mariana-leitao-presidente-do-iniciativa-liberal-22-outubro-de-2026-foto-ricardo-fortunato-renascenca-116346b94_standard.jpg",
+          "p": "2027-01-02T01:10:46.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+          "n": "Renascença",
+          "c": "Atualidade"
+        },
+        {
+          "t": "CDS salienta referência de Seguro à estabilidade e critica PS e Chega por \"coligação negativa\"",
+          "l": "https://rr.pt/noticia/politica/2027/01/02/cds-salienta-referencia-de-seguro-a-estabilidade-e-critica-ps-e-chega-por-coligacao-negativa/499622/?utm_medium=rss",
+          "i": "https://images.rr.pt/vasco-becker-weinberg-jurista-e-antigo-eurodeputado-do-cds-pp-foto-ricardo-fortunato-rr-48782bd77_standard.jpg",
+          "p": "2027-01-02T01:06:40.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+          "n": "Renascença",
+          "c": "Atualidade"
+        },
+        {
+          "t": "BE lamenta silêncio de Seguro sobre Governo que \"tira o tapete\" aos portugueses",
+          "l": "https://rr.pt/noticia/politica/2027/01/02/be-lamenta-silencio-de-seguro-sobre-governo-que-tira-o-tapete-aos-portugueses/499623/?utm_medium=rss",
+          "i": "https://images.rr.pt/4636480516320948de3a_standard.JPG",
+          "p": "2027-01-02T01:01:36.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+          "n": "Renascença",
+          "c": "Atualidade"
+        },
+        {
+          "t": "EUA usam a \"Mãe de todas as bombas\" contra o Irão",
+          "l": "https://rr.pt/noticia/mundo/2027/01/02/eua-usam-a-mae-de-todas-as-bombas-contra-o-irao/499621/?utm_medium=rss",
+          "i": "https://images.rr.pt/gbu-43-b-moab7856bea0_standard.jpg",
+          "p": "2027-01-02T00:44:34.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+          "n": "Renascença",
+          "c": "Atualidade"
+        },
+        {
+          "t": "MNE acompanha situação dos portugueses no Irão e em Israel",
+          "l": "https://rr.pt/noticia/mundo/2027/01/02/mne-acompanha-situacao-dos-portugueses-no-irao-e-em-israel/499620/?utm_medium=rss",
+          "i": "https://images.rr.pt/482610822060aeb8723f_standard.JPG",
+          "p": "2027-01-02T00:24:01.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+          "n": "Renascença",
+          "c": "Atualidade"
+        },
+        {
+          "t": "​Aiatolá Mojtaba Khamenei terá sido alvo de ataque dos EUA e de Israel",
+          "l": "https://rr.pt/noticia/mundo/2027/01/02/aiatola-mojtaba-khamenei-tera-sido-alvo-de-ataque-dos-eua-e-de-israel/499619/?utm_medium=rss",
+          "i": "https://images.rr.pt/rede-x64460820_standard.jpeg",
+          "p": "2027-01-02T00:04:08.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+          "n": "Renascença",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Democratas prometem travar guerra de Trump contra o Irão",
+          "l": "https://rr.pt/noticia/mundo/2027/01/02/democratas-prometem-travar-guerra-de-trump-contra-o-irao/499618/?utm_medium=rss",
+          "i": "https://images.rr.pt/482425641518824bed10_standard.jpg",
+          "p": "2027-01-01T23:57:52.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+          "n": "Renascença",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Israel preparado para \"esforço prolongado\" contra o Irão",
+          "l": "https://rr.pt/noticia/mundo/2027/01/02/israel-preparado-para-esforco-prolongado-contra-o-irao/499617/?utm_medium=rss",
+          "i": "https://images.rr.pt/483249282077862085cf_standard.jpg",
+          "p": "2027-01-01T23:51:47.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+          "n": "Renascença",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Treinador do Sporting critica transmissão da BTV, Benfica \"repudia\"",
+          "l": "https://rr.pt/bola-branca/noticia/benfica/2027/01/01/treinador-do-sporting-critica-transmissao-da-btv-benfica-repudia/499616/?utm_medium=rss",
+          "i": "https://images.rr.pt/483581451986fd8bae89_standard.jpg",
+          "p": "2027-01-01T22:59:48.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
+          "n": "Renascença",
+          "c": "Atualidade"
+        },
+        {
           "t": "​Reforço de Ano Novo: Ivanovic regressa ao Benfica",
           "l": "https://rr.pt/bola-branca/noticia/benfica/2027/01/01/reforco-de-ano-novo-ivanovic-regressa-ao-benfica/499612/?utm_medium=rss",
           "i": "https://images.rr.pt/ivanovic-benfica2469e77d_standard.jpg",
           "p": "2027-01-01T22:08:49.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-          "n": "Renascença",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Estabilidade política deve-se \"única e simplesmente\" ao PS",
-          "l": "https://rr.pt/noticia/politica/2027/01/01/estabilidade-politica-deve-se-unica-e-simplesmente-ao-ps/499614/?utm_medium=rss",
-          "i": "https://images.rr.pt/468412511438d96748df_standard.jpg",
-          "p": "2027-01-01T22:07:10.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-          "n": "Renascença",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Trump confirma ataques ao Irão e ameaça destruir infraestruturas energéticas iranianas",
-          "l": "https://rr.pt/noticia/mundo/2027/01/01/trump-confirma-ataques-ao-irao-e-ameaca-destruir-infraestruturas-energeticas-iranianas/499611/?utm_medium=rss",
-          "i": "https://images.rr.pt/46863496237978c28658_standard.jpg",
-          "p": "2027-01-01T22:02:19.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-          "n": "Renascença",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Ventura acusa Seguro de \"contínua incapacidade\" de apresentar soluções concretas",
-          "l": "https://rr.pt/noticia/politica/2027/01/01/ventura-acusa-seguro-de-continua-incapacidade-de-apresentar-solucoes-concretas/499610/?utm_medium=rss",
-          "i": "https://images.rr.pt/480772918319ceaf699c_standard.jpg",
-          "p": "2027-01-01T21:44:47.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-          "n": "Renascença",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Livre saúda referência de Seguro à Constituição perante risco de revisão à direita",
-          "l": "https://rr.pt/noticia/politica/2027/01/01/livre-sauda-referencia-de-seguro-a-constituicao-perante-risco-de-revisao-a-direita/499609/?utm_medium=rss",
-          "i": "https://images.rr.pt/20260708-sao-bento-a-sexta-isabel-mendes-lopes-foto-goncalo-costa-renascenca-315915fe0_standard.jpg",
-          "p": "2027-01-01T21:36:08.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-          "n": "Renascença",
-          "c": "Atualidade"
-        },
-        {
-          "t": "PSD considera mensagem de Ano Novo do Presidente da República \"agregadora\" e \"exigente\"",
-          "l": "https://rr.pt/noticia/politica/2027/01/01/psd-considera-mensagem-de-ano-novo-do-presidente-da-republica-agregadora-e-exigente/499608/?utm_medium=rss",
-          "i": "https://images.rr.pt/4613909513682bc31d83_standard.JPG",
-          "p": "2027-01-01T21:27:21.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-          "n": "Renascença",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Incendiados 821 carros em França durante a passagem de ano e 552 pessoas foram detidas",
-          "l": "https://rr.pt/noticia/mundo/2027/01/01/incendiados-821-carros-em-franca-durante-a-passagem-de-ano-e-552-pessoas-foram-detidas/499607/?utm_medium=rss",
-          "i": "https://images.rr.pt/4836604238784b98278e_standard.jpg",
-          "p": "2027-01-01T21:14:59.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-          "n": "Renascença",
-          "c": "Atualidade"
-        },
-        {
-          "t": "PCP diz que é preciso romper com consensos de direita após mensagem de Seguro",
-          "l": "https://rr.pt/noticia/politica/2027/01/01/pcp-diz-que-e-preciso-romper-com-consensos-de-direita-apos-mensagem-de-seguro/499606/?utm_medium=rss",
-          "i": "https://images.rr.pt/bandeira-cdu-foto-ricardo-fortunato-rr14091a46_standard.jpg",
-          "p": "2027-01-01T21:04:38.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-          "n": "Renascença",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Ucrânia: Trégua de Ano Novo chega ao fim e Kiev entra novamente em alerta",
-          "l": "https://rr.pt/noticia/mundo/2027/01/01/ucrania-tregua-de-ano-novo-chega-ao-fim-e-kiev-entra-novamente-em-alerta/499603/?utm_medium=rss",
-          "i": "https://images.rr.pt/48222377206670b6d26b_standard.jpg",
-          "p": "2027-01-01T20:37:09.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
-          "n": "Renascença",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Euromilhões: veja a chave desta sexta-feira",
-          "l": "https://rr.pt/noticia/vida/2027/01/01/euromilhoes-veja-a-chave-desta-sexta-feira/499601/?utm_medium=rss",
-          "i": "https://images.rr.pt/ae8a959110068fa4_standard.jpg",
-          "p": "2027-01-01T20:19:46.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=rr.pt",
           "n": "Renascença",
           "c": "Atualidade"
@@ -4729,24 +4729,6 @@
           "c": "Tek"
         },
         {
-          "t": "As pensões vão subir em janeiro e a maioria dos reformados tem direito ao maior aumento",
-          "l": "https://www.leak.pt/pensoes-aumento-janeiro-2027-escaloes/",
-          "i": "https://www.leak.pt/wp-content/uploads/2026/09/apoio3.jpg",
-          "p": "2027-01-01T23:39:00.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
-          "n": "Leak",
-          "c": "Tek"
-        },
-        {
-          "t": "Aumento das pensões em 2027: 90% dos reformados vão receber mais e já há contas",
-          "l": "https://www.leak.pt/aumento-pensoes-2027-reformados/",
-          "i": "https://www.leak.pt/wp-content/uploads/2026/12/iva-zero-2027.jpg",
-          "p": "2027-01-01T23:38:55.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
-          "n": "Leak",
-          "c": "Tek"
-        },
-        {
           "t": "Aumento das pensões: quando é que recebes o valor mais alto em 2027",
           "l": "https://www.leak.pt/aumento-pensoes-2027-pagamento-janeiro/",
           "i": "https://www.leak.pt/wp-content/uploads/2026/12/pensoes-2027-dinheiro.jpg",
@@ -4756,55 +4738,73 @@
           "c": "Tek"
         },
         {
-          "t": "Pensão 2027: faz já a conta ao teu aumento",
-          "l": "https://www.leak.pt/pensao-2027-faz-a-conta-ao-teu-aumento/",
-          "i": "https://www.leak.pt/wp-content/uploads/2026/09/apoio3.jpg",
-          "p": "2027-01-01T23:38:21.000Z",
+          "t": "O IVA zero nos alimentos ainda não chegou ao supermercado e pode nem chegar",
+          "l": "https://www.leak.pt/iva-zero-alimentos-2027-regressa/",
+          "i": "https://www.leak.pt/wp-content/uploads/2026/12/iva-zero-2027.jpg",
+          "p": "2027-01-01T23:34:00.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
           "n": "Leak",
           "c": "Tek"
         },
         {
-          "t": "Complemento solidário para idosos: vai subir para 720 euros",
-          "l": "https://www.leak.pt/complemento-solidario-idosos-720-euros-2027/",
-          "i": "https://www.leak.pt/wp-content/uploads/2026/10/irsdinheiro.avif",
-          "p": "2027-01-01T23:37:56.000Z",
+          "t": "Ter Netflix e companhia vai pesar na carteira em 2027 e convém fazeres já as contas",
+          "l": "https://www.leak.pt/streaming-precos-2027-netflix-poupar/",
+          "i": "https://www.leak.pt/wp-content/uploads/2026/08/streaming.jpg",
+          "p": "2027-01-01T21:00:00.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
           "n": "Leak",
           "c": "Tek"
         },
         {
-          "t": "Pensão de 1000 euros em 2027: quanto passas a receber",
-          "l": "https://www.leak.pt/pensao-de-1000-euros-em-2027-quanto-passas-a-receber/",
-          "i": "https://www.leak.pt/wp-content/uploads/2026/09/apoio3.jpg",
-          "p": "2027-01-01T23:37:33.000Z",
+          "t": "Finalmente boas notícias para o mundo da tecnologia!",
+          "l": "https://www.leak.pt/finalmente-boas-noticias-para-o-mundo-da-tecnologia/",
+          "i": "https://www.leak.pt/wp-content/uploads/2021/07/ram-ddr5-samsung.jpg",
+          "p": "2027-01-01T20:00:37.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
           "n": "Leak",
           "c": "Tek"
         },
         {
-          "t": "Pensão mínima em 2027: estes são os valores que vais receber por anos de descontos",
-          "l": "https://www.leak.pt/pensao-minima-2027/",
-          "i": "https://www.leak.pt/wp-content/uploads/2023/10/dinheiro.jpg",
-          "p": "2027-01-01T23:37:06.000Z",
+          "t": "Afinal, não vais poder trocar a bateria do telemóvel em casa!",
+          "l": "https://www.leak.pt/afinal-nao-vais-poder-trocar-a-bateria-do-telemovel-em-casa/",
+          "i": "https://www.leak.pt/wp-content/uploads/2026/12/google-pixel-11-smartphone-sentido-1.jpg",
+          "p": "2027-01-01T19:30:25.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
           "n": "Leak",
           "c": "Tek"
         },
         {
-          "t": "O IAS vai subir em 2027 e isso mexe com muito mais apoios do que imaginas",
-          "l": "https://www.leak.pt/ias-2027-aumento-apoios-sociais/",
-          "i": "https://www.leak.pt/wp-content/uploads/2025/09/notas-no-multibanco.jpg",
-          "p": "2027-01-01T23:37:00.000Z",
+          "t": "O grelhador elétrico de 2000W do Continente deixa os grelhados no ponto em qualquer altura do ano",
+          "l": "https://www.leak.pt/grelhador-eletrico-2000w-continente-bazarao/",
+          "i": "https://www.leak.pt/wp-content/uploads/2026/11/continente-ja-te-faz-as-compras-no-chatgpt-ate-com-uma-foto-ao-frigorifico-1.jpg",
+          "p": "2027-01-01T19:00:00.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
           "n": "Leak",
           "c": "Tek"
         },
         {
-          "t": "Nunca descontaste (ou descontaste pouco)? Há uma pensão a que podes ter direito",
-          "l": "https://www.leak.pt/pensao-social-velhice-2026/",
-          "i": "https://www.leak.pt/wp-content/uploads/2026/09/apoio3.jpg",
-          "p": "2027-01-01T23:36:48.000Z",
+          "t": "IPTV: pagas? utilizadores começaram a fazer as próprias apps!",
+          "l": "https://www.leak.pt/iptv-pagas-utilizadores-comecaram-a-fazer-as-proprias-apps/",
+          "i": "https://www.leak.pt/wp-content/uploads/2026/09/iptv-scaled.jpg",
+          "p": "2027-01-01T18:30:09.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
+          "n": "Leak",
+          "c": "Tek"
+        },
+        {
+          "t": "A série não aprendeu com os filmes. Dumbledore tem 81 anos?",
+          "l": "https://www.leak.pt/a-serie-nao-aprendeu-com-os-filmes-dumbledore-tem-81-anos/",
+          "i": "https://www.leak.pt/wp-content/uploads/2026/03/harry-potterhbo.jpg",
+          "p": "2027-01-01T18:00:24.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
+          "n": "Leak",
+          "c": "Tek"
+        },
+        {
+          "t": "Via Láctea tem um novo mapa e revelou milhões de surpresas escondidas na nossa galáxia",
+          "l": "https://www.leak.pt/via-lactea-novo-mapa-gaia-esa/",
+          "i": "https://www.leak.pt/wp-content/uploads/2027/01/via-lactea-novo-mapa-revelou-3.jpg",
+          "p": "2027-01-01T17:15:00.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.leak.pt",
           "n": "Leak",
           "c": "Tek"
@@ -5488,7 +5488,16 @@
       "categoria": "Música",
       "artigos": [
         {
-          "t": "Tainy Releasing New Album Bestia Next Week",
+          "t": "Ninajirachi Cancels U.S. Tour Due to Visa Issues",
+          "l": "https://pitchfork.com/story/ninajirachi-cancels-us-tour-due-to-visa-issues/",
+          "i": "https://media.pitchfork.com/photos/6b385e7ed437dbe6f509ab5b/master/pass/GettyImages-2272024458.jpg",
+          "p": "2027-01-02T02:21:22.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=pitchfork.com",
+          "n": "Pitchfork",
+          "c": "Música"
+        },
+        {
+          "t": "Tainy lançará novo álbum Bestia na próxima semana",
           "l": "https://pitchfork.com/story/tainy-releasing-new-album-bestia-next-week/",
           "i": "https://media.pitchfork.com/photos/6b38013f468fe81a92520f95/master/pass/tainy-new-album.jpg",
           "p": "2027-01-01T19:42:22.000Z",
@@ -5564,15 +5573,6 @@
           "l": "https://pitchfork.com/story/atlanta-rapper-lil-tony-arrested-on-murder-charge/",
           "i": "https://media.pitchfork.com/photos/6a18bfeb67b26820db61de2b/master/pass/Pitchfork%20News%20Banner.png",
           "p": "2026-12-31T15:44:06.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=pitchfork.com",
-          "n": "Pitchfork",
-          "c": "Música"
-        },
-        {
-          "t": "Assista Tinashe Make Popstar em novo minidocumentário",
-          "l": "https://pitchfork.com/story/watch-tinashe-make-popstar-in-new-mini-documentary/",
-          "i": "https://media.pitchfork.com/photos/6b357184d0f1a84f5ab56628/master/pass/tinashemakingvideo.png",
-          "p": "2026-12-30T21:27:25.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=pitchfork.com",
           "n": "Pitchfork",
           "c": "Música"
@@ -5680,10 +5680,55 @@
       "categoria": "Atualidade",
       "artigos": [
         {
-          "t": "EUA e Israel retomam ataques contra o Irão",
-          "l": "https://www.rtp.pt/noticias/mundo/eua-e-israel-retomam-ataques-contra-o-irao_e1788973",
-          "i": "https://cdn-images.rtp.pt/icm/noticias/images/13/13e6c72eb2d49dcee471446c613be066.jpg?w=350&q=50&auto=format",
-          "p": "2027-01-01T23:57:04.000Z",
+          "t": "4h Irão considera que EUA são a principal ameaça à paz mundial",
+          "l": "https://www.rtp.pt/noticias/noticiario-antena1/4h-irao-considera-que-eua-sao-a-principal-ameaca-a-paz-mundial_a1_1789020",
+          "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
+          "p": "2027-01-02T04:27:02.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+          "n": "RTP",
+          "c": "Atualidade"
+        },
+        {
+          "t": "3h Médio Oriente: Foi morto um antigo negociador nuclear do Irão",
+          "l": "https://www.rtp.pt/noticias/noticiario-antena1/3h-medio-oriente-foi-morto-um-antigo-negociador-nuclear-do-irao_a1_1789015",
+          "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
+          "p": "2027-01-02T03:25:03.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+          "n": "RTP",
+          "c": "Atualidade"
+        },
+        {
+          "t": "2h Estados Unidos e Israel voltam a atacar e o Irão retalia",
+          "l": "https://www.rtp.pt/noticias/noticiario-antena1/2h-estados-unidos-e-israel-voltam-a-atacar-e-o-irao-retalia_a1_1789012",
+          "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
+          "p": "2027-01-02T02:37:02.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+          "n": "RTP",
+          "c": "Atualidade"
+        },
+        {
+          "t": "EUA e Israel retomam ataques contra o Irão. Teerão aciona \"resposta esmagadora e decisiva\"",
+          "l": "https://www.rtp.pt/noticias/mundo/eua-e-israel-retomam-ataques-contra-o-irao-teerao-aciona-resposta-esmagadora-e-decisiva_e1788973",
+          "i": "https://cdn-images.rtp.pt/icm/noticias/images/89/89a4c664154615cc7fe4ab88841e3360.jpg?w=350&q=50&auto=format",
+          "p": "2027-01-02T01:53:32.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+          "n": "RTP",
+          "c": "Atualidade"
+        },
+        {
+          "t": "01h Irão retalia, ataca Israel e alvos americanos na região",
+          "l": "https://www.rtp.pt/noticias/noticiario-antena1/01h-irao-retalia-ataca-israel-e-alvos-americanos-na-regiao_a1_1788996",
+          "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
+          "p": "2027-01-02T01:18:03.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
+          "n": "RTP",
+          "c": "Atualidade"
+        },
+        {
+          "t": "00h EUA e Israel voltam a atacar o Irão",
+          "l": "https://www.rtp.pt/noticias/noticiario-antena1/00h-eua-e-israel-voltam-a-atacar-o-irao_a1_1788982",
+          "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
+          "p": "2027-01-02T00:18:03.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
           "n": "RTP",
           "c": "Atualidade"
@@ -5723,51 +5768,6 @@
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
           "n": "RTP",
           "c": "Atualidade"
-        },
-        {
-          "t": "22h PR: inaceitável trabalhar e ser pobre",
-          "l": "https://www.rtp.pt/noticias/noticiario-antena1/22h-pr-inaceitavel-trabalhar-e-ser-pobre_a1_1788954",
-          "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
-          "p": "2027-01-01T22:21:04.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-          "n": "RTP",
-          "c": "Atualidade"
-        },
-        {
-          "t": "21h PR: Saúde e Habitação não podem esperar",
-          "l": "https://www.rtp.pt/noticias/noticiario-antena1/21h-pr-saude-e-habitacao-nao-podem-esperar_a1_1788948",
-          "i": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&q=50&auto=format",
-          "p": "2027-01-01T21:41:03.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-          "n": "RTP",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Paulo Fonseca critica a arbitragem do Benfica-Sporting",
-          "l": "https://www.rtp.pt/noticias/desporto/paulo-fonseca-critica-a-arbitragem-do-benfica-sporting_v1788947",
-          "i": "https://cdn-images.rtp.pt/icm/noticias/images/99/99076e31b181f7b396359191089c3e42.jpg?w=350&q=50&auto=format",
-          "p": "2027-01-01T21:32:49.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-          "n": "RTP",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Kiev reporta seis mortos durante as tréguas de Ano Novo",
-          "l": "https://www.rtp.pt/noticias/mundo/kiev-reporta-seis-mortos-durante-as-treguas-de-ano-novo_v1788946",
-          "i": "https://cdn-images.rtp.pt/icm/images/af/afa6ee056171f33b7700fdbb86e13fe2_N.jpg?",
-          "p": "2027-01-01T21:31:48.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-          "n": "RTP",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Lei da nacionalidade e telemóveis nas escolas. O que muda em 2027?",
-          "l": "https://www.rtp.pt/noticias/pais/lei-da-nacionalidade-e-telemoveis-nas-escolas-o-que-muda-em-2027_v1788944",
-          "i": "https://cdn-images.rtp.pt/icm/images/fd/fd435645db820314fd05baf9934cba4b_N.jpg?",
-          "p": "2027-01-01T21:29:49.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.rtp.pt",
-          "n": "RTP",
-          "c": "Atualidade"
         }
       ]
     },
@@ -5775,6 +5775,51 @@
       "nome": "Expresso",
       "categoria": "Atualidade",
       "artigos": [
+        {
+          "t": "Emirates suspende check-in no Dubai e pede a passageiros que não vão para o aeroporto",
+          "l": "https://expresso.pt/medio-oriente/conflito/2027-01-02-emirates-suspende-check-in-no-dubai-e-pede-a-passageiros-que-nao-vao-para-o-aeroporto-01425918",
+          "i": "https://images.impresa.pt/expresso/2026-02-27-fox_aeroporto_000154.jpg-22adecc0/1.91x1/mw-1200?outputFormat=jpeg",
+          "p": "2027-01-02T03:44:29.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=expresso.pt",
+          "n": "Expresso",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Trump vê \"50-50, talvez 70-30\" de hipóteses de o líder supremo do Irão ter morrido",
+          "l": "https://expresso.pt/medio-oriente/conflito/2027-01-02-trump-ve-50-50-talvez-70-30-de-hipoteses-de-o-lider-supremo-do-irao-ter-morrido-f97494c5",
+          "i": "https://images.impresa.pt/expresso/2026-12-07-gettyimages-2238077308.jpg-2d0adf61/1.91x1/mw-1200?outputFormat=jpeg",
+          "p": "2027-01-02T03:25:17.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=expresso.pt",
+          "n": "Expresso",
+          "c": "Atualidade"
+        },
+        {
+          "t": "EUA lançaram a \"mãe de todas as bombas\" numa ilha do Irão. Que arma é esta?",
+          "l": "https://expresso.pt/medio-oriente/conflito/2027-01-02-eua-lancaram-a-mae-de-todas-as-bombas-numa-ilha-do-irao.-que-arma-e-esta--7b4f8e08",
+          "i": "https://images.impresa.pt/expresso/2027-01-02-mae-todas-bombas-irao-7ed4c597/1.91x1/mw-1200?outputFormat=jpeg",
+          "p": "2027-01-02T02:50:46.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=expresso.pt",
+          "n": "Expresso",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Saeed Jalili, conselheiro de Khamenei e ex-negociador nuclear, morto em ataque ao Irão",
+          "l": "https://expresso.pt/medio-oriente/conflito/2027-01-02-saeed-jalili-conselheiro-de-khamenei-e-ex-negociador-nuclear-morto-em-ataque-ao-irao-9636c3a8",
+          "i": "https://images.impresa.pt/expresso/2027-01-02-irao-saeed-jalili-morto-57d2d066/1.91x1/mw-1200?outputFormat=jpeg",
+          "p": "2027-01-02T02:27:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=expresso.pt",
+          "n": "Expresso",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Riade e assessores tentaram demover Trump, Londres pediu alternativas. O ataque ao Irão avançou na mesma",
+          "l": "https://expresso.pt/medio-oriente/conflito/2027-01-02-riade-e-assessores-tentaram-demover-trump-londres-pediu-alternativas.-o-ataque-ao-irao-avancou-na-mesma-dcfc3de8",
+          "i": "https://images.impresa.pt/expresso/2026-12-23-pag-23.jpg-3f14064a/1.91x1/mw-1200?outputFormat=jpeg",
+          "p": "2027-01-02T01:17:04.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=expresso.pt",
+          "n": "Expresso",
+          "c": "Atualidade"
+        },
         {
           "t": "“Adoro criadores de conteúdo, quero ver sempre o que fazem. (...) Mas façam coisas mais curtas, não tenho tempo para parte 2, parte 3”",
           "l": "https://expresso.pt/podcasts/irritacoes/2027-01-01-adoro-criadores-de-conteudo-quero-ver-sempre-o-que-fazem.--.--mas-facam-coisas-mais-curtas-nao-tenho-tempo-para-parte-2-parte-3-9d89dd27",
@@ -5816,51 +5861,6 @@
           "l": "https://expresso.pt/presidencia-republica/2027-01-01-seguro-pede-compromissos-sobre-habitacao-e-salarios-nao-e-aceitavel-trabalhar-e-ser-pobre-bac19d9a",
           "i": "https://images.impresa.pt/expresso/2027-01-01-antonio-jose-seguro-295afd0d/1.91x1/mw-1200?outputFormat=jpeg",
           "p": "2027-01-01T21:10:00.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=expresso.pt",
-          "n": "Expresso",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Avalanches em Caxemira mataram pelo menos 72 pessoas",
-          "l": "https://expresso.pt/asia/2027-01-01-avalanches-em-caxemira-mataram-pelo-menos-72-pessoas-4bf0f786",
-          "i": "https://images.impresa.pt/expresso/2027-01-01-vale-do-gurez-onde-ocorreram-as-avalanches-a8a5a70f/1.91x1/mw-1200?outputFormat=jpeg",
-          "p": "2027-01-01T21:02:31.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=expresso.pt",
-          "n": "Expresso",
-          "c": "Atualidade"
-        },
-        {
-          "t": "O regresso do Macartismo? Trump recupera lei da Guerra Fria e a esquerda norte-americana teme perseguição política",
-          "l": "https://expresso.pt/eua/2027-01-01-o-regresso-do-macartismo--trump-recupera-lei-da-guerra-fria-e-a-esquerda-norte-americana-teme-perseguicao-politica-8fe89d97",
-          "i": "https://images.impresa.pt/expresso/2027-01-01-donald-trump-quer-recuperar-lei-de-anticomunismo-que-data-da-decada-de-1950-118df27d/1.91x1/mw-1200?outputFormat=jpeg",
-          "p": "2027-01-01T20:53:40.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=expresso.pt",
-          "n": "Expresso",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Trump faz escalar conflito comercial com Canadá: os norte-americanos também poderão pagar a fatura",
-          "l": "https://expresso.pt/internacional/america-do-norte/2027-01-01-trump-faz-escalar-conflito-comercial-com-canada-os-norte-americanos-tambem-poderao-pagar-a-fatura-d4e46354",
-          "i": "https://images.impresa.pt/expresso/2027-01-01-mark-carney-primeiro-ministro-do-canada-9965a981/1.91x1/mw-1200?outputFormat=jpeg",
-          "p": "2027-01-01T18:52:22.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=expresso.pt",
-          "n": "Expresso",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Ataques israelitas causam 19 mortos em Gaza: é o número mais alto desde a mudança de Governo em Israel",
-          "l": "https://expresso.pt/medio-oriente/2027-01-01-ataques-israelitas-causam-19-mortos-em-gaza-e-o-numero-mais-alto-desde-a-mudanca-de-governo-em-israel-740ce431",
-          "i": "https://images.impresa.pt/expresso/2027-01-01-edificios-destruidos-em-gaza-dd446fe2/1.91x1/mw-1200?outputFormat=jpeg",
-          "p": "2027-01-01T18:37:04.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=expresso.pt",
-          "n": "Expresso",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Mais um idoso com ordem de despejo em Lisboa: Bloco de Esquerda pede intervenção urgente de Moedas",
-          "l": "https://expresso.pt/poder-local/2027-01-01-mais-um-idoso-com-ordem-de-despejo-em-lisboa-bloco-de-esquerda-pede-intervencao-urgente-de-moedas-1d16c7d0",
-          "i": "https://images.impresa.pt/expresso/2027-01-01-patricia-robalo-veradora-do-livre-em-substituicao-e-carolina-serrao-vereadora-do-bloco-de-esquerda-927ab436/1.91x1/mw-1200?outputFormat=jpeg",
-          "p": "2027-01-01T16:53:24.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=expresso.pt",
           "n": "Expresso",
           "c": "Atualidade"
@@ -5968,7 +5968,43 @@
       "categoria": "Atualidade",
       "artigos": [
         {
-          "t": "Explosões ouvidas em várias cidades iranianas. Imprensa norte-americana diz que Trump deu luz verde a ataque",
+          "t": "A Polícia que o Estado desperdiça: Reserva Funcional Policial",
+          "l": "https://www.publico.pt/2027/01/02/opiniao/opiniao/policia-estado-desperdica-reserva-funcional-policial-2199768",
+          "i": "",
+          "p": "2027-01-02T05:05:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+          "n": "Público",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Cartas ao director",
+          "l": "https://www.publico.pt/2027/01/02/opiniao/opiniao/cartas-director-2199943",
+          "i": "",
+          "p": "2027-01-02T04:48:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+          "n": "Público",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Para que serve a História?",
+          "l": "https://www.publico.pt/2027/01/02/opiniao/opiniao/serve-historia-2199527",
+          "i": "",
+          "p": "2027-01-02T00:30:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+          "n": "Público",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Novo ataque ao Irão “pode ser longo”, diz primeiro-ministro israelita. Teerão retalia contra Israel e vizinhos",
+          "l": "https://www.publico.pt/2027/01/02/mundo/noticia/novo-ataque-irao-arrastarse-varios-dias-2199971",
+          "i": "",
+          "p": "2027-01-02T00:15:57.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
+          "n": "Público",
+          "c": "Atualidade"
+        },
+        {
+          "t": "Trump confirma ataque ao Irão de “dimensão raramente vista na era militar moderna”",
           "l": "https://www.publico.pt/2027/01/01/mundo/noticia/explosoes-ouvidas-teerao-mashhad-nao-sao-conhecidas-causas-2199970",
           "i": "",
           "p": "2027-01-01T22:48:01.000Z",
@@ -6020,42 +6056,6 @@
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
           "n": "Público",
           "c": "Atualidade"
-        },
-        {
-          "t": "Seguro pressiona compromissos na habitação e saúde e nega estar a extravasar poderes",
-          "l": "https://www.publico.pt/2027/01/01/politica/noticia/seguro-pressiona-compromissos-habitacao-saude-nega-estar-extravasar-poderes-2199959",
-          "i": "",
-          "p": "2027-01-01T21:12:36.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-          "n": "Público",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Velhos tombam por dentro ou para fora",
-          "l": "https://www.publico.pt/2027/01/01/p3/cronica/velhos-tombam-dentro-2199851",
-          "i": "",
-          "p": "2027-01-01T21:00:00.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-          "n": "Público",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Supremo recusa pedido de governador da Califórnia para tirar 549 pessoas do corredor da morte",
-          "l": "https://www.publico.pt/2027/01/01/mundo/noticia/supremo-recusa-pedido-governador-california-tirar-549-pessoas-corredor-morte-2199962",
-          "i": "",
-          "p": "2027-01-01T20:56:22.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-          "n": "Público",
-          "c": "Atualidade"
-        },
-        {
-          "t": "Dois mil militares da GNR com autorização de promoção",
-          "l": "https://www.publico.pt/2027/01/01/sociedade/noticia/dois-mil-militares-gnr-autorizacao-promocao-2199963",
-          "i": "",
-          "p": "2027-01-01T20:08:09.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=publico.pt",
-          "n": "Público",
-          "c": "Atualidade"
         }
       ]
     },
@@ -6063,6 +6063,15 @@
       "nome": "ZeroZero",
       "categoria": "Desporto",
       "artigos": [
+        {
+          "t": "O que vai dar hoje na TV? Está aqui a lista do que pode ver",
+          "l": "https://www.zerozero.pt/noticias/o-que-vai-dar-hoje-na-tv-esta-aqui-a-lista-do-que-pode-ver/517405",
+          "i": "https://www.zerozero.pt/img/noticias/405/imgS620I517405T20230914080002.png",
+          "p": "2027-01-02T04:05:02.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
+          "n": "ZeroZero",
+          "c": "Desporto"
+        },
         {
           "t": "Sporting x Santa Clara: antevisão, ausências e onzes prováveis",
           "l": "https://www.zerozero.pt/noticias/sporting-x-santa-clara-antevisao-ausencias-e-onzes-provaveis/1300228",
@@ -6143,15 +6152,6 @@
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
           "n": "ZeroZero",
           "c": "Desporto"
-        },
-        {
-          "t": "Gattuso explica saída da Fiorentina: «Contrataram o Nico González sem me dizerem nada»",
-          "l": "https://www.zerozero.pt/noticias/gattuso-explica-saida-da-fiorentina-contrataram-o-nico-gonzalez-sem-me-dizerem-nada/1299972",
-          "i": "https://www.zerozero.pt/img/noticias/972/imgS620I1299972T20270101174059.jpg",
-          "p": "2027-01-01T18:40:02.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.zerozero.pt",
-          "n": "ZeroZero",
-          "c": "Desporto"
         }
       ]
     },
@@ -6159,6 +6159,15 @@
       "nome": "A Bola",
       "categoria": "Desporto",
       "artigos": [
+        {
+          "t": "Fernando Pimenta, Figura do Ano 2026",
+          "l": "https://www.abola.pt/noticias/fernando-pimenta-figura-do-ano-2026-2026121109542542954",
+          "i": "",
+          "p": "2027-01-02T00:00:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
+          "n": "A Bola",
+          "c": "Desporto"
+        },
         {
           "t": "Â«Jaden Umeh? Interesses de agentes muitas vezes fazem cair carreiras...Â»",
           "l": "https://www.abola.pt/video/jaden-umeh-interesses-de-agentes-muitas-vezes-fazem-cair-carreiras-2027010123172708146",
@@ -6169,10 +6178,10 @@
           "c": "Desporto"
         },
         {
-          "t": "Efeito Verstappen gera corrida histórica aos bilhetes para as 24 Horas de Daytona",
-          "l": "https://www.abola.pt/noticias/efeito-verstappen-gera-corrida-historica-aos-bilhetes-para-as-24-horas-de-daytona-2027010119350386132",
+          "t": "Celebrou frente ao ex-clube e explica: Â«Recebi ameaças de morteÂ»",
+          "l": "https://www.abola.pt/noticias/celebrou-frente-ao-ex-clube-e-explica-recebi-ameacas-de-morte-2027010122293106208",
           "i": "",
-          "p": "2027-01-01T19:39:29.000Z",
+          "p": "2027-01-01T22:32:05.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
           "n": "A Bola",
           "c": "Desporto"
@@ -6182,15 +6191,6 @@
           "l": "https://www.abola.pt/noticias/richarlison-apresentado-no-trabzonspor-com-a-ajuda-de-um-pombo-2027010119003327471",
           "i": "",
           "p": "2027-01-01T19:17:35.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
-          "n": "A Bola",
-          "c": "Desporto"
-        },
-        {
-          "t": "Manteigas alerta para Â«armadilhasÂ» do FC Porto e diz que luta do Benfica Â«não se pode ficar pelo campoÂ»",
-          "l": "https://www.abola.pt/noticias/manteigas-alerta-para-armadilhas-do-fc-porto-e-diz-que-luta-do-benfica-nao-se-pode-ficar-pelo-campo-2027010119145971866",
-          "i": "",
-          "p": "2027-01-01T19:14:59.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
           "n": "A Bola",
           "c": "Desporto"
@@ -6214,37 +6214,37 @@
           "c": "Desporto"
         },
         {
-          "t": "Abraços, sorrisos... e corredor da praxe: Benfica mostra regresso de Ivanovic",
-          "l": "https://www.abola.pt/video/abracos-sorrisos-e-corredor-da-praxe-benfica-mostra-regresso-de-ivanovic-2027010117374494220",
+          "t": "Â«Varandas voltou a cantar de galo e a mostrar aquela soberbaÂ»",
+          "l": "https://www.abola.pt/noticias/varandas-voltou-a-cantar-de-galo-e-a-mostrar-aquela-soberba-2027010115545753709",
           "i": "",
-          "p": "2027-01-01T17:39:24.000Z",
+          "p": "2027-01-01T15:58:36.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
           "n": "A Bola",
           "c": "Desporto"
         },
         {
-          "t": "FC Porto: novidades nos convocados para o estágio de Tróia",
-          "l": "https://www.abola.pt/noticias/fc-porto-novidades-nos-convocados-para-o-estagio-de-troia-2027010116401410185",
+          "t": "Cazaques voltam Ã carga por Zicky Té em plena fase decisiva da recuperação",
+          "l": "https://www.abola.pt/noticias/cazaques-voltam-a-carga-por-zicky-te-em-plena-fase-decisiva-da-recuperacao-2027010115335596071",
           "i": "",
-          "p": "2027-01-01T16:40:14.000Z",
+          "p": "2027-01-01T15:41:05.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
           "n": "A Bola",
           "c": "Desporto"
         },
         {
-          "t": "Griekspoor arrepende-se de romance falhado com tenista russa",
-          "l": "https://www.abola.pt/noticias/griekspoor-arrepende-se-de-romance-falhado-com-tenista-russa-2027010116205361544",
+          "t": "Villas-Boas sobre o futebol português: Â«De obstáculos, passámos a tentáculosÂ»",
+          "l": "https://www.abola.pt/noticias/villas-boas-sobre-o-futebol-portugues-de-obstaculos-passamos-a-tentaculos-2027010115183903822",
           "i": "",
-          "p": "2027-01-01T16:34:18.000Z",
+          "p": "2027-01-01T15:27:23.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
           "n": "A Bola",
           "c": "Desporto"
         },
         {
-          "t": "Benfica emite comunicado depois das palavras de Paulo Fonseca sobre BTV",
-          "l": "https://www.abola.pt/noticias/benfica-emite-comunicado-depois-das-palavras-de-paulo-fonseca-sobre-btv-2027010114075063720",
+          "t": "Toni Borevkovic dá boas-vindas a 2027 e antecipa Â«jogo especialÂ»",
+          "l": "https://www.abola.pt/noticias/toni-borevkovic-da-boas-vindas-a-2027-e-antecipa-jogo-especial-2027010114425428292",
           "i": "",
-          "p": "2027-01-01T14:07:50.000Z",
+          "p": "2027-01-01T14:53:09.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.abola.pt",
           "n": "A Bola",
           "c": "Desporto"
@@ -6256,91 +6256,91 @@
       "categoria": "Desporto",
       "artigos": [
         {
-          "t": "&lt;![CDATA[ O desespero do guerreiro ]]&gt;",
-          "l": "https://www.record.pt/opiniao/cronistas/vitor-pinto/detalhe/o-desespero-do-guerreiro",
+          "t": "&lt;![CDATA[ Bah e Aursnes integrados no treino de Ano Novo ]]&gt;",
+          "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/bah-e-aursnes-integrados-no-treino-de-ano-novo",
+          "i": "https://cdn.record.pt/images/2027-01/img_220x220uu2027-01-01-21-09-04-2485338.jpg",
+          "p": "2027-01-02T05:38:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+          "n": "Record",
+          "c": "Desporto"
+        },
+        {
+          "t": "&lt;![CDATA[ Susana Godinho Santos bateu recorde nacional na Maratona: «Los Angeles'1984 é inspiração e motivação» ]]&gt;",
+          "l": "https://www.record.pt/modalidades/atletismo/detalhe/susana-godinho-santos-bateu-recorde-nacional-na-maratona-los-angeles-1984-e-inspiracao-e-motivacao",
+          "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-16-18-11-58-2482206.jpg",
+          "p": "2027-01-02T05:00:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+          "n": "Record",
+          "c": "Desporto"
+        },
+        {
+          "t": "&lt;![CDATA[ Maxi Araújo pronto para jogar: uruguaio pode dizer adeus a Alvalade na receção ao Santa Clara ]]&gt;",
+          "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/maxi-araujo-pronto-para-jogar-uruguaio-pode-dizer-adeus-a-alvalade-na-rececao-ao-santa-clara",
+          "i": "https://cdn.record.pt/images/2027-01/img_220x220uu2027-01-01-19-02-30-2485306.jpg",
+          "p": "2027-01-02T04:43:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+          "n": "Record",
+          "c": "Desporto"
+        },
+        {
+          "t": "&lt;![CDATA[ Óscar Aranda pronto a ferir o Sporting ]]&gt;",
+          "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/famalicao/detalhe/oscar-aranda-pronto-a-ferir-o-sporting",
+          "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-21-23-45-00-2483410.jpg",
+          "p": "2027-01-02T04:11:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+          "n": "Record",
+          "c": "Desporto"
+        },
+        {
+          "t": "&lt;![CDATA[ Leandro Antonetti na agenda do Benfica: águias fizeram contactos pelo jogador do E. Amadora ]]&gt;",
+          "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/leandro-antonetti-na-agenda-aguias-perguntaram-por-jogador-do-est-amadora",
+          "i": "https://cdn.record.pt/images/2027-01/img_220x220uu2027-01-01-17-40-02-2485256.jpg",
+          "p": "2027-01-02T03:30:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+          "n": "Record",
+          "c": "Desporto"
+        },
+        {
+          "t": "&lt;![CDATA[ Revolução no ataque: Paulo Fonseca altera todo o quarteto para defrontar Santa Clara ]]&gt;",
+          "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/revolucao-no-ataque-paulo-fonseca-altera-todo-o-quarteto-para-defrontar-santa-clara",
+          "i": "https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-27-18-19-51-2484241.jpg",
+          "p": "2027-01-02T03:00:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+          "n": "Record",
+          "c": "Desporto"
+        },
+        {
+          "t": "&lt;![CDATA[ Dupla belga do Casa Pia voltou aos golos e já valeu quatro pontos ]]&gt;",
+          "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/casa-pia/detalhe/dupla-belga-do-casa-pia-voltou-aos-golos-e-ja-valeu-quatro-pontos",
+          "i": "https://cdn.record.pt/images/2027-01/img_220x220uu2027-01-01-18-08-36-2485276.jpg",
+          "p": "2027-01-02T02:13:00.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
+          "n": "Record",
+          "c": "Desporto"
+        },
+        {
+          "t": "&lt;![CDATA[ Com os fios todos ligados ]]&gt;",
+          "l": "https://www.record.pt/opiniao/cronistas/rita-pedroso/detalhe/com-os-fios-todos-ligados",
           "i": "",
-          "p": "2027-01-01T23:19:53.000Z",
+          "p": "2027-01-02T01:35:00.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
           "n": "Record",
           "c": "Desporto"
         },
         {
-          "t": "&lt;![CDATA[ «Jaden Umeh é um fenómeno que fui acompanhando com algum cuidado e o nível em que se situa é o do Club Brugge» ]]&gt;",
-          "l": "https://www.record.pt/multimedia/videos/detalhe/jaden-umeh-e-um-fenomeno-que-fui-acompanhando-com-algum-cuidado-e-o-nivel-em-que-se-situa-e-o-do-club-brugge",
-          "i": "https://cdn.record.pt/images/2027-01/img_220x220uu2027-01-01-21-16-56-2485339.jpg",
-          "p": "2027-01-01T23:00:00.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-          "n": "Record",
-          "c": "Desporto"
-        },
-        {
-          "t": "&lt;![CDATA[ A estabilidade também é um ativo ]]&gt;",
-          "l": "https://www.record.pt/opiniao/detalhe/a-estabilidade-tambem-e-um-ativo",
+          "t": "&lt;![CDATA[ Margem para crescer em conjunto ]]&gt;",
+          "l": "https://www.record.pt/opiniao/detalhe/margem-para-crescer-em-conjunto",
           "i": "",
-          "p": "2027-01-01T22:59:52.000Z",
+          "p": "2027-01-02T01:00:00.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
           "n": "Record",
           "c": "Desporto"
         },
         {
-          "t": "&lt;![CDATA[ Pavlidis volta a ser o rei das medalhas de ouro de Record ]]&gt;",
-          "l": "https://www.record.pt/iniciativas/detalhe/pavlidis-volta-a-ser-o-rei-das-medalhas-de-ouro-de-record",
-          "i": "https://cdn.record.pt/images/2027-01/img_220x220uu2027-01-01-18-48-40-2485293.jpg",
-          "p": "2027-01-01T22:44:00.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-          "n": "Record",
-          "c": "Desporto"
-        },
-        {
-          "t": "&lt;![CDATA[ A mensagem de Ano Novo de António José Seguro aos portugueses ]]&gt;",
-          "l": "https://www.record.pt/multimedia/videos/detalhe/a-mensagem-de-ano-novo-de-antonio-jose-seguro-aos-portugueses",
-          "i": "https://cdn.record.pt/images/2027-01/img_220x220uu2027-01-01-21-35-55-2485340.jpg",
-          "p": "2027-01-01T22:04:00.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-          "n": "Record",
-          "c": "Desporto"
-        },
-        {
-          "t": "&lt;![CDATA[ Leeds vence na receção ao Everton e continua percurso notável na Premier League ]]&gt;",
-          "l": "https://www.record.pt/internacional/paises/inglaterra/detalhe/leeds-vence-na-rececao-ao-everton-e-continua-percurso-notavel-na-premier-league",
-          "i": "https://cdn.record.pt/images/2027-01/img_220x220uu2027-01-01-21-52-39-2485341.jpg",
-          "p": "2027-01-01T21:54:44.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-          "n": "Record",
-          "c": "Desporto"
-        },
-        {
-          "t": "&lt;![CDATA[ Vítor Pinto e o regresso de Ivanovic ao Benfica: «Jhon Durán começa a dar sinais de alguma frustração» ]]&gt;",
-          "l": "https://www.record.pt/multimedia/videos/detalhe/vitor-pinto-e-o-regresso-de-ivanovic-ao-benfica-jhon-duran-comeca-a-dar-sinais-de-alguma-frustracao",
-          "i": "https://cdn.record.pt/images/2027-01/img_220x220uu2027-01-01-20-50-38-2485336.jpg",
-          "p": "2027-01-01T21:30:00.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-          "n": "Record",
-          "c": "Desporto"
-        },
-        {
-          "t": "&lt;![CDATA[ Ivan Baptista alerta para o V. Guimarães: «Não está na posição que tem capacidade para alcançar» ]]&gt;",
-          "l": "https://www.record.pt/futebol/futebol-feminino/detalhe/ivan-baptista-alerta-para-o-v-guimaraes-nao-esta-na-posicao-que-tem-capacidade-para-alcancar",
-          "i": "https://cdn.record.pt/images/2026-07/img_220x220uu2026-07-26-20-57-16-2453748.jpg",
-          "p": "2027-01-01T21:26:40.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-          "n": "Record",
-          "c": "Desporto"
-        },
-        {
-          "t": "&lt;![CDATA[ A crónica do Al Nassr-Al Hilal, 0-1: título fica mais longe ]]&gt;",
-          "l": "https://www.record.pt/internacional/paises/arabia-saudita/detalhe/a-cronica-do-al-nassr-al-hilal-0-1-titulo-fica-mais-longe",
-          "i": "https://cdn.record.pt/images/2027-01/img_220x220uu2027-01-01-17-24-00-2485251.jpg",
-          "p": "2027-01-01T21:22:00.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
-          "n": "Record",
-          "c": "Desporto"
-        },
-        {
-          "t": "&lt;![CDATA[ Vasco Botelho da Costa: «Queremos dar alegrias aos nossos adeptos, a começar já no domingo» ]]&gt;",
-          "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/moreirense/detalhe/vasco-botelho-da-costa-queremos-dar-alegrias-aos-nossos-adeptos-a-comecar-ja-no-domingo",
-          "i": "https://cdn.record.pt/images/2027-01/img_220x220uu2027-01-01-20-01-25-2485325.jpg",
-          "p": "2027-01-01T21:17:00.000Z",
+          "t": "&lt;![CDATA[ Elimbi ataca regresso à competição ]]&gt;",
+          "l": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/gil-vicente/detalhe/elimbi-ataca-regresso-a-competicao",
+          "i": "https://cdn.record.pt/images/2027-01/img_220x220uu2027-01-01-23-09-27-2485348.jpg",
+          "p": "2027-01-02T00:58:00.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.record.pt",
           "n": "Record",
           "c": "Desporto"
@@ -6475,7 +6475,7 @@
           "c": "Música"
         },
         {
-          "t": "Chappell Roan compartilha seus 10 melhores looks de 2026: ‘Meu ano de perucas! ",
+          "t": "Chappell Roan compartilha seus 10 melhores looks de 2026: ‘Meu ano das perucas! ",
           "l": "https://www.billboard.com/music/pop/chappell-roan-top-10-looks-2026-post-1236415918/",
           "i": "https://www.billboard.com/wp-content/uploads/2026/12/chappell-roan-oct-2026-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
           "p": "2027-01-01T19:15:22.000Z",
@@ -7071,7 +7071,7 @@
         {
           "t": "Harry Potter: terceiro episódio da série da HBO será o mais curto até agora",
           "l": "https://popnow.com.br/harry-potter-terceiro-episodio-da-serie-da-hbo-sera-o-mais-curto-ate-agora/",
-          "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/IMG_0977.webp?resize=150%2C150&ssl=1",
+          "i": "https://i0.wp.com/popnow.com.br/wp-content/uploads/2026/12/capa-3-1.jpg?resize=150%2C150&ssl=1",
           "p": "2027-01-01T01:40:55.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=popnow.com.br",
           "n": "PopNow",
@@ -7165,7 +7165,7 @@
           "c": "Música"
         },
         {
-          "t": "Show de Réveillon de Londres presta homenagem a Dolly Parton e Bonnie Tyler",
+          "t": "Show de Ano Novo em Londres presta homenagem a Dolly Parton e Bonnie Tyler",
           "l": "https://www.rollingstone.com/music/music-news/london-new-years-eve-dolly-parton-bonnie-tyler-tribute-1235687344/",
           "i": "",
           "p": "2027-01-01T16:32:54.000Z",
@@ -7216,6 +7216,42 @@
       "categoria": "Música",
       "artigos": [
         {
+          "t": "Resposta e dicas do Wordle de hoje para #2023 em 02 de janeiro",
+          "l": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
+          "i": "https://www.nme.com/wp-content/uploads/2023/10/Wordle-credit-Jakub-PorzyckiNurPhoto-via-Getty@2000x1270.jpg",
+          "p": "2027-01-02T00:01:34.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
+          "n": "NME",
+          "c": "Música"
+        },
+        {
+          "t": "Respostas e dicas de ‘Conexões’ para hoje, 02 de janeiro",
+          "l": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
+          "i": "https://www.nme.com/wp-content/uploads/2023/12/NYT-Connections-answers-and-hints.jpg",
+          "p": "2027-01-02T00:00:27.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
+          "n": "NME",
+          "c": "Música"
+        },
+        {
+          "t": "Resposta Globle hoje – aqui está a resposta e dicas para 02 de janeiro",
+          "l": "https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991",
+          "i": "https://www.nme.com/wp-content/uploads/2024/01/globle@2000x1270.jpg",
+          "p": "2027-01-02T00:00:17.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
+          "n": "NME",
+          "c": "Música"
+        },
+        {
+          "t": "Resposta estruturada hoje – aqui está a solução para 02 de janeiro",
+          "l": "https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186",
+          "i": "https://www.nme.com/wp-content/uploads/2022/03/Framed-header-1.jpg",
+          "p": "2027-01-02T00:00:09.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
+          "n": "NME",
+          "c": "Música"
+        },
+        {
           "t": "Assista ao show do Smashing Pumpkins em 2027 com Frank Iero do My Chemical Romance no show de véspera de Ano Novo de sua cidade natal",
           "l": "https://www.nme.com/news/music/smashing-pumpkins-2027-my-chemical-romance-frank-iero-new-years-eve-show-3980122",
           "i": "https://www.nme.com/wp-content/uploads/2027/01/smashing_pumpkins_nye.jpg",
@@ -7229,42 +7265,6 @@
           "l": "https://www.nme.com/news/music/lana-del-rey-announces-two-new-albums-stove-and-youve-got-a-friend-3980112",
           "i": "https://www.nme.com/wp-content/uploads/2027/01/Lana_Del_Rey_Chuck_Grant.jpg",
           "p": "2027-01-01T09:48:55.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
-          "n": "NME",
-          "c": "Música"
-        },
-        {
-          "t": "Resposta e dicas do Wordle de hoje para #2022 em 1º de janeiro",
-          "l": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
-          "i": "https://www.nme.com/wp-content/uploads/2023/10/Wordle-credit-Jakub-PorzyckiNurPhoto-via-Getty@2000x1270.jpg",
-          "p": "2027-01-01T00:01:34.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
-          "n": "NME",
-          "c": "Música"
-        },
-        {
-          "t": "Respostas e dicas de ‘Conexões’ para hoje, 1º de janeiro",
-          "l": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
-          "i": "https://www.nme.com/wp-content/uploads/2023/12/NYT-Connections-answers-and-hints.jpg",
-          "p": "2027-01-01T00:00:27.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
-          "n": "NME",
-          "c": "Música"
-        },
-        {
-          "t": "Resposta Globle hoje – aqui está a resposta e dicas para 1º de janeiro",
-          "l": "https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991",
-          "i": "https://www.nme.com/wp-content/uploads/2024/01/globle@2000x1270.jpg",
-          "p": "2027-01-01T00:00:17.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
-          "n": "NME",
-          "c": "Música"
-        },
-        {
-          "t": "Resposta estruturada hoje – aqui está a solução para 1º de janeiro",
-          "l": "https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186",
-          "i": "https://www.nme.com/wp-content/uploads/2022/03/Framed-header-1.jpg",
-          "p": "2027-01-01T00:00:09.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=www.nme.com",
           "n": "NME",
           "c": "Música"
@@ -7453,7 +7453,7 @@
           "c": "Música"
         },
         {
-          "t": "Muni Long junta-se a Bien em ‘I’ll Be Okay (Pt. 2)’",
+          "t": "Muni Long se junta a Bien em ‘I’ll Be Okay (Pt. 2)’",
           "l": "https://ratedrnb.com/2026/12/bien-muni-long-ill-be-okay-pt-2/",
           "i": "",
           "p": "2026-12-14T22:29:15.000Z",
@@ -7798,6 +7798,42 @@
       "categoria": "Cultura",
       "artigos": [
         {
+          "t": "O vestido camiseiro para usar na próxima Feira da Golegã está em saldos na Natura",
+          "l": "https://www.nit.pt/compras/lojas-e-marcas/o-vestido-camiseiro-para-usar-na-proxima-feira-da-golega-esta-em-saldos-na-natura",
+          "i": "https://www.nit.pt/wp-content/uploads/2026/12/a83b78bfde97724554169214a226cb01.jpg",
+          "p": "2027-01-02T05:09:24.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
+          "n": "NiT",
+          "c": "Cultura"
+        },
+        {
+          "t": "Poupe 820€: ASICS tem uma versão low cost das sapatilhas de luxo da Balenciaga",
+          "l": "https://www.nit.pt/fit/ginasios-e-outdoor/poupe-820e-asics-tem-uma-versao-low-cost-das-sapatilhas-de-luxo-da-balenciaga",
+          "i": "https://www.nit.pt/wp-content/uploads/2026/12/28919d62f6ee1b6f12474c5adf25ad5d-scaled.jpg",
+          "p": "2027-01-02T03:34:10.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
+          "n": "NiT",
+          "c": "Cultura"
+        },
+        {
+          "t": "A incrível cascata em Arouca com passadiços para visitar no início do ano",
+          "l": "https://www.nit.pt/fora-de-casa/na-cidade/a-incrivel-cascata-em-arouca-com-passadicos-para-visitar-no-inicio-do-ano",
+          "i": "",
+          "p": "2027-01-02T00:57:40.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
+          "n": "NiT",
+          "c": "Cultura"
+        },
+        {
+          "t": "De Miguel Falabella a Ana Guiomar: 14 peças de teatro para ver em Lisboa em janeiro",
+          "l": "https://www.nit.pt/cultura/teatro-e-exposicoes/de-miguel-falabella-a-ana-guiomar-14-pecas-de-teatro-para-ver-em-lisboa-em-janeiro",
+          "i": "",
+          "p": "2027-01-02T00:38:38.000Z",
+          "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
+          "n": "NiT",
+          "c": "Cultura"
+        },
+        {
           "t": "O clássico de Clint Eastwood com Meryl Streep vai ter uma sessão gratuita em Lisboa",
           "l": "https://www.nit.pt/cultura/cinema/lisboa-recebe-sessao-gratuita-de-filme-de-clint-eastwood-com-meryl-streep",
           "i": "",
@@ -7847,42 +7883,6 @@
           "l": "https://www.nit.pt/fit/ginasios-e-outdoor/descontos-chegam-aos-70-na-sanjo-estes-sao-os-melhores-achados-da-epoca",
           "i": "",
           "p": "2027-01-01T12:30:03.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
-          "n": "NiT",
-          "c": "Cultura"
-        },
-        {
-          "t": "As botas em verniz da Zilian que combinam com tudo estão a metade do preço",
-          "l": "https://www.nit.pt/compras/lojas-e-marcas/as-botas-em-verniz-da-zilian-que-combinam-com-tudo-estao-a-metade-do-preco",
-          "i": "https://zilian.com/cdn/shop/files/601375_902_2.jpg?v=1794923856&width=1400",
-          "p": "2027-01-01T12:24:35.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
-          "n": "NiT",
-          "c": "Cultura"
-        },
-        {
-          "t": "&#8220;Harry Potter&#8221; e 12 minutos de espetáculo. As imagens do Ano Novo no Rio de Janeiro",
-          "l": "https://www.nit.pt/fora-de-casa/viagens/harry-potter-e-12-minutos-de-espetaculo-as-imagens-do-ano-novo-no-rio-de-janeiro",
-          "i": "",
-          "p": "2027-01-01T11:10:22.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
-          "n": "NiT",
-          "c": "Cultura"
-        },
-        {
-          "t": "Os amigos de infância que abriram um refúgio mesmo ao lado dos Passadiços do Mondego",
-          "l": "https://www.nit.pt/fora-de-casa/turismos-rurais-e-hoteis/os-amigos-de-infancia-que-abriram-um-refugio-guilherme-mesmo-ao-lado-dos-passadicos-do-mondego",
-          "i": "",
-          "p": "2027-01-01T11:00:59.000Z",
-          "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
-          "n": "NiT",
-          "c": "Cultura"
-        },
-        {
-          "t": "O grande espetáculo de fogo de artifício que iluminou o Funchal durante 8 minutos",
-          "l": "https://www.nit.pt/fora-de-casa/na-cidade/o-grande-espetaculo-de-fogo-de-artificio-que-iluminou-o-funchal-durante-8-minutos",
-          "i": "",
-          "p": "2027-01-01T10:22:28.000Z",
           "fav": "https://www.google.com/s2/favicons?sz=128&domain=nit.pt",
           "n": "NiT",
           "c": "Cultura"
